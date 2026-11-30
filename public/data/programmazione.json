@@ -1,0 +1,310 @@
+{
+  "lastUpdated": "2026-11-30T17:00:00Z",
+  "cinemas": [
+    {
+      "id": "astra",
+      "name": "Cinema Astra",
+      "shortName": "Astra",
+      "address": "Piazza Cesare Beccaria 9, Firenze",
+      "shopUrl": "https://stensen.org/cinema-astra/",
+      "accent": "#e11d48"
+    },
+    {
+      "id": "compagnia",
+      "name": "Cinema La Compagnia",
+      "shortName": "La Compagnia",
+      "address": "Via Cavour 50/r, Firenze",
+      "shopUrl": "https://www.cinemalacompagnia.it/",
+      "accent": "#d97706"
+    },
+    {
+      "id": "alfieri",
+      "name": "Spazio Alfieri",
+      "shortName": "Spazio Alfieri",
+      "address": "Via dell'Ulivo 8, Firenze",
+      "shopUrl": "https://www.spazioalfieri.it/",
+      "accent": "#0d9488"
+    },
+    {
+      "id": "fiorella",
+      "name": "Cinema Fiorella",
+      "shortName": "Fiorella",
+      "address": "Via Gabriele D'Annunzio 21, Firenze",
+      "shopUrl": "https://www.cinemafiorella.it/",
+      "accent": "#7c3aed"
+    }
+  ],
+  "movies": [
+    {
+      "id": "anora-2024",
+      "title": "Anora",
+      "originalTitle": "Anora",
+      "director": "Sean Baker",
+      "year": 2024,
+      "duration": 139,
+      "country": "USA",
+      "genres": [
+        "Drammatico",
+        "Commedia"
+      ],
+      "imdbRating": "7.8",
+      "rottenTomatoes": "94%",
+      "synopsis": "Ani, giovane lavoratrice del sesso di Brooklyn di origini uzbeke, incontra Vanya, impulsivo figlio di un oligarca russo, e lo sposa d'impulso a Las Vegas. Quando la notizia arriva in Russia, i genitori del ragazzo volano a New York determinati a far annullare il matrimonio.",
+      "awards": "Palma d'Oro al Festival di Cannes • 5 Premi Oscar (Miglior Film, Regia, Attrice Protagonista)",
+      "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=600&q=80",
+      "showtimes": [
+        {
+          "id": "s1",
+          "cinemaId": "astra",
+          "date": "2026-11-30",
+          "time": "19:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://stensen.org/cinema-astra/"
+        },
+        {
+          "id": "s2",
+          "cinemaId": "astra",
+          "date": "2026-11-30",
+          "time": "21:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://stensen.org/cinema-astra/"
+        },
+        {
+          "id": "s3",
+          "cinemaId": "alfieri",
+          "date": "2026-12-01",
+          "time": "21:15",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "s4",
+          "cinemaId": "astra",
+          "date": "2026-12-02",
+          "time": "21:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://stensen.org/cinema-astra/"
+        }
+      ]
+    },
+    {
+      "id": "vermiglio-2024",
+      "title": "Vermiglio",
+      "originalTitle": "Vermiglio",
+      "director": "Maura Delpero",
+      "year": 2024,
+      "duration": 119,
+      "country": "Italia / Francia / Belgio",
+      "genres": [
+        "Drammatico",
+        "Storico"
+      ],
+      "imdbRating": "7.3",
+      "rottenTomatoes": "93%",
+      "synopsis": "Nell'ultimo inverno della Seconda Guerra Mondiale, in un isolato villaggio alpino del Trentino, l'arrivo di Pietro, un soldato siciliano rifugiato, sconvolge gli equilibri silenziosi della numerosa famiglia del maestro locale.",
+      "awards": "Leone d'Argento - Gran Premio della Giuria alla Mostra del Cinema di Venezia • 7 David di Donatello",
+      "poster": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=600&q=80",
+      "showtimes": [
+        {
+          "id": "s5",
+          "cinemaId": "fiorella",
+          "date": "2026-11-30",
+          "time": "17:30",
+          "version": "Italiano",
+          "ticketUrl": "https://www.cinemafiorella.it/"
+        },
+        {
+          "id": "s6",
+          "cinemaId": "fiorella",
+          "date": "2026-11-30",
+          "time": "21:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.cinemafiorella.it/"
+        },
+        {
+          "id": "s7",
+          "cinemaId": "alfieri",
+          "date": "2026-12-02",
+          "time": "19:15",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "s8",
+          "cinemaId": "fiorella",
+          "date": "2026-12-03",
+          "time": "21:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.cinemafiorella.it/"
+        }
+      ]
+    },
+    {
+      "id": "the-brutalist-2024",
+      "title": "The Brutalist",
+      "originalTitle": "The Brutalist",
+      "director": "Brady Corbet",
+      "year": 2024,
+      "duration": 215,
+      "country": "USA / UK / Ungheria",
+      "genres": [
+        "Drammatico",
+        "Storico"
+      ],
+      "imdbRating": "7.9",
+      "rottenTomatoes": "93%",
+      "synopsis": "Sfuggito all'Europa del dopoguerra, il visionario architetto ebreo-ungherese László Tóth approda in Pennsylvania per ricostruire la propria vita e il proprio matrimonio, finché un misterioso industriale gli commissiona un monumento imponente.",
+      "awards": "Leone d'Argento per la Miglior Regia a Venezia • 3 Golden Globe • 3 Premi Oscar",
+      "poster": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=600&q=80",
+      "showtimes": [
+        {
+          "id": "s9",
+          "cinemaId": "compagnia",
+          "date": "2026-11-30",
+          "time": "20:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        },
+        {
+          "id": "s10",
+          "cinemaId": "astra",
+          "date": "2026-12-01",
+          "time": "20:15",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://stensen.org/cinema-astra/"
+        },
+        {
+          "id": "s11",
+          "cinemaId": "compagnia",
+          "date": "2026-12-04",
+          "time": "20:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "all-we-imagine-as-light-2024",
+      "title": "All We Imagine as Light - Amori di luce",
+      "originalTitle": "All We Imagine as Light",
+      "director": "Payal Kapadia",
+      "year": 2024,
+      "duration": 118,
+      "country": "India / Francia",
+      "genres": [
+        "Drammatico",
+        "Romantico"
+      ],
+      "imdbRating": "7.4",
+      "rottenTomatoes": "100%",
+      "synopsis": "A Mumbai, le vite di due infermiere coinquiline, Prabha e la giovane Anu, si intrecciano tra il caos ipnotico della metropoli e un viaggio liberatorio verso un villaggio costiero dove i desideri repressi trovano finalmente spazio.",
+      "awards": "Grand Prix Speciale della Giuria al Festival di Cannes • Miglior Film Internazionale Gotham Awards",
+      "poster": "https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=80",
+      "showtimes": [
+        {
+          "id": "s12",
+          "cinemaId": "compagnia",
+          "date": "2026-11-30",
+          "time": "18:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        },
+        {
+          "id": "s13",
+          "cinemaId": "alfieri",
+          "date": "2026-12-01",
+          "time": "19:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "s14",
+          "cinemaId": "compagnia",
+          "date": "2026-12-03",
+          "time": "21:15",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "no-other-land-2024",
+      "title": "No Other Land",
+      "originalTitle": "No Other Land",
+      "director": "Basel Adra, Hamdan Ballal, Yuval Abraham, Rachel Szor",
+      "year": 2024,
+      "duration": 95,
+      "country": "Palestina / Norvegia",
+      "genres": [
+        "Documentario"
+      ],
+      "imdbRating": "8.3",
+      "rottenTomatoes": "100%",
+      "synopsis": "Realizzato da un collettivo israelo-palestinese nell'arco di cinque anni, il film documenta la resistenza della comunità di Masafer Yatta in Cisgiordania e l'alleanza umana tra l'attivista palestinese Basel e il giornalista israeliano Yuval.",
+      "awards": "Premio Oscar Miglior Documentario • Miglior Documentario alla Berlinale e agli European Film Awards",
+      "poster": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=80",
+      "showtimes": [
+        {
+          "id": "s15",
+          "cinemaId": "compagnia",
+          "date": "2026-12-01",
+          "time": "18:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        },
+        {
+          "id": "s16",
+          "cinemaId": "astra",
+          "date": "2026-12-03",
+          "time": "19:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://stensen.org/cinema-astra/"
+        },
+        {
+          "id": "s17",
+          "cinemaId": "compagnia",
+          "date": "2026-12-05",
+          "time": "21:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "rassegna-toscana-doc",
+      "title": "Archivi del Novecento Toscano — Corti Restaurati",
+      "originalTitle": "Archivi del Novecento Toscano",
+      "director": "Autori Vari (Mediateca Toscana)",
+      "year": 2026,
+      "duration": 82,
+      "country": "Italia",
+      "genres": [
+        "Documentario",
+        "Rassegna Speciale"
+      ],
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "Serata speciale curata dalla Mediateca Toscana con pellicole 16mm restaurate dedicate ai mestieri artigiani dell'Oltrarno e alle sale storiche fiorentine del dopoguerra, accompagnata da sonorizzazione dal vivo in sala.",
+      "awards": "Selezione Ufficiale Festival dei Popoli — Sezione Restauri Fiorentini",
+      "poster": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=80",
+      "showtimes": [
+        {
+          "id": "s18",
+          "cinemaId": "compagnia",
+          "date": "2026-12-02",
+          "time": "21:00",
+          "version": "Sonorizzato Live",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        },
+        {
+          "id": "s19",
+          "cinemaId": "alfieri",
+          "date": "2026-12-06",
+          "time": "18:00",
+          "version": "Introduzione in sala",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        }
+      ]
+    }
+  ]
+}

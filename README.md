@@ -1,10 +1,9 @@
-# Firenze d'Essai v2 — 7 Sale Indipendenti (Firenze + Sesto)
+# Firenze d'Essai v3 — 7 Sale + Voti del Gruppo & WhatsApp
 
-Sale incluse nell'app e nello scraper automatico giornaliero:
-1. **Cinema Astra** (Piazza Beccaria)
-2. **Cinema La Compagnia** (Via Cavour)
-3. **Spazio Alfieri** (Via dell'Ulivo)
-4. **Cinema Fiorella** (Via D'Annunzio)
-5. **Fondazione Stensen** (Viale Don Minzoni)
-6. **Cinema Castello** (Via Reginaldo Giuliani)
-7. **Multisala Grotta** (Sesto Fiorentino)
+Novità v3:
+- Voti condivisi in tempo reale via Cloudflare Pages Functions (`functions/api/voti.js`) + Cloudflare KV (`VOTI_KV`)
+- Tab **Proposte Gruppo** ordinato per numero di amici
+- Tasto **Ci sono!** sugli orari e **Vorrei vederlo** sui film (zero login, chiede solo il nome)
+- Pulsante **WhatsApp** per proporre una proiezione in chat
+- Invisibile a Google (`robots.txt` + `noindex, nofollow`)
+- ID stabili delle proiezioni nello scraper, così i voti degli amici non si perdono agli aggiornamenti notturni

@@ -199,7 +199,6 @@ def main():
         return
 
     grouped_movies = {}
-    show_counter = 1
 
     for cinema in CINEMAS:
         try:
@@ -219,15 +218,17 @@ def main():
                         **meta,
                         "showtimes": []
                     }
+                # Deterministic showtime ID so group votes survive daily schedule refreshes!
+                time_clean = item["time"].replace(":", "")
+                stable_show_id = f"{cinema['id']}-{slug}-{item['date']}-{time_clean}"
                 grouped_movies[slug]["showtimes"].append({
-                    "id": f"auto-{show_counter}",
+                    "id": stable_show_id,
                     "cinemaId": cinema["id"],
                     "date": item["date"],
                     "time": item["time"],
                     "version": item.get("version", "Italiano"),
                     "ticketUrl": item.get("ticketUrl") or cinema["shopUrl"]
                 })
-                show_counter += 1
         except Exception as e:
             print(f"[WARN] Errore lettura {cinema['name']}: {e}")
 

@@ -1,0 +1,37 @@
+name: Aggiorna Programmazione Cinema Firenze
+
+on:
+  schedule:
+    - cron: '0 5 * * *' # Ogni mattina alle 06:00 ora italiana
+  workflow_dispatch:    # Pulsante manuale su GitHub per test immediato
+
+jobs:
+  scrape-and-update:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Scarica repository
+        uses: actions/checkout@v4
+
+      - name: Configura Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Installa librerie leggere
+        run: pip install requests beautifulsoup4
+
+      - name: Aggiorna orari + voti IMDb e Rotten Tomatoes
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+          OMDB_API_KEY: ${{ secrets.OMDB_API_KEY }}
+        run: python scripts/update_schedule.py
+
+      - name: Salva modifiche se gli orari sono cambiati
+        run: |
+          git config user.name "Firenze Essai Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add public/data/programmazione.json scripts/cache_film.json
+          git diff --staged --quiet || (git commit -m "Aggiornamento automatico programmazione Firenze" && git push)

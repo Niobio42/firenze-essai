@@ -5,5 +5,11 @@
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS"
-  }
+  },
+  "kv_namespaces": [
+    {
+      "binding": "VOTI_KV",
+      "id": "9cbc90e9a2444f5781409c6b6e21582c"
+    }
+  ]
 }

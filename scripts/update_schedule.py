@@ -44,6 +44,30 @@ CINEMAS = [
         "address": "Via Gabriele D'Annunzio 21, Firenze",
         "shopUrl": "https://www.cinemafiorella.it/",
         "scrapeUrl": "https://www.cinemafiorella.it/"
+    },
+    {
+        "id": "stensen",
+        "name": "Fondazione Stensen",
+        "shortName": "Stensen",
+        "address": "Viale Don Giovanni Minzoni 25/c, Firenze",
+        "shopUrl": "https://stensen.org/",
+        "scrapeUrl": "https://stensen.org/cinema-stensen/"
+    },
+    {
+        "id": "castello",
+        "name": "Cinema Castello",
+        "shortName": "Castello",
+        "address": "Via Reginaldo Giuliani 374, Firenze",
+        "shopUrl": "https://www.cinemacastello.it/",
+        "scrapeUrl": "https://www.cinemacastello.it/"
+    },
+    {
+        "id": "grotta",
+        "name": "Multisala Grotta",
+        "shortName": "Grotta (Sesto)",
+        "address": "Via Antonio Gramsci 387, Sesto Fiorentino",
+        "shopUrl": "https://www.cinemagrotta.it/",
+        "scrapeUrl": "https://www.cinemagrotta.it/"
     }
 ]
 
@@ -70,7 +94,7 @@ def extract_showtimes_with_gemini(cinema: dict, page_text: str) -> list:
         return []
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     prompt = f"""
-Sei un estrattore dati per il cinema {cinema['name']} di Firenze (data odierna: {today}).
+Sei un estrattore dati per il cinema {cinema['name']} ({cinema['address']}, data odierna: {today}).
 Dal testo seguente della pagina programmazione, estrai tutte le proiezioni future in formato JSON puro (array di oggetti).
 Ogni oggetto deve avere:
 - "title": titolo del film
@@ -111,7 +135,7 @@ def enrich_movie_metadata(raw_title: str, cache: dict) -> dict:
         "country": "Italia / Internazionale",
         "imdbRating": None,
         "rottenTomatoes": None,
-        "synopsis": "Film in programmazione nelle sale d'essai fiorentine.",
+        "synopsis": "Film in programmazione nelle sale d'essai dell'area fiorentina.",
         "awards": None
     }
 
@@ -217,7 +241,7 @@ def main():
             json.dump(output, f, indent=2, ensure_ascii=False)
         with open(CACHE_PATH, "w", encoding="utf-8") as f:
             json.dump(cache, f, indent=2, ensure_ascii=False)
-        print(f"Aggiornati {len(grouped_movies)} film con successo.")
+        print(f"Aggiornati {len(grouped_movies)} film su 7 sale con successo.")
     else:
         print("Nessuna nuova proiezione estratta, mantengo il file attuale.")
 

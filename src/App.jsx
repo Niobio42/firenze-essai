@@ -8,7 +8,10 @@ const FALLBACK_CINEMAS = [
   { id: 'astra', name: 'Cinema Astra', shortName: 'Astra', address: 'Piazza Cesare Beccaria 9, Firenze', shopUrl: 'https://stensen.org/cinema-astra/' },
   { id: 'compagnia', name: 'Cinema La Compagnia', shortName: 'La Compagnia', address: 'Via Cavour 50/r, Firenze', shopUrl: 'https://www.cinemalacompagnia.it/' },
   { id: 'alfieri', name: 'Spazio Alfieri', shortName: 'Spazio Alfieri', address: "Via dell'Ulivo 8, Firenze", shopUrl: 'https://www.spazioalfieri.it/' },
-  { id: 'fiorella', name: 'Cinema Fiorella', shortName: 'Fiorella', address: "Via Gabriele D'Annunzio 21, Firenze", shopUrl: 'https://www.cinemafiorella.it/' }
+  { id: 'fiorella', name: 'Cinema Fiorella', shortName: 'Fiorella', address: "Via Gabriele D'Annunzio 21, Firenze", shopUrl: 'https://www.cinemafiorella.it/' },
+  { id: 'stensen', name: 'Fondazione Stensen', shortName: 'Stensen', address: 'Viale Don Giovanni Minzoni 25/c, Firenze', shopUrl: 'https://stensen.org/' },
+  { id: 'castello', name: 'Cinema Castello', shortName: 'Castello', address: 'Via Reginaldo Giuliani 374, Firenze', shopUrl: 'https://www.cinemacastello.it/' },
+  { id: 'grotta', name: 'Multisala Grotta', shortName: 'Grotta (Sesto)', address: 'Via Antonio Gramsci 387, Sesto Fiorentino', shopUrl: 'https://www.cinemagrotta.it/' }
 ];
 
 function formatItalianDate(dateStr) {
@@ -183,8 +186,8 @@ export default function App() {
               <h1 className="font-serif-editorial text-2xl sm:text-3xl tracking-tight text-stone-50 leading-none">
                 Firenze d'Essai
               </h1>
-              <p className="text-xs text-stone-400 mt-0.5 flex items-center gap-2">
-                <span>Astra • La Compagnia • Spazio Alfieri • Fiorella</span>
+              <p className="text-xs text-stone-400 mt-0.5 flex flex-wrap items-center gap-2">
+                <span>Astra • La Compagnia • Alfieri • Fiorella • Stensen • Castello • Grotta</span>
                 {lastUpdated && (
                   <span className="hidden sm:inline-flex items-center gap-1 text-stone-500">
                     • <RefreshCw className="w-3 h-3" /> Agg. {new Date(lastUpdated).toLocaleDateString('it-IT')}
@@ -247,7 +250,7 @@ export default function App() {
             onChange={(e) => setSelectedCinema(e.target.value)}
             className="bg-stone-900 border border-stone-800 rounded-lg px-3 py-1.5 text-xs text-stone-200 focus:outline-none focus:border-amber-500/60"
           >
-            <option value="all">Tutte le sale fiorentine</option>
+            <option value="all">Tutte le 7 sale fiorentine</option>
             {cinemas.map((c) => (
               <option key={c.id} value={c.id}>{c.name}</option>
             ))}
@@ -305,7 +308,7 @@ export default function App() {
                     key={show.id}
                     className="rounded-2xl border border-stone-800/90 bg-stone-900/50 hover:border-stone-700 transition p-4 sm:p-5 flex flex-col md:flex-row gap-5"
                   >
-                    <div className="md:w-44 shrink-0 flex md:flex-col justify-between md:justify-start gap-2 border-b md:border-b-0 md:border-r border-stone-800 pb-3 md:pb-0 md:pr-4">
+                    <div className="md:w-48 shrink-0 flex md:flex-col justify-between md:justify-start gap-2 border-b md:border-b-0 md:border-r border-stone-800 pb-3 md:pb-0 md:pr-4">
                       <div>
                         <div className="text-2xl sm:text-3xl font-bold tracking-tight text-amber-400 flex items-center gap-2">
                           <Clock className="w-5 h-5 text-amber-500/80" />
@@ -503,7 +506,7 @@ export default function App() {
                   )}
 
                   <div className="pt-2 space-y-1.5">
-                    <div className="text-[11px] uppercase tracking-wider text-stone-500 font-semibold">Prossime proiezioni a Firenze</div>
+                    <div className="text-[11px] uppercase tracking-wider text-stone-500 font-semibold">Prossime proiezioni a Firenze e Sesto</div>
                     <div className="flex flex-wrap gap-1.5">
                       {movie.showtimes.map((s) => {
                         const c = cinemasMap[s.cinemaId];

@@ -1,376 +1,820 @@
 {
-  "lastUpdated": "2026-11-30T19:45:00Z",
+  "lastUpdated": "2026-12-01T10:22:11.337368+01:00",
   "cinemas": [
     {
       "id": "astra",
       "name": "Cinema Astra",
       "shortName": "Astra",
       "address": "Piazza Cesare Beccaria 9, Firenze",
-      "shopUrl": "https://stensen.org/cinema-astra/",
-      "accent": "#e11d48"
+      "shopUrl": "https://stensen.org/cinema-astra/"
     },
     {
       "id": "compagnia",
       "name": "Cinema La Compagnia",
       "shortName": "La Compagnia",
       "address": "Via Cavour 50/r, Firenze",
-      "shopUrl": "https://www.cinemalacompagnia.it/",
-      "accent": "#d97706"
+      "shopUrl": "https://www.cinemalacompagnia.it/"
     },
     {
       "id": "alfieri",
       "name": "Spazio Alfieri",
       "shortName": "Spazio Alfieri",
       "address": "Via dell'Ulivo 8, Firenze",
-      "shopUrl": "https://www.spazioalfieri.it/",
-      "accent": "#0d9488"
+      "shopUrl": "https://www.spazioalfieri.it/"
     },
     {
       "id": "fiorella",
       "name": "Cinema Fiorella",
       "shortName": "Fiorella",
       "address": "Via Gabriele D'Annunzio 21, Firenze",
-      "shopUrl": "https://www.cinemafiorella.it/",
-      "accent": "#7c3aed"
+      "shopUrl": "https://www.cinemap.it/firenze/cinema/fiorella-atelier-firenze"
     },
     {
       "id": "stensen",
       "name": "Fondazione Stensen",
       "shortName": "Stensen",
       "address": "Viale Don Giovanni Minzoni 25/c, Firenze",
-      "shopUrl": "https://stensen.org/",
-      "accent": "#2563eb"
+      "shopUrl": "https://stensen.org/"
     },
     {
       "id": "castello",
       "name": "Cinema Castello",
       "shortName": "Castello",
       "address": "Via Reginaldo Giuliani 374, Firenze",
-      "shopUrl": "https://www.cinemacastello.it/",
-      "accent": "#16a34a"
+      "shopUrl": "https://www.cinemacastello.it/"
     },
     {
       "id": "grotta",
       "name": "Multisala Grotta",
       "shortName": "Grotta (Sesto)",
       "address": "Via Antonio Gramsci 387, Sesto Fiorentino",
-      "shopUrl": "https://www.cinemagrotta.it/",
-      "accent": "#ea580c"
+      "shopUrl": "https://www.grotta.it/programmazione/"
     }
   ],
   "movies": [
     {
-      "id": "anora-2024",
-      "title": "Anora",
-      "originalTitle": "Anora",
-      "director": "Sean Baker",
-      "year": 2024,
-      "duration": 139,
-      "country": "USA",
-      "genres": [
-        "Drammatico",
-        "Commedia"
-      ],
-      "imdbRating": "7.8",
-      "rottenTomatoes": "94%",
-      "synopsis": "Ani, giovane lavoratrice del sesso di Brooklyn di origini uzbeke, incontra Vanya, impulsivo figlio di un oligarca russo, e lo sposa d'impulso a Las Vegas. Quando la notizia arriva in Russia, i genitori del ragazzo volano a New York determinati a far annullare il matrimonio.",
-      "awards": "Palma d'Oro al Festival di Cannes • 5 Premi Oscar (Miglior Film, Regia, Attrice Protagonista)",
-      "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=600&q=80",
-      "showtimes": [
-        {
-          "id": "s1",
-          "cinemaId": "astra",
-          "date": "2026-11-30",
-          "time": "19:00",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://stensen.org/cinema-astra/"
-        },
-        {
-          "id": "s2",
-          "cinemaId": "astra",
-          "date": "2026-11-30",
-          "time": "21:30",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://stensen.org/cinema-astra/"
-        },
-        {
-          "id": "s3",
-          "cinemaId": "alfieri",
-          "date": "2026-12-01",
-          "time": "21:15",
-          "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        },
-        {
-          "id": "s4",
-          "cinemaId": "grotta",
-          "date": "2026-12-02",
-          "time": "21:15",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.cinemagrotta.it/"
-        }
-      ]
-    },
-    {
-      "id": "vermiglio-2024",
-      "title": "Vermiglio",
-      "originalTitle": "Vermiglio",
-      "director": "Maura Delpero",
-      "year": 2024,
-      "duration": 119,
-      "country": "Italia / Francia / Belgio",
-      "genres": [
-        "Drammatico",
-        "Storico"
-      ],
-      "imdbRating": "7.3",
-      "rottenTomatoes": "93%",
-      "synopsis": "Nell'ultimo inverno della Seconda Guerra Mondiale, in un isolato villaggio alpino del Trentino, l'arrivo di Pietro, un soldato siciliano rifugiato, sconvolge gli equilibri silenziosi della numerosa famiglia del maestro locale.",
-      "awards": "Leone d'Argento - Gran Premio della Giuria alla Mostra del Cinema di Venezia • 7 David di Donatello",
-      "poster": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=600&q=80",
-      "showtimes": [
-        {
-          "id": "s5",
-          "cinemaId": "fiorella",
-          "date": "2026-11-30",
-          "time": "17:30",
-          "version": "Italiano",
-          "ticketUrl": "https://www.cinemafiorella.it/"
-        },
-        {
-          "id": "s6",
-          "cinemaId": "castello",
-          "date": "2026-11-30",
-          "time": "21:15",
-          "version": "Italiano",
-          "ticketUrl": "https://www.cinemacastello.it/"
-        },
-        {
-          "id": "s7",
-          "cinemaId": "alfieri",
-          "date": "2026-12-02",
-          "time": "19:15",
-          "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        },
-        {
-          "id": "s8",
-          "cinemaId": "castello",
-          "date": "2026-12-03",
-          "time": "21:15",
-          "version": "Italiano",
-          "ticketUrl": "https://www.cinemacastello.it/"
-        }
-      ]
-    },
-    {
-      "id": "the-brutalist-2024",
-      "title": "The Brutalist",
-      "originalTitle": "The Brutalist",
-      "director": "Brady Corbet",
-      "year": 2024,
-      "duration": 215,
-      "country": "USA / UK / Ungheria",
-      "genres": [
-        "Drammatico",
-        "Storico"
-      ],
-      "imdbRating": "7.9",
-      "rottenTomatoes": "93%",
-      "synopsis": "Sfuggito all'Europa del dopoguerra, il visionario architetto ebreo-ungherese László Tóth approda in Pennsylvania per ricostruire la propria vita e il proprio matrimonio, finché un misterioso industriale gli commissiona un monumento imponente.",
-      "awards": "Leone d'Argento per la Miglior Regia a Venezia • 3 Golden Globe • 3 Premi Oscar",
-      "poster": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=600&q=80",
-      "showtimes": [
-        {
-          "id": "s9",
-          "cinemaId": "compagnia",
-          "date": "2026-11-30",
-          "time": "20:30",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.cinemalacompagnia.it/"
-        },
-        {
-          "id": "s10",
-          "cinemaId": "stensen",
-          "date": "2026-12-01",
-          "time": "20:30",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://stensen.org/"
-        },
-        {
-          "id": "s11",
-          "cinemaId": "grotta",
-          "date": "2026-12-04",
-          "time": "20:15",
-          "version": "Italiano",
-          "ticketUrl": "https://www.cinemagrotta.it/"
-        }
-      ]
-    },
-    {
-      "id": "all-we-imagine-as-light-2024",
-      "title": "All We Imagine as Light - Amori di luce",
-      "originalTitle": "All We Imagine as Light",
-      "director": "Payal Kapadia",
-      "year": 2024,
-      "duration": 118,
-      "country": "India / Francia",
-      "genres": [
-        "Drammatico",
-        "Romantico"
-      ],
-      "imdbRating": "7.4",
-      "rottenTomatoes": "100%",
-      "synopsis": "A Mumbai, le vite di due infermiere coinquiline, Prabha e la giovane Anu, si intrecciano tra il caos ipnotico della metropoli e un viaggio liberatorio verso un villaggio costiero dove i desideri repressi trovano finalmente spazio.",
-      "awards": "Grand Prix Speciale della Giuria al Festival di Cannes • Miglior Film Internazionale Gotham Awards",
-      "poster": "https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=80",
-      "showtimes": [
-        {
-          "id": "s12",
-          "cinemaId": "compagnia",
-          "date": "2026-11-30",
-          "time": "18:30",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.cinemalacompagnia.it/"
-        },
-        {
-          "id": "s13",
-          "cinemaId": "stensen",
-          "date": "2026-11-30",
-          "time": "21:00",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://stensen.org/"
-        },
-        {
-          "id": "s14",
-          "cinemaId": "castello",
-          "date": "2026-12-02",
-          "time": "21:15",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.cinemacastello.it/"
-        }
-      ]
-    },
-    {
-      "id": "no-other-land-2024",
-      "title": "No Other Land",
-      "originalTitle": "No Other Land",
-      "director": "Basel Adra, Hamdan Ballal, Yuval Abraham, Rachel Szor",
-      "year": 2024,
-      "duration": 95,
-      "country": "Palestina / Norvegia",
-      "genres": [
-        "Documentario"
-      ],
-      "imdbRating": "8.3",
-      "rottenTomatoes": "100%",
-      "synopsis": "Realizzato da un collettivo israelo-palestinese nell'arco di cinque anni, il film documenta la resistenza della comunità di Masafer Yatta in Cisgiordania e l'alleanza umana tra l'attivista palestinese Basel e il giornalista israeliano Yuval.",
-      "awards": "Premio Oscar Miglior Documentario • Miglior Documentario alla Berlinale e agli European Film Awards",
-      "poster": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=80",
-      "showtimes": [
-        {
-          "id": "s15",
-          "cinemaId": "stensen",
-          "date": "2026-12-01",
-          "time": "18:30",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://stensen.org/"
-        },
-        {
-          "id": "s16",
-          "cinemaId": "astra",
-          "date": "2026-12-03",
-          "time": "19:00",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://stensen.org/cinema-astra/"
-        },
-        {
-          "id": "s17",
-          "cinemaId": "castello",
-          "date": "2026-12-05",
-          "time": "21:15",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.cinemacastello.it/"
-        }
-      ]
-    },
-    {
-      "id": "flow-un-mondo-da-salvare",
-      "title": "Flow - Un mondo da salvare",
-      "originalTitle": "Straume",
-      "director": "Gints Zilbalodis",
-      "year": 2024,
-      "duration": 85,
-      "country": "Lettonia / Francia / Belgio",
-      "genres": [
-        "Animazione",
-        "Avventura"
-      ],
-      "imdbRating": "7.9",
-      "rottenTomatoes": "97%",
-      "synopsis": "In un mondo sommerso da un'improvvisa alluvione e privo di esseri umani, un gatto nero solitario trova rifugio su una barca a vela insieme a un capibara, un lemure, un cane e un serpentario.",
-      "awards": "Premio Oscar Miglior Film d'Animazione • Golden Globe • European Film Award",
-      "poster": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=600&q=80",
-      "showtimes": [
-        {
-          "id": "s20",
-          "cinemaId": "grotta",
-          "date": "2026-11-30",
-          "time": "18:30",
-          "version": "Senza dialoghi",
-          "ticketUrl": "https://www.cinemagrotta.it/"
-        },
-        {
-          "id": "s21",
-          "cinemaId": "fiorella",
-          "date": "2026-12-01",
-          "time": "17:45",
-          "version": "Senza dialoghi",
-          "ticketUrl": "https://www.cinemafiorella.it/"
-        },
-        {
-          "id": "s22",
-          "cinemaId": "grotta",
-          "date": "2026-12-05",
-          "time": "17:30",
-          "version": "Senza dialoghi",
-          "ticketUrl": "https://www.cinemagrotta.it/"
-        }
-      ]
-    },
-    {
-      "id": "rassegna-toscana-doc",
-      "title": "Archivi del Novecento Toscano — Corti Restaurati",
-      "originalTitle": "Archivi del Novecento Toscano",
-      "director": "Autori Vari (Mediateca Toscana)",
+      "id": "dispatches-from-the-wall-corner",
+      "title": "Dispatches From The Wall Corner",
+      "originalTitle": "Dispatches From The Wall Corner",
+      "director": "Regia non specificata",
       "year": 2026,
-      "duration": 82,
-      "country": "Italia",
-      "genres": [
-        "Documentario",
-        "Rassegna Speciale"
-      ],
+      "duration": 110,
+      "country": "Internazionale",
       "imdbRating": null,
       "rottenTomatoes": null,
-      "synopsis": "Serata speciale curata dalla Mediateca Toscana con pellicole 16mm restaurate dedicate ai mestieri artigiani dell'Oltrarno e alle sale storiche fiorentine del dopoguerra, accompagnata da sonorizzazione dal vivo in sala.",
-      "awards": "Selezione Ufficiale Festival dei Popoli — Sezione Restauri Fiorentini",
-      "poster": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=80",
+      "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
+      "awards": null,
       "showtimes": [
         {
-          "id": "s18",
+          "id": "compagnia-dispatches-from-the-wall-corner-2026-12-01-1530",
           "cinemaId": "compagnia",
-          "date": "2026-12-02",
-          "time": "21:00",
-          "version": "Sonorizzato Live",
+          "date": "2026-12-01",
+          "time": "15:30",
+          "version": "V.O. Sott. Ita",
           "ticketUrl": "https://www.cinemalacompagnia.it/"
         },
         {
-          "id": "s19",
-          "cinemaId": "alfieri",
-          "date": "2026-12-06",
+          "id": "compagnia-dispatches-from-the-wall-corner-2026-12-02-1530",
+          "cinemaId": "compagnia",
+          "date": "2026-12-02",
+          "time": "15:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "fjord",
+      "title": "Fjord",
+      "originalTitle": "Fjord",
+      "director": "Cristian Mungiu",
+      "year": 2026,
+      "duration": 147,
+      "country": "Romania / Norway",
+      "imdbRating": "7.6",
+      "rottenTomatoes": null,
+      "synopsis": "Una famiglia rumeno-norvegese profondamente religiosa si trasferisce in un remoto villaggio tra i fiordi della Norvegia per ricominciare una nuova vita. Quando la figlia maggiore arriva a scuola con alcuni lividi, la comunità e le autorità iniziano a sospettare che l'educazione tradizionale impartita dai genitori possa nascondere abusi. Ne nasce un intenso dramma giudiziario e morale che mette a confronto valori, fede, identità culturale e i limiti della tolleranza.",
+      "awards": "3 wins & 2 nominations total",
+      "showtimes": [
+        {
+          "id": "fiorella-fjord-2026-12-01-1545",
+          "cinemaId": "fiorella",
+          "date": "2026-12-01",
+          "time": "15:45",
+          "version": "Italiano",
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/94502/57c88c96-456f-4a1e-9796-9369725784b0#theater-init"
+        },
+        {
+          "id": "fiorella-fjord-2026-12-01-1830",
+          "cinemaId": "fiorella",
+          "date": "2026-12-01",
+          "time": "18:30",
+          "version": "Italiano",
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/94502/20644384-2a92-46b8-bca3-edcb1b6f107e#theater-init"
+        },
+        {
+          "id": "fiorella-fjord-2026-12-01-2115",
+          "cinemaId": "fiorella",
+          "date": "2026-12-01",
+          "time": "21:15",
+          "version": "Italiano",
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/94502/5bae7019-2d97-4877-9c3b-be37d2d9579c#theater-init"
+        },
+        {
+          "id": "compagnia-fjord-2026-12-03-1800",
+          "cinemaId": "compagnia",
+          "date": "2026-12-03",
           "time": "18:00",
-          "version": "Introduzione in sala",
-          "ticketUrl": "https://www.spazioalfieri.it/"
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        },
+        {
+          "id": "compagnia-fjord-2026-12-04-1800",
+          "cinemaId": "compagnia",
+          "date": "2026-12-04",
+          "time": "18:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "dio-ride",
+      "title": "Dio ride",
+      "originalTitle": "Dio ride",
+      "director": "Giovanni Veronesi",
+      "year": 2026,
+      "duration": 114,
+      "country": "Italy",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "Nel cuore del ‘600, Frate Leopoldo da Casamacchia racconta il Vangelo con una gioia e una libertà mai viste prima. Mentre la Chiesa parla in latino, lui parla alla gente di un Dio vicino, capace di portare sollievo, speranza e persino di ridere insieme agli uomini. La sua voce si diffonde di villaggio in villaggio, conquistando migliaia di persone e svuotando le chiese. L’eco del suo messaggio arriva fino a Roma, dove il Papa affida il caso al cardinale Maculani, il più autorevole inquisitore del tempo. Quello che nasce come un processo si trasforma in un confronto inatteso, capace di mettere in crisi convinzioni apparentemente incrollabili. Mentre il destino di Leopoldo sembra segnato, il dubbio comincia a cambiare anche chi lo giudica. Perché si può spegnere una voce, ma non ciò che quella voce ha lasciato negli altri.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "fiorella-dio-ride-2026-12-01-1600",
+          "cinemaId": "fiorella",
+          "date": "2026-12-01",
+          "time": "16:00",
+          "version": "Italiano",
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/86747/68fbf385-555b-4228-9fd7-574750e10986#theater-init"
+        },
+        {
+          "id": "fiorella-dio-ride-2026-12-01-1815",
+          "cinemaId": "fiorella",
+          "date": "2026-12-01",
+          "time": "18:15",
+          "version": "Italiano",
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/86747/8c442dd7-5904-4723-977d-8f22b74d50c4#theater-init"
+        },
+        {
+          "id": "fiorella-dio-ride-2026-12-01-2030",
+          "cinemaId": "fiorella",
+          "date": "2026-12-01",
+          "time": "20:30",
+          "version": "Italiano",
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/86747/1a51f5e9-4837-4c90-b6dd-2212f2009581#theater-init"
+        }
+      ]
+    },
+    {
+      "id": "sandokan-ep-3-e-4",
+      "title": "Sandokan Ep.3 e 4",
+      "originalTitle": "Sandokan Ep.3 e 4",
+      "director": "Regia non specificata",
+      "year": 2026,
+      "duration": 110,
+      "country": "Internazionale",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "compagnia-sandokan-ep-3-e-4-2026-12-01-1630",
+          "cinemaId": "compagnia",
+          "date": "2026-12-01",
+          "time": "16:30",
+          "version": "Italiano",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        },
+        {
+          "id": "compagnia-sandokan-ep-3-e-4-2026-12-02-1630",
+          "cinemaId": "compagnia",
+          "date": "2026-12-02",
+          "time": "16:30",
+          "version": "Italiano",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "wild-horse-nine",
+      "title": "Wild Horse Nine",
+      "originalTitle": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "year": 2026,
+      "duration": 117,
+      "country": "United Kingdom / United States",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "Cile, 1973. Chris e Lee sono due agenti della CIA distaccati in Sud America, costretti ad affrontare un complicato viaggio da Santiago all'Isola di Pasqua che metterà a dura prova la loro fiducia reciproca.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "fiorella-wild-horse-nine-2026-12-01-1630",
+          "cinemaId": "fiorella",
+          "date": "2026-12-01",
+          "time": "16:30",
+          "version": "Italiano",
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/86681/df4ee886-fdca-456a-8fda-9492f9168194#theater-init"
+        },
+        {
+          "id": "fiorella-wild-horse-nine-2026-12-01-1845",
+          "cinemaId": "fiorella",
+          "date": "2026-12-01",
+          "time": "18:45",
+          "version": "Italiano",
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/86681/4635ab1f-0928-4210-a6a6-3a3872d71450#theater-init"
+        },
+        {
+          "id": "fiorella-wild-horse-nine-2026-12-01-2100",
+          "cinemaId": "fiorella",
+          "date": "2026-12-01",
+          "time": "21:00",
+          "version": "Italiano",
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/86681/c6b5b8d3-e35c-4281-9765-bc6b25037bbd#theater-init"
+        }
+      ]
+    },
+    {
+      "id": "at-the-end-of-the-day-it-is-your-body",
+      "title": "At the End of the Day, it is Your Body",
+      "originalTitle": "At the End of the Day, it is Your Body",
+      "director": "Regia non specificata",
+      "year": 2026,
+      "duration": 110,
+      "country": "Internazionale",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "compagnia-at-the-end-of-the-day-it-is-your-body-2026-12-01-1830",
+          "cinemaId": "compagnia",
+          "date": "2026-12-01",
+          "time": "18:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        },
+        {
+          "id": "compagnia-at-the-end-of-the-day-it-is-your-body-2026-12-02-1830",
+          "cinemaId": "compagnia",
+          "date": "2026-12-02",
+          "time": "18:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "alpha",
+      "title": "Alpha",
+      "originalTitle": "Alpha",
+      "director": "Albert Hughes",
+      "year": 2018,
+      "duration": 96,
+      "country": "Canada / United States",
+      "imdbRating": "6.6",
+      "rottenTomatoes": null,
+      "synopsis": "Dopo una battuta di caccia finita male, un giovane uomo delle caverne lotta contro una serie di ostacoli per ritrovare la strada di casa. Un'emozionante storia di crescita ed iniziazione arricchita dal forte rapporto tra il protagonista e un lupo.",
+      "awards": "2 wins total",
+      "showtimes": [
+        {
+          "id": "compagnia-alpha-2026-12-01-2030",
+          "cinemaId": "compagnia",
+          "date": "2026-12-01",
+          "time": "20:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        },
+        {
+          "id": "compagnia-alpha-2026-12-02-2030",
+          "cinemaId": "compagnia",
+          "date": "2026-12-02",
+          "time": "20:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "minotaur-nel-labirinto-del-potere",
+      "title": "Minotaur – Nel labirinto del potere",
+      "originalTitle": "Minotaure",
+      "director": "Andrej Zvjagincev",
+      "year": 2026,
+      "duration": 142,
+      "country": "France / Latvia",
+      "imdbRating": "7.6",
+      "rottenTomatoes": null,
+      "synopsis": "Russia, 2022. Quando Gleb, un direttore aziendale di successo, si trova assediato da crescenti pressioni aziendali e da un mondo sempre più instabile, il crollo della sua vita ordinata precipita verso la violenza.",
+      "awards": "2 nominations total",
+      "showtimes": [
+        {
+          "id": "compagnia-minotaur-nel-labirinto-del-potere-2026-12-03-2030",
+          "cinemaId": "compagnia",
+          "date": "2026-12-03",
+          "time": "20:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        },
+        {
+          "id": "compagnia-minotaur-nel-labirinto-del-potere-2026-12-04-2030",
+          "cinemaId": "compagnia",
+          "date": "2026-12-04",
+          "time": "20:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "il-grande-dittatore",
+      "title": "IL GRANDE DITTATORE",
+      "originalTitle": "The Great Dictator",
+      "director": "Charlie Chaplin",
+      "year": 1940,
+      "duration": 126,
+      "country": "United States",
+      "imdbRating": "8.4",
+      "rottenTomatoes": null,
+      "synopsis": "In Tomania il dittatore Adenoid Hynkel scatena la repressione contro gli ebrei. La bella Hannah e il suo innamorato, un barbiere straordinariamente somigliante a Hynkel, fuggono. Il barbiere, dapprima catturato, scappa dal lager e si imbatte per caso nel vero dittatore che viene arrestato in vece sua. Dai microfoni del führer il barbiere pronuncia al mondo un lungo messaggio di pace e speranza.  Primo film interamente parlato di Chaplin, è una geniale satira antinazista realizzata quando le armate del Terzo Reich avevano ormai soggiogato l'intera Europa. Tra le sequenze da antologia, la danza di Hynkel con il mappamondo e i duetti con Napoloni/ Mussolini.",
+      "awards": "Nominated for 5 Oscars. 7 wins & 6 nominations total",
+      "showtimes": [
+        {
+          "id": "castello-il-grande-dittatore-2026-12-03-2115",
+          "cinemaId": "castello",
+          "date": "2026-12-03",
+          "time": "21:15",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemacastello.it/"
+        }
+      ]
+    },
+    {
+      "id": "fatherland",
+      "title": "Fatherland",
+      "originalTitle": "Fatherland",
+      "director": "Christopher Menaul",
+      "year": 1994,
+      "duration": 106,
+      "country": "United States",
+      "imdbRating": "6.4",
+      "rottenTomatoes": null,
+      "synopsis": "Dopo aver vinto la Seconda Guerra Mondiale, la Germania nazista negli anni ’60 è ancora in lotta contro la Russia e necessita disperatamente dell’alleanza degli Stati Uniti, per vincere definitivamente la macchina da guerra di Stalin. Un detective nazista della omicidi, Xavier March, indaga sulla misteriosa morte di un ufficiale del partito nazista, e scopre un collegamento con l’olocausto degli ebrei della seconda guerra mondiale. Con l’aiuto di un giornalista americano, March riesce a scoprire tutta la verità su ciò che accadde agli ebrei, una verità che potrebbe compromettere il processo di pace con gli USA.",
+      "awards": "Nominated for 1 Primetime Emmy. 3 wins & 5 nominations total",
+      "showtimes": [
+        {
+          "id": "compagnia-fatherland-2026-12-04-2100",
+          "cinemaId": "compagnia",
+          "date": "2026-12-04",
+          "time": "21:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        },
+        {
+          "id": "compagnia-fatherland-2026-12-05-2100",
+          "cinemaId": "compagnia",
+          "date": "2026-12-05",
+          "time": "21:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "quando-la-moglie-e-in-vacanza",
+      "title": "QUANDO LA MOGLIE E’ IN VACANZA",
+      "originalTitle": "The Seven Year Itch",
+      "director": "Billy Wilder",
+      "year": 1955,
+      "duration": 105,
+      "country": "United States",
+      "imdbRating": "7.0",
+      "rottenTomatoes": null,
+      "synopsis": "È il desiderio del settimo anno. Rimasto solo in casa (la famiglia è in villeggiatura), funzionario editoriale è messo a dura prova dalla procace e svampita vicina di casa. Resisterà la sua virtù? Commedia satirica sulle ossessioni erotiche dell'americano medio con cui Wilder traccia una feroce critica del consumismo e dei miti del mezzo secolo sulla scorta di una commedia (1952) di George Axelrod di cui mantiene l'impianto teatrale, pur facendone il film più metacinematografico della sua carriera con frequenti citazioni e rimandi parodistici ad altri film. Una delle migliori interpretazioni di M. Monroe.",
+      "awards": "Nominated for 1 BAFTA Award. 2 wins & 3 nominations total",
+      "showtimes": [
+        {
+          "id": "castello-quando-la-moglie-e-in-vacanza-2026-12-05-1800",
+          "cinemaId": "castello",
+          "date": "2026-12-05",
+          "time": "18:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemacastello.it/"
+        }
+      ]
+    },
+    {
+      "id": "kumhar-s-magic-clay-weeps-softly",
+      "title": "Kumhar’s Magic Clay Weeps Softly",
+      "originalTitle": "Kumhar’s Magic Clay Weeps Softly",
+      "director": "Regia non specificata",
+      "year": 2026,
+      "duration": 110,
+      "country": "Internazionale",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "compagnia-kumhar-s-magic-clay-weeps-softly-2026-12-06-1830",
+          "cinemaId": "compagnia",
+          "date": "2026-12-06",
+          "time": "18:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        },
+        {
+          "id": "compagnia-kumhar-s-magic-clay-weeps-softly-2026-12-07-1830",
+          "cinemaId": "compagnia",
+          "date": "2026-12-07",
+          "time": "18:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "the-great-shamsuddin-family",
+      "title": "The Great Shamsuddin Family",
+      "originalTitle": "द ग्रेट शम्सुद्दीन फ़ैमिली",
+      "director": "Anusha Rizvi",
+      "year": 2025,
+      "duration": 97,
+      "country": "India",
+      "imdbRating": "7.3",
+      "rottenTomatoes": null,
+      "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
+      "awards": "1 win & 15 nominations total",
+      "showtimes": [
+        {
+          "id": "compagnia-the-great-shamsuddin-family-2026-12-06-2030",
+          "cinemaId": "compagnia",
+          "date": "2026-12-06",
+          "time": "20:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        },
+        {
+          "id": "compagnia-the-great-shamsuddin-family-2026-12-07-2030",
+          "cinemaId": "compagnia",
+          "date": "2026-12-07",
+          "time": "20:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "loving-karma",
+      "title": "Loving Karma",
+      "originalTitle": "Loving Karma",
+      "director": "Johnny Burke, Andrew Hinton",
+      "year": 2026,
+      "duration": 85,
+      "country": "India / United Kingdom",
+      "imdbRating": "6.8",
+      "rottenTomatoes": null,
+      "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "compagnia-loving-karma-2026-12-08-1500",
+          "cinemaId": "compagnia",
+          "date": "2026-12-08",
+          "time": "15:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        },
+        {
+          "id": "compagnia-loving-karma-2026-12-09-1500",
+          "cinemaId": "compagnia",
+          "date": "2026-12-09",
+          "time": "15:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "konark-the-sun-temple",
+      "title": "Konark – The Sun Temple",
+      "originalTitle": "Konark – The Sun Temple",
+      "director": "Regia non specificata",
+      "year": 2026,
+      "duration": 110,
+      "country": "Internazionale",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "compagnia-konark-the-sun-temple-2026-12-08-1630",
+          "cinemaId": "compagnia",
+          "date": "2026-12-08",
+          "time": "16:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        },
+        {
+          "id": "compagnia-konark-the-sun-temple-2026-12-09-1630",
+          "cinemaId": "compagnia",
+          "date": "2026-12-09",
+          "time": "16:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "a-song-for-birsa",
+      "title": "A Song for Birsa",
+      "originalTitle": "A Song for Birsa",
+      "director": "Regia non specificata",
+      "year": 2026,
+      "duration": 18,
+      "country": "India",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "compagnia-a-song-for-birsa-2026-12-08-1630",
+          "cinemaId": "compagnia",
+          "date": "2026-12-08",
+          "time": "16:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        },
+        {
+          "id": "compagnia-a-song-for-birsa-2026-12-09-1630",
+          "cinemaId": "compagnia",
+          "date": "2026-12-09",
+          "time": "16:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "shob-bhooturey",
+      "title": "Shob Bhooturey",
+      "originalTitle": "Shob Bhooturey",
+      "director": "Birsa Dasgupta",
+      "year": 2017,
+      "duration": 108,
+      "country": "India",
+      "imdbRating": "5.3",
+      "rottenTomatoes": null,
+      "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
+      "awards": "1 nomination",
+      "showtimes": [
+        {
+          "id": "compagnia-shob-bhooturey-2026-12-08-1730",
+          "cinemaId": "compagnia",
+          "date": "2026-12-08",
+          "time": "17:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        },
+        {
+          "id": "compagnia-shob-bhooturey-2026-12-09-1730",
+          "cinemaId": "compagnia",
+          "date": "2026-12-09",
+          "time": "17:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "52-blue",
+      "title": "52 Blue",
+      "originalTitle": "52 Blue",
+      "director": "Ali El Arabi",
+      "year": 2026,
+      "duration": 91,
+      "country": "Egypt / United Arab Emirates",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "compagnia-52-blue-2026-12-08-2030",
+          "cinemaId": "compagnia",
+          "date": "2026-12-08",
+          "time": "20:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        },
+        {
+          "id": "compagnia-52-blue-2026-12-09-2030",
+          "cinemaId": "compagnia",
+          "date": "2026-12-09",
+          "time": "20:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "the-rossellinis",
+      "title": "The Rossellinis",
+      "originalTitle": "The Rossellinis",
+      "director": "Alessandro Rossellini",
+      "year": 2021,
+      "duration": 90,
+      "country": "Italy / Latvia",
+      "imdbRating": "6.6",
+      "rottenTomatoes": null,
+      "synopsis": "La famiglia di Roberto Rossellini si racconta davanti alla telecamera del nipote Alessandro.",
+      "awards": "1 win & 2 nominations",
+      "showtimes": [
+        {
+          "id": "compagnia-the-rossellinis-2026-12-10-1500",
+          "cinemaId": "compagnia",
+          "date": "2026-12-10",
+          "time": "15:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "dear-tillo",
+      "title": "Dear Tillo",
+      "originalTitle": "Dear Tillo",
+      "director": "Regia non specificata",
+      "year": 2026,
+      "duration": 110,
+      "country": "Internazionale",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "compagnia-dear-tillo-2026-12-10-1600",
+          "cinemaId": "compagnia",
+          "date": "2026-12-10",
+          "time": "16:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "jaaman",
+      "title": "Jaaman",
+      "originalTitle": "Jaaman",
+      "director": "Regia non specificata",
+      "year": 2026,
+      "duration": 110,
+      "country": "Internazionale",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "compagnia-jaaman-2026-12-10-1600",
+          "cinemaId": "compagnia",
+          "date": "2026-12-10",
+          "time": "16:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "jalebi",
+      "title": "Jalebi",
+      "originalTitle": "JALEBI",
+      "director": "Vaibhav",
+      "year": 2025,
+      "duration": 4,
+      "country": "Internazionale",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "compagnia-jalebi-2026-12-10-1600",
+          "cinemaId": "compagnia",
+          "date": "2026-12-10",
+          "time": "16:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "dhund-the-fog-within",
+      "title": "Dhund - The Fog Within",
+      "originalTitle": "Dhund - The Fog Within",
+      "director": "Pranab K Aich",
+      "year": 2026,
+      "duration": 12,
+      "country": "India",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "compagnia-dhund-the-fog-within-2026-12-10-1700",
+          "cinemaId": "compagnia",
+          "date": "2026-12-10",
+          "time": "17:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "garima",
+      "title": "Garima",
+      "originalTitle": "الجريمة الضاحكة",
+      "director": "Nagdy Hafez",
+      "year": 1963,
+      "duration": 94,
+      "country": "Egypt",
+      "imdbRating": "7.5",
+      "rottenTomatoes": null,
+      "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "compagnia-garima-2026-12-10-1700",
+          "cinemaId": "compagnia",
+          "date": "2026-12-10",
+          "time": "17:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "calorie",
+      "title": "Calorie",
+      "originalTitle": "Calorie",
+      "director": "Eisha Marjara",
+      "year": 2025,
+      "duration": 110,
+      "country": "Canada",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "compagnia-calorie-2026-12-10-1700",
+          "cinemaId": "compagnia",
+          "date": "2026-12-10",
+          "time": "17:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "sandokan-ep-1",
+      "title": "Sandokan – Ep.1",
+      "originalTitle": "Sandokan – Ep.1",
+      "director": "Regia non specificata",
+      "year": 2026,
+      "duration": 110,
+      "country": "Internazionale",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "compagnia-sandokan-ep-1-2026-12-10-1900",
+          "cinemaId": "compagnia",
+          "date": "2026-12-10",
+          "time": "19:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
         }
       ]
     }

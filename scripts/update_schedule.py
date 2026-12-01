@@ -18,6 +18,7 @@ CACHE_PATH = "scripts/cache_film.json"
 
 ROME_TZ = ZoneInfo("Europe/Rome")
 ACTIVE_GEMINI_ENDPOINT = None  # tuple: (api_version, model_name)
+DEFAULT_SYNOPSIS = "In programmazione nelle sale d'essai dell'area fiorentina."
 
 HTTP_HEADERS = {
     "User-Agent": (
@@ -167,6 +168,96 @@ def clean_italian_title(raw_title: str) -> str:
     return re.sub(r"\s+", " ", title).strip(" -–—•:|“”\"")
 
 
+def filter_named_awards(raw_awards: str):
+    """
+    Keeps ONLY awards/nominations that explicitly name a prize (e.g. Oscar, BAFTA, Golden Globe).
+    Strips generic OMDb counts like '1 win total', '2 nominations total', '3 wins & 4 nominations total'.
+    """
+    if not raw_awards:
+        return None
+    text = str(raw_awards).strip()
+    if not text or text.upper() == "N/A":
+        return None
+
+    # Split into sentences and remove any generic count-only sentence
+    generic_re = re.compile(
+        r"^(?:Another\s+)?\d+\s+(?:wins?|nominations?)(?:\s*(?:&|and)\s*\d+\s+(?:wins?|nominations?))?(?:\s+total)?\.?$",
+        flags=re.IGNORECASE,
+    )
+    named_parts = []
+    for part in re.split(r"\.\s*", text):
+        p = part.strip(" .")
+        if not p:
+            continue
+        if generic_re.match(p):
+            continue
+        named_parts.append(p)
+
+    if not named_parts:
+        return None
+    return ". ".join(named_parts)
+
+
+def call_gemini_text(prompt: str, json_mode: bool = False) -> str:
+    global ACTIVE_GEMINI_ENDPOINT
+    if not GEMINI_API_KEY:
+        return ""
+
+    candidates = [ACTIVE_GEMINI_ENDPOINT] if ACTIVE_GEMINI_ENDPOINT else get_candidate_gemini_models()
+
+    for api_ver, model_name in candidates:
+        url = gemini_url(api_ver, f"models/{model_name}:generateContent")
+        gen_cfg = {"temperature": 0.1}
+        if json_mode:
+            gen_cfg["responseMimeType"] = "application/json"
+        payload = {
+            "contents": [{"parts": [{"text": prompt}]}],
+            "generationConfig": gen_cfg,
+        }
+
+        for attempt in range(2):
+            try:
+                status, body = http_request(url, method="POST", payload=payload, timeout=40)
+                if status in (429, 503) and attempt == 0:
+                    time.sleep(6)
+                    continue
+                if 200 <= status < 300:
+                    resp_json = json.loads(body)
+                    parts = (
+                        resp_json.get("candidates", [{}])[0]
+                        .get("content", {})
+                        .get("parts", [])
+                    )
+                    if not parts or "text" not in parts[0]:
+                        break
+                    if not ACTIVE_GEMINI_ENDPOINT:
+                        ACTIVE_GEMINI_ENDPOINT = (api_ver, model_name)
+                        print(f"[INFO] Modello Gemini selezionato: {api_ver}/{model_name}")
+                    return parts[0]["text"].strip()
+                else:
+                    if ACTIVE_GEMINI_ENDPOINT == (api_ver, model_name):
+                        ACTIVE_GEMINI_ENDPOINT = None
+                    break
+            except Exception:
+                if ACTIVE_GEMINI_ENDPOINT == (api_ver, model_name):
+                    ACTIVE_GEMINI_ENDPOINT = None
+                break
+
+    return ""
+
+
+def translate_synopsis_to_italian(english_plot: str, title: str) -> str:
+    if not english_plot or not GEMINI_API_KEY:
+        return english_plot
+    prompt = (
+        f"Traduci in italiano naturale e scorrevole questa breve sinossi del film '{title}'. "
+        "Restituisci SOLO il testo tradotto in 2-3 frasi, senza virgolette né introduzioni:\n\n"
+        f"{english_plot[:1200]}"
+    )
+    translated = call_gemini_text(prompt, json_mode=False)
+    return translated.strip(" \"“”") if translated else english_plot
+
+
 class FallbackHTMLCleaner(HTMLParser):
     """Used only if Playwright is unavailable."""
     SKIP_TAGS = {"script", "style", "svg", "noscript", "footer", "nav"}
@@ -176,7 +267,7 @@ class FallbackHTMLCleaner(HTMLParser):
         self.base_url = base_url
         self.skip_depth = 0
         self.lines = []
-        self.links = []  # (href, text)
+        self.links = []
         self._cur_href = None
         self._cur_link_text = []
 
@@ -226,7 +317,6 @@ class FallbackHTMLCleaner(HTMLParser):
 
 
 def render_all_cinemas_with_playwright(cinemas: list) -> dict:
-    """Renders JS-heavy cinema pages in headless Chromium so Elementor/WordPress calendars appear."""
     results = {}
     try:
         from playwright.sync_api import sync_playwright
@@ -235,7 +325,6 @@ def render_all_cinemas_with_playwright(cinemas: list) -> dict:
         return results
 
     js_extract = """() => {
-        // Insert spaces inside spans so adjacent tags like <span>Oggi</span><span>19:00</span> don't glue together
         document.querySelectorAll('span, a, strong, time, td, li').forEach(el => {
             el.insertAdjacentText('beforebegin', ' ');
             el.insertAdjacentText('afterend', ' ');
@@ -281,7 +370,6 @@ def render_all_cinemas_with_playwright(cinemas: list) -> dict:
                 try:
                     page.goto(u, wait_until="domcontentloaded", timeout=30000)
                     page.wait_for_timeout(3500)
-                    # Scroll down to trigger lazy-loaded Elementor / calendar widgets
                     page.evaluate("window.scrollTo(0, document.body.scrollHeight / 2)")
                     page.wait_for_timeout(1000)
                     data = page.evaluate(js_extract)
@@ -326,16 +414,13 @@ def fetch_fallback_text(cinema: dict) -> str:
 
 
 def parse_spazio_alfieri_deterministic(page_text: str, today_rome: date, shop_url: str) -> list:
-    """Directly parses Spazio Alfieri's 'Calendario / Cinema' block so zero shows are missed."""
     shows = []
     cal_idx = page_text.lower().find("calendario / cinema")
     target = page_text[cal_idx:] if cal_idx >= 0 else page_text
 
-    # Normalize newlines into tokens to scan month headers + day headers
     cur_year = today_rome.year
     cur_month = today_rome.month
 
-    # Pattern matches optional Month+Year before Day+Weekday @ timestamp, followed by content up to next day header or footer
     header_re = re.compile(
         r"(?:(Gen|Feb|Mar|Apr|Mag|Giu|Lug|Ago|Set|Ott|Nov|Dic)[a-z]*\s+(20\d{2})\s+)?"
         r"(\d{1,2})\s+(?:Lun|Mar|Mer|Gio|Ven|Sab|Dom)\s*@\s*\d{1,2}:\d{2}\s*(?:am|pm)",
@@ -365,13 +450,11 @@ def parse_spazio_alfieri_deterministic(page_text: str, today_rome: date, shop_ur
             part = part.strip()
             if not part:
                 continue
-            # Match e.g. "Il canto della foresta, 15.45 (ita)" or "La ballata del re delle api, 21.15 (vos)"
             tm = re.search(r"^(.*?)[,\s]+(\d{1,2})[.:](\d{2})(.*)$", part)
             if not tm:
                 continue
             raw_t = tm.group(1).strip(" ,–-|")
             hh, mm = int(tm.group(2)), int(tm.group(3))
-            tail = tm.group(4) or ""
             if not raw_t or not (0 <= hh <= 23 and 0 <= mm <= 59):
                 continue
             ver = "V.O. Sott. Ita" if re.search(r"vos|v\.o|sub|sott", part, re.I) else "Italiano"
@@ -386,7 +469,6 @@ def parse_spazio_alfieri_deterministic(page_text: str, today_rome: date, shop_ur
 
 
 def parse_grotta_deterministic(page_text: str, today_rome: date, shop_url: str) -> list:
-    """Directly parses Multisala Grotta's rendered schedule ('Oggi 19:00 · SALA 3 Mar 01/12 21:15 · SALA 3')."""
     shows = []
     slot_re = re.compile(
         r"(Oggi|(?:Lun|Mar|Mer|Gio|Ven|Sab|Dom)[a-z]*\s*\d{1,2}/\d{1,2})\s*(\d{1,2}:\d{2})\s*·\s*SALA\s*\d+",
@@ -402,7 +484,6 @@ def parse_grotta_deterministic(page_text: str, today_rome: date, shop_url: str) 
         slots = list(slot_re.finditer(ln))
         if not slots:
             continue
-        # Look backwards 1-3 lines for the movie title (skipping duration/genre lines like "93 min Dramma")
         movie_title = None
         for back in range(i - 1, max(-1, i - 5), -1):
             cand = lines[back].strip()
@@ -454,10 +535,6 @@ def parse_grotta_deterministic(page_text: str, today_rome: date, shop_url: str) 
 
 
 def get_candidate_gemini_models() -> list:
-    """
-    Prioritizes fast, high-availability 3.x-flash-lite models on v1beta first!
-    Skips retired 2.5 models (404 for new keys) and congested non-lite 3.x endpoints (503).
-    """
     skip_tokens = ("2.5", "2.0", "1.5", "image", "tts", "audio", "omni", "embedding", "vision", "robotics", "computer-use")
     lite_models = []
     other_flash = []
@@ -482,7 +559,6 @@ def get_candidate_gemini_models() -> list:
     except Exception:
         pass
 
-    # Put 3.5-flash-lite first (proven reliable & fast), then other 3.x-flash-lite, then non-lite fallback
     lite_models.sort(key=lambda p: (0 if "3.5-flash-lite" in p[1] else 1, p[1]))
     ordered = lite_models + other_flash
     if not ordered:
@@ -568,7 +644,6 @@ def validate_and_normalize_item(item: dict, today_str: str, default_shop: str):
 
 
 def extract_showtimes_with_gemini(cinema: dict, page_text: str, today_rome: date) -> list:
-    global ACTIVE_GEMINI_ENDPOINT
     if not GEMINI_API_KEY or not page_text.strip():
         return []
 
@@ -591,60 +666,28 @@ def extract_showtimes_with_gemini(cinema: dict, page_text: str, today_rome: date
         f"TESTO PAGINA:\n{page_text[:36000]}"
     )
 
-    candidates = [ACTIVE_GEMINI_ENDPOINT] if ACTIVE_GEMINI_ENDPOINT else get_candidate_gemini_models()
-
-    for api_ver, model_name in candidates:
-        url = gemini_url(api_ver, f"models/{model_name}:generateContent")
-        payload = {
-            "contents": [{"parts": [{"text": prompt}]}],
-            "generationConfig": {
-                "responseMimeType": "application/json",
-                "temperature": 0.1,
-            },
-        }
-
-        for attempt in range(2):
-            try:
-                status, body = http_request(url, method="POST", payload=payload, timeout=40)
-                if status in (429, 503) and attempt == 0:
-                    time.sleep(6)
-                    continue
-                if 200 <= status < 300:
-                    resp_json = json.loads(body)
-                    parts = (
-                        resp_json.get("candidates", [{}])[0]
-                        .get("content", {})
-                        .get("parts", [])
-                    )
-                    if not parts or "text" not in parts[0]:
-                        break
-                    parsed = parse_json_showtimes(parts[0]["text"])
-                    if not ACTIVE_GEMINI_ENDPOINT:
-                        ACTIVE_GEMINI_ENDPOINT = (api_ver, model_name)
-                        print(f"[INFO] Modello Gemini selezionato: {api_ver}/{model_name}")
-                    valid = []
-                    for raw_item in parsed:
-                        norm = validate_and_normalize_item(raw_item, today_str, cinema["shopUrl"])
-                        if norm:
-                            valid.append(norm)
-                    return valid
-                else:
-                    if ACTIVE_GEMINI_ENDPOINT == (api_ver, model_name):
-                        ACTIVE_GEMINI_ENDPOINT = None
-                    break
-            except Exception:
-                if ACTIVE_GEMINI_ENDPOINT == (api_ver, model_name):
-                    ACTIVE_GEMINI_ENDPOINT = None
-                break
-
-    return []
+    raw_text = call_gemini_text(prompt, json_mode=True)
+    if not raw_text:
+        return []
+    parsed = parse_json_showtimes(raw_text)
+    valid = []
+    for raw_item in parsed:
+        norm = validate_and_normalize_item(raw_item, today_str, cinema["shopUrl"])
+        if norm:
+            valid.append(norm)
+    return valid
 
 
 def enrich_movie_metadata(raw_title: str, cache: dict) -> dict:
     clean = clean_italian_title(raw_title)
     key = clean.lower()
+
+    # Reuse cache ONLY if it already has a real synopsis (not the generic fallback)
     if key in cache:
-        return cache[key]
+        cached = cache[key]
+        cached["awards"] = filter_named_awards(cached.get("awards"))
+        if cached.get("synopsis") and cached.get("synopsis") != DEFAULT_SYNOPSIS:
+            return cached
 
     meta = {
         "title": clean,
@@ -655,11 +698,14 @@ def enrich_movie_metadata(raw_title: str, cache: dict) -> dict:
         "country": "Internazionale",
         "imdbRating": None,
         "rottenTomatoes": None,
-        "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
+        "synopsis": DEFAULT_SYNOPSIS,
         "awards": None,
     }
 
     imdb_id = None
+    english_overview = ""
+    movie_id = None
+
     if TMDB_API_KEY:
         try:
             q_search = urlencode({"api_key": TMDB_API_KEY, "query": clean, "language": "it-IT"})
@@ -697,6 +743,14 @@ def enrich_movie_metadata(raw_title: str, cache: dict) -> dict:
                         if directors:
                             meta["director"] = ", ".join(directors)
                         imdb_id = det.get("external_ids", {}).get("imdb_id")
+
+                    # If Italian synopsis is missing on TMDB, fetch English overview
+                    if meta["synopsis"] == DEFAULT_SYNOPSIS:
+                        q_en = urlencode({"api_key": TMDB_API_KEY, "language": "en-US"})
+                        tmdb_en_url = urlunsplit(("https", "api.themoviedb.org", f"/3/movie/{movie_id}", q_en, ""))
+                        st_en, body_en = http_request(tmdb_en_url, timeout=15)
+                        if st_en == 200:
+                            english_overview = json.loads(body_en).get("overview") or ""
         except Exception as exc:
             print(f"[WARN] TMDB errore su '{clean}': {exc}")
 
@@ -713,10 +767,15 @@ def enrich_movie_metadata(raw_title: str, cache: dict) -> dict:
                     for rating in omdb.get("Ratings", []):
                         if rating.get("Source") == "Rotten Tomatoes":
                             meta["rottenTomatoes"] = rating.get("Value")
-                    if omdb.get("Awards") not in (None, "N/A"):
-                        meta["awards"] = omdb["Awards"]
+                    meta["awards"] = filter_named_awards(omdb.get("Awards"))
+                    if not english_overview and omdb.get("Plot") not in (None, "N/A"):
+                        english_overview = omdb["Plot"]
         except Exception as exc:
             print(f"[WARN] OMDb errore su '{imdb_id}': {exc}")
+
+    # Guarantee Italian synopsis: translate English overview/plot if Italian TMDB was empty
+    if meta["synopsis"] == DEFAULT_SYNOPSIS and english_overview:
+        meta["synopsis"] = translate_synopsis_to_italian(english_overview, clean)
 
     cache[key] = meta
     return meta
@@ -742,7 +801,6 @@ def main():
             print(f"[WARN] {cinema['name']}: nessun testo scaricato.")
             continue
 
-        # Deterministic parsers first for Spazio Alfieri & Multisala Grotta, with Gemini fallback
         shows = []
         if cid == "alfieri":
             shows = parse_spazio_alfieri_deterministic(page_text, today_rome, cinema["shopUrl"])

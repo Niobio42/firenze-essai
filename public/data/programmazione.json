@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T10:44:06.275551+01:00",
+  "lastUpdated": "2026-12-01T10:57:36.427454+01:00",
   "cinemas": [
     {
       "id": "astra",
@@ -46,29 +46,6 @@
   ],
   "movies": [
     {
-      "id": "era-meglio-domani",
-      "title": "ERA MEGLIO DOMANI",
-      "originalTitle": "C'était mieux demain",
-      "director": "Vinciane Millereau",
-      "year": 2025,
-      "duration": 103,
-      "country": "France",
-      "imdbRating": "5.8",
-      "rottenTomatoes": null,
-      "synopsis": "Francia, 1958. Michel lavora in banca come consulente al credito per le imprese, e regolarmente rifiuta prestiti a idee di business che avranno un futuro - come il supermercato, le cinture di sicurezza o l'IKEA - a favore di quelle di breve respiro, ma che confermano la sua idea di mondo. Hélène, sua moglie, resta a casa a cucinare, passare l'aspirapolvere e lavare i panni a mano - finché tramite un concorso non vince una lavatrice \"moderna\". Il figlio Lucien studia latino e si prepara a un avvenire da maschi alfa (nonostante appaia chiaramente come un beta), la figlia Jeanne invece ha davanti a sé l'unica prospettiva di \"sposare bene\": peccato che, a 17 anni, rimanga incinta di André, il figlio dei vicini senz'arte né parte.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "castello-era-meglio-domani-2026-12-01-0000",
-          "cinemaId": "castello",
-          "date": "2026-12-01",
-          "time": "00:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.cinemacastello.it/"
-        }
-      ]
-    },
-    {
       "id": "fjord",
       "title": "Fjord",
       "originalTitle": "Fjord",
@@ -79,7 +56,7 @@
       "imdbRating": "7.6",
       "rottenTomatoes": null,
       "synopsis": "Una famiglia rumeno-norvegese profondamente religiosa si trasferisce in un remoto villaggio tra i fiordi della Norvegia per ricominciare una nuova vita. Quando la figlia maggiore arriva a scuola con alcuni lividi, la comunità e le autorità iniziano a sospettare che l'educazione tradizionale impartita dai genitori possa nascondere abusi. Ne nasce un intenso dramma giudiziario e morale che mette a confronto valori, fede, identità culturale e i limiti della tolleranza.",
-      "awards": "3 wins & 2 nominations total",
+      "awards": null,
       "showtimes": [
         {
           "id": "fiorella-fjord-2026-12-01-1545",
@@ -95,7 +72,7 @@
           "date": "2026-12-01",
           "time": "16:30",
           "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://stensen.org/cinema-astra/"
         },
         {
           "id": "fiorella-fjord-2026-12-01-1830",
@@ -127,7 +104,7 @@
           "date": "2026-12-02",
           "time": "16:15",
           "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://stensen.org/cinema-astra/"
         },
         {
           "id": "astra-fjord-2026-12-02-2115",
@@ -135,7 +112,7 @@
           "date": "2026-12-02",
           "time": "21:15",
           "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://stensen.org/cinema-astra/"
         },
         {
           "id": "astra-fjord-2026-12-03-1615",
@@ -143,7 +120,7 @@
           "date": "2026-12-03",
           "time": "16:15",
           "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://stensen.org/cinema-astra/"
         },
         {
           "id": "astra-fjord-2026-12-04-1600",
@@ -151,7 +128,7 @@
           "date": "2026-12-04",
           "time": "16:00",
           "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://stensen.org/cinema-astra/"
         },
         {
           "id": "astra-fjord-2026-12-04-1845",
@@ -159,7 +136,7 @@
           "date": "2026-12-04",
           "time": "18:45",
           "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://stensen.org/cinema-astra/"
         },
         {
           "id": "astra-fjord-2026-12-04-2130",
@@ -167,7 +144,7 @@
           "date": "2026-12-04",
           "time": "21:30",
           "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://stensen.org/cinema-astra/"
         },
         {
           "id": "astra-fjord-2026-12-05-1600",
@@ -175,7 +152,7 @@
           "date": "2026-12-05",
           "time": "16:00",
           "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://stensen.org/cinema-astra/"
         },
         {
           "id": "astra-fjord-2026-12-05-2130",
@@ -183,7 +160,7 @@
           "date": "2026-12-05",
           "time": "21:30",
           "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://stensen.org/cinema-astra/"
         },
         {
           "id": "astra-fjord-2026-12-06-1515",
@@ -191,7 +168,7 @@
           "date": "2026-12-06",
           "time": "15:15",
           "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://stensen.org/cinema-astra/"
         },
         {
           "id": "astra-fjord-2026-12-06-1800",
@@ -199,7 +176,7 @@
           "date": "2026-12-06",
           "time": "18:00",
           "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://stensen.org/cinema-astra/"
         },
         {
           "id": "astra-fjord-2026-12-07-1515",
@@ -207,7 +184,7 @@
           "date": "2026-12-07",
           "time": "15:15",
           "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://stensen.org/cinema-astra/"
         },
         {
           "id": "astra-fjord-2026-12-07-1800",
@@ -215,7 +192,7 @@
           "date": "2026-12-07",
           "time": "18:00",
           "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://stensen.org/cinema-astra/"
         },
         {
           "id": "compagnia-fjord-2026-12-07-1800",
@@ -231,7 +208,7 @@
           "date": "2026-12-08",
           "time": "18:30",
           "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://stensen.org/cinema-astra/"
         },
         {
           "id": "astra-fjord-2026-12-08-2115",
@@ -239,7 +216,7 @@
           "date": "2026-12-08",
           "time": "21:15",
           "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://stensen.org/cinema-astra/"
         },
         {
           "id": "astra-fjord-2026-12-09-1615",
@@ -247,7 +224,7 @@
           "date": "2026-12-09",
           "time": "16:15",
           "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://stensen.org/cinema-astra/"
         }
       ]
     },
@@ -262,7 +239,7 @@
       "imdbRating": "7.8",
       "rottenTomatoes": null,
       "synopsis": "Un nonno, suo figlio e il figlio del figlio: Michel, Vincent (il regista) e Simon. Tre maschi di età diverse che condividono l'esperienza, più che consapevoli della sua rarità, di osservare da vicinissimo la natura. Rispettandola. Nelle foreste di conifere del dipartimento francese dei Vosgi, come a una base sicura dopo le loro esplorazioni, tornano in una baita di legno illuminata solo da candele. Tra i tre si compie la trasmissione della passione per animali e ambiente, in uno scambio continuo di saperi e curiosità. Un patrimonio di storie tramandate per via orale e di esperienze, rilevazione sul campo. Per Michel la scintilla è scattata, tanti anni prima, con l'avvistamento di un gallo cedrone, razza ormai scomparsa da quei territori.",
-      "awards": "3 wins & 6 nominations total",
+      "awards": null,
       "showtimes": [
         {
           "id": "alfieri-il-canto-della-foresta-2026-12-01-1545",
@@ -371,7 +348,7 @@
       "imdbRating": "7.6",
       "rottenTomatoes": null,
       "synopsis": "Ricky e la sua famiglia combattono contro i debiti dopo il tracollo finanziario del 2008. Una nuova opportunità appare all'orizzonte grazie a un furgone nuovo che offre a Ricky la possibilità di lavorare come corriere per una ditta in franchise. Si tratta di un lavoro duro ma quello della moglie come badante non è da meno. L'unità familiare è forte ma quando entrambi prendono strade diverse tutto sembra andare verso un inevitabile punto di rottura.",
-      "awards": "Nominated for 1 BAFTA Award. 10 wins & 22 nominations total",
+      "awards": "Nominated for 1 BAFTA Award",
       "showtimes": [
         {
           "id": "alfieri-sorry-we-missed-you-2026-12-01-1730",
@@ -410,7 +387,7 @@
           "date": "2026-12-03",
           "time": "11:00",
           "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://stensen.org/cinema-astra/"
         },
         {
           "id": "astra-se-domani-non-torno-2026-12-04-1100",
@@ -418,7 +395,7 @@
           "date": "2026-12-04",
           "time": "11:00",
           "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://stensen.org/cinema-astra/"
         },
         {
           "id": "astra-se-domani-non-torno-2026-12-05-1915",
@@ -426,7 +403,7 @@
           "date": "2026-12-05",
           "time": "19:15",
           "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://stensen.org/cinema-astra/"
         },
         {
           "id": "astra-se-domani-non-torno-2026-12-06-1315",
@@ -434,7 +411,7 @@
           "date": "2026-12-06",
           "time": "13:15",
           "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://stensen.org/cinema-astra/"
         },
         {
           "id": "astra-se-domani-non-torno-2026-12-08-1315",
@@ -442,7 +419,7 @@
           "date": "2026-12-08",
           "time": "13:15",
           "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://stensen.org/cinema-astra/"
         }
       ]
     },
@@ -534,7 +511,7 @@
           "date": "2026-12-01",
           "time": "21:00",
           "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://stensen.org/cinema-astra/"
         }
       ]
     },
@@ -549,7 +526,7 @@
       "imdbRating": "7.3",
       "rottenTomatoes": null,
       "synopsis": "Nel cuore delle zone più remote dell'Oklahoma rurale, il carismatico e talentuoso musicista Amziah King guida una strampalata band di bluegrass e gestisce la principale azienda produttrice di miele della zona. Quando la figlia adottiva, con cui non ha più rapporti da tempo, fa ritorno inaspettatamente, Amziah coglie al volo l'occasione per riallacciare i rapporti e creare un'attività di famiglia. Ma il mercato del miele è spietato e i rivali di Amziah minacciano di distruggere tutto ciò che ha costruito.",
-      "awards": "1 nomination total",
+      "awards": null,
       "showtimes": [
         {
           "id": "alfieri-la-ballata-del-re-delle-api-2026-12-01-2115",
@@ -558,29 +535,6 @@
           "time": "21:15",
           "version": "V.O. Sott. Ita",
           "ticketUrl": "https://www.spazioalfieri.it/"
-        }
-      ]
-    },
-    {
-      "id": "lorenzo-l-incredibile-avventura-di-jov",
-      "title": "LORENZO - L'INCREDIBILE AVVENTURA DI JOV",
-      "originalTitle": "Lorenzo - L’incredibile avventura di Jovanotti",
-      "director": "Dario Zonta, Carlo Zoratti",
-      "year": 2026,
-      "duration": 83,
-      "country": "Italy",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "Il racconto di una vita straordinaria: le canzoni, il successo, i viaggi, la bici, dalla piccola radio locale alle folle oceaniche di pubblico. Il film attraversa ciò che conosciamo e arriva in un luogo più intimo, segreto, sorprendente. Dove l’artista che tutti conosciamo diventa la persona che pochissimi hanno davvero incontrato.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "grotta-lorenzo-l-incredibile-avventura-di-jov-2026-12-01-2115",
-          "cinemaId": "grotta",
-          "date": "2026-12-01",
-          "time": "21:15",
-          "version": "Italiano",
-          "ticketUrl": "https://www.grotta.it/programmazione/"
         }
       ]
     },
@@ -595,7 +549,7 @@
       "imdbRating": null,
       "rottenTomatoes": null,
       "synopsis": "Antonio, fuggito molti anni fa da Napoli, ha costruito a Milano una famiglia e una carriera di successo, lontano da sua madre Angela, una donna esagerata nel bene e nel male, irresistibile, antica e ostile come poche, che lo ha raggiunto per Natale e sembra decisa a restare. La cena della Vigilia diventa così un campo di battaglia emotivo, comico e feroce al tempo stesso che fa riemergere un passato di sopraffazioni e incomprensioni. Con un tenace cappone che non vuole saperne di finire in pentola, una figlia che non si sa se mai arriverà e un illustre ospite inatteso, la serata si trasforma in una resa dei conti tra madre e figlio destinata a cambiare per sempre il senso del loro legame: un amore che brucia come un fuoco dentro e che mai si consuma, neppure andando via.",
-      "awards": "1 nomination total",
+      "awards": null,
       "showtimes": [
         {
           "id": "grotta-il-fuoco-che-ti-porti-dentro-2026-12-01-2115",
@@ -631,6 +585,29 @@
       ]
     },
     {
+      "id": "lorenzo-l-incredibile-avventura-di-jov",
+      "title": "LORENZO - L'INCREDIBILE AVVENTURA DI JOV",
+      "originalTitle": "Lorenzo - L’incredibile avventura di Jovanotti",
+      "director": "Dario Zonta, Carlo Zoratti",
+      "year": 2026,
+      "duration": 83,
+      "country": "Italy",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "Il racconto di una vita straordinaria: le canzoni, il successo, i viaggi, la bici, dalla piccola radio locale alle folle oceaniche di pubblico. Il film attraversa ciò che conosciamo e arriva in un luogo più intimo, segreto, sorprendente. Dove l’artista che tutti conosciamo diventa la persona che pochissimi hanno davvero incontrato.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "grotta-lorenzo-l-incredibile-avventura-di-jov-2026-12-01-2115",
+          "cinemaId": "grotta",
+          "date": "2026-12-01",
+          "time": "21:15",
+          "version": "Italiano",
+          "ticketUrl": "https://www.grotta.it/programmazione/"
+        }
+      ]
+    },
+    {
       "id": "l-essere-amato",
       "title": "L’essere amato",
       "originalTitle": "El ser querido",
@@ -650,46 +627,6 @@
           "time": "16:45",
           "version": "Italiano",
           "ticketUrl": "https://www.spazioalfieri.it/"
-        },
-        {
-          "id": "castello-l-essere-amato-2026-12-04-0000",
-          "cinemaId": "castello",
-          "date": "2026-12-04",
-          "time": "00:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.cinemacastello.it/"
-        },
-        {
-          "id": "castello-l-essere-amato-2026-12-05-0000",
-          "cinemaId": "castello",
-          "date": "2026-12-05",
-          "time": "00:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.cinemacastello.it/"
-        },
-        {
-          "id": "castello-l-essere-amato-2026-12-06-0000",
-          "cinemaId": "castello",
-          "date": "2026-12-06",
-          "time": "00:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.cinemacastello.it/"
-        },
-        {
-          "id": "castello-l-essere-amato-2026-12-07-0000",
-          "cinemaId": "castello",
-          "date": "2026-12-07",
-          "time": "00:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.cinemacastello.it/"
-        },
-        {
-          "id": "castello-l-essere-amato-2026-12-08-0000",
-          "cinemaId": "castello",
-          "date": "2026-12-08",
-          "time": "00:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.cinemacastello.it/"
         }
       ]
     },
@@ -704,7 +641,7 @@
       "imdbRating": "7.7",
       "rottenTomatoes": null,
       "synopsis": "Maddalena Cecconi è decisa a far scritturare a tutti i costi la piccola Maria in un film che sta per essere girato a Cinecittà.",
-      "awards": "1 win & 1 nomination",
+      "awards": null,
       "showtimes": [
         {
           "id": "astra-bellissima-2026-12-02-1900",
@@ -712,7 +649,7 @@
           "date": "2026-12-02",
           "time": "19:00",
           "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://stensen.org/cinema-astra/"
         }
       ]
     },
@@ -750,7 +687,7 @@
       "imdbRating": "7.7",
       "rottenTomatoes": null,
       "synopsis": "Alla fine degli anni '60, quando l'aria vibra a ritmo di rock & roll e le rivolte studentesche stanno cambiando il mondo, il maggiore di due fratelli viene assunto in una prestigiosa redazione dell'emittente radiofonica pubblica e in breve tempo si ritrova invischiato in un pericoloso conflitto tra i giornalisti e i servizi segreti. Ben presto, un vortice di eventi metterà in pericolo le vite di tutti. Il protagonista si ritrova davanti a una scelta difficile: proteggere il fratello o lottare per la verità e per i suoi colleghi?",
-      "awards": "20 wins & 18 nominations total",
+      "awards": null,
       "showtimes": [
         {
           "id": "alfieri-radio-praga-2026-12-02-2115",
@@ -772,8 +709,8 @@
       "country": "United States",
       "imdbRating": "5.2",
       "rottenTomatoes": null,
-      "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
-      "awards": "1 win total",
+      "synopsis": "Alla fine di una festa in una notte d'estate, il tasso di immaturità sale alle stelle tra un gruppo di ragazzi sulla ventina, mentre si infangano le reputazioni e, naturalmente, scoppia l'attesa rissa da ubriachi.",
+      "awards": null,
       "showtimes": [
         {
           "id": "astra-four-letter-words-2026-12-03-1900",
@@ -781,7 +718,7 @@
           "date": "2026-12-03",
           "time": "19:00",
           "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://stensen.org/cinema-astra/"
         }
       ]
     },
@@ -850,7 +787,7 @@
       "imdbRating": "6.3",
       "rottenTomatoes": null,
       "synopsis": "Una classe di liceali si reca a Pompei alla scoperta delle rovine e dei corpi pietrificati dal Vesuvio. Il viaggio si trasforma in un momento unico in cui la forza della giovinezza incontra un mondo congelato nel tempo. I loro desideri cominciano ad affiorare con intensità inaspettata, conducendoli verso una frattura irreversibile.",
-      "awards": "2 nominations total",
+      "awards": null,
       "showtimes": [
         {
           "id": "astra-la-gradiva-2026-12-03-2100",
@@ -858,7 +795,7 @@
           "date": "2026-12-03",
           "time": "21:00",
           "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://stensen.org/cinema-astra/"
         },
         {
           "id": "astra-la-gradiva-2026-12-08-1030",
@@ -866,7 +803,7 @@
           "date": "2026-12-08",
           "time": "10:30",
           "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://stensen.org/cinema-astra/"
         }
       ]
     },
@@ -881,7 +818,7 @@
       "imdbRating": "8.4",
       "rottenTomatoes": null,
       "synopsis": "In Tomania il dittatore Adenoid Hynkel scatena la repressione contro gli ebrei. La bella Hannah e il suo innamorato, un barbiere straordinariamente somigliante a Hynkel, fuggono. Il barbiere, dapprima catturato, scappa dal lager e si imbatte per caso nel vero dittatore che viene arrestato in vece sua. Dai microfoni del führer il barbiere pronuncia al mondo un lungo messaggio di pace e speranza.  Primo film interamente parlato di Chaplin, è una geniale satira antinazista realizzata quando le armate del Terzo Reich avevano ormai soggiogato l'intera Europa. Tra le sequenze da antologia, la danza di Hynkel con il mappamondo e i duetti con Napoloni/ Mussolini.",
-      "awards": "Nominated for 5 Oscars. 7 wins & 6 nominations total",
+      "awards": "Nominated for 5 Oscars",
       "showtimes": [
         {
           "id": "castello-il-grande-dittatore-2026-12-03-2115",
@@ -904,7 +841,7 @@
       "imdbRating": "7.2",
       "rottenTomatoes": null,
       "synopsis": "Avvelenata da una macchia di petrolio, una gabbiana riesce ad affidare il proprio uovo ad un gatto facendosi promettere di prendersi cura e di insegnare a volare al nascituro.",
-      "awards": "2 wins",
+      "awards": null,
       "showtimes": [
         {
           "id": "alfieri-la-gabbianella-e-il-gatto-2026-12-04-1500",
@@ -943,7 +880,7 @@
       "imdbRating": "7.0",
       "rottenTomatoes": null,
       "synopsis": "È il desiderio del settimo anno. Rimasto solo in casa (la famiglia è in villeggiatura), funzionario editoriale è messo a dura prova dalla procace e svampita vicina di casa. Resisterà la sua virtù? Commedia satirica sulle ossessioni erotiche dell'americano medio con cui Wilder traccia una feroce critica del consumismo e dei miti del mezzo secolo sulla scorta di una commedia (1952) di George Axelrod di cui mantiene l'impianto teatrale, pur facendone il film più metacinematografico della sua carriera con frequenti citazioni e rimandi parodistici ad altri film. Una delle migliori interpretazioni di M. Monroe.",
-      "awards": "Nominated for 1 BAFTA Award. 2 wins & 3 nominations total",
+      "awards": "Nominated for 1 BAFTA Award",
       "showtimes": [
         {
           "id": "castello-quando-la-moglie-e-in-vacanza-2026-12-05-1800",
@@ -965,8 +902,8 @@
       "country": "Iran / Norway",
       "imdbRating": null,
       "rottenTomatoes": null,
-      "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
-      "awards": "2 wins total",
+      "synopsis": "A vent'anni Maryam è fuggita dall'Iran nascosta in una pelle di pecora. Decenni dopo, ora residente negli Stati Uniti, resta legata alla casa in cui non può più fare ritorno. Attraverso le telecamere di sorveglianza installate nell'abitazione dei suoi anziani genitori, i flussi video intermittenti diventano la sua unica finestra su un mondo lasciato alle spalle.",
+      "awards": null,
       "showtimes": [
         {
           "id": "astra-gli-uccelli-del-monte-qaf-2026-12-06-1100",
@@ -974,7 +911,7 @@
           "date": "2026-12-06",
           "time": "11:00",
           "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://stensen.org/cinema-astra/"
         },
         {
           "id": "astra-gli-uccelli-del-monte-qaf-2026-12-08-1515",
@@ -982,7 +919,7 @@
           "date": "2026-12-08",
           "time": "15:15",
           "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://stensen.org/cinema-astra/"
         }
       ]
     },
@@ -996,8 +933,8 @@
       "country": "United States",
       "imdbRating": "7.0",
       "rottenTomatoes": null,
-      "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
-      "awards": "6 wins & 6 nominations total",
+      "synopsis": "Un",
+      "awards": null,
       "showtimes": [
         {
           "id": "astra-starlet-2026-12-06-2100",
@@ -1005,7 +942,7 @@
           "date": "2026-12-06",
           "time": "21:00",
           "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://stensen.org/cinema-astra/"
         },
         {
           "id": "astra-starlet-2026-12-09-1900",
@@ -1013,7 +950,7 @@
           "date": "2026-12-09",
           "time": "19:00",
           "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://stensen.org/cinema-astra/"
         }
       ]
     },
@@ -1028,7 +965,7 @@
       "imdbRating": "7.6",
       "rottenTomatoes": null,
       "synopsis": "Russia, 2022. Quando Gleb, un direttore aziendale di successo, si trova assediato da crescenti pressioni aziendali e da un mondo sempre più instabile, il crollo della sua vita ordinata precipita verso la violenza.",
-      "awards": "2 nominations total",
+      "awards": null,
       "showtimes": [
         {
           "id": "compagnia-minotaur-nel-labirinto-del-potere-2026-12-07-2030",
@@ -1059,7 +996,7 @@
           "date": "2026-12-07",
           "time": "21:00",
           "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://stensen.org/cinema-astra/"
         },
         {
           "id": "astra-il-caso-marie-claire-2026-12-10-1630",
@@ -1067,7 +1004,7 @@
           "date": "2026-12-10",
           "time": "16:30",
           "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://stensen.org/cinema-astra/"
         },
         {
           "id": "astra-il-caso-marie-claire-2026-12-10-2100",
@@ -1075,7 +1012,7 @@
           "date": "2026-12-10",
           "time": "21:00",
           "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://stensen.org/cinema-astra/"
         },
         {
           "id": "astra-il-caso-marie-claire-2026-12-11-1700",
@@ -1083,7 +1020,7 @@
           "date": "2026-12-11",
           "time": "17:00",
           "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://stensen.org/cinema-astra/"
         },
         {
           "id": "astra-il-caso-marie-claire-2026-12-11-1900",
@@ -1091,7 +1028,7 @@
           "date": "2026-12-11",
           "time": "19:00",
           "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://stensen.org/cinema-astra/"
         }
       ]
     },
@@ -1114,7 +1051,7 @@
           "date": "2026-12-08",
           "time": "16:50",
           "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://stensen.org/cinema-astra/"
         }
       ]
     },
@@ -1129,7 +1066,7 @@
       "imdbRating": "8.3",
       "rottenTomatoes": null,
       "synopsis": "A quindici anni, John Davidson riceve una diagnosi di sindrome di Tourette. Sfidando ogni difficoltà, affronta un'adolescenza complicata e il passaggio all'età adulta, trovando nella gentilezza degli altri la forza e l'ispirazione necessarie per scoprire il suo vero scopo nella vita.",
-      "awards": "Won 2 BAFTA Awards. 6 wins & 34 nominations total",
+      "awards": "Won 2 BAFTA Awards",
       "showtimes": [
         {
           "id": "astra-i-swear-pi-forte-di-me-2026-12-09-2100",
@@ -1137,7 +1074,7 @@
           "date": "2026-12-09",
           "time": "21:00",
           "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://stensen.org/cinema-astra/"
         },
         {
           "id": "astra-i-swear-pi-forte-di-me-2026-12-10-1830",
@@ -1145,7 +1082,7 @@
           "date": "2026-12-10",
           "time": "18:30",
           "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://stensen.org/cinema-astra/"
         },
         {
           "id": "astra-i-swear-pi-forte-di-me-2026-12-11-2100",
@@ -1153,7 +1090,7 @@
           "date": "2026-12-11",
           "time": "21:00",
           "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://stensen.org/cinema-astra/"
         }
       ]
     },
@@ -1168,7 +1105,7 @@
       "imdbRating": "8.7",
       "rottenTomatoes": null,
       "synopsis": "Wildwood, nei dintorni di Portland, è un posto da cui tenersi lontani e che dovrebbe rimanere nascosto a tutti. Prue McKeel, tuttavia, è costretta a raggiungerlo dopo che il fratellino Mac è stato rapito da uno stormo di corvi e trasportato nei meandri della foresta. Insieme allo sfortunato compagno di classe Curtis, Prue corre a salvare Mac da un pericolo che sembra uscito dalle pagine di una favola.",
-      "awards": "1 win total",
+      "awards": null,
       "showtimes": [
         {
           "id": "alfieri-wildwood-i-segreti-del-bosco-proibito-2026-12-12-1100",
@@ -1191,7 +1128,7 @@
       "imdbRating": "7.3",
       "rottenTomatoes": null,
       "synopsis": "Per due giorni e una notte, con l'aiuto del marito, la trentenne Sandra inizia a girare per la città con lo scopo di contattare i suoi colleghi. Il suo intento è di chiedere loro di sacrificare i loro bonus in modo che lei possa continuare a mantenere il suo posto di lavoro.",
-      "awards": "Nominated for 1 Oscar. 41 wins & 85 nominations total",
+      "awards": "Nominated for 1 Oscar",
       "showtimes": [
         {
           "id": "alfieri-due-giorni-una-notte-2026-12-14-1730",
@@ -1214,7 +1151,7 @@
       "imdbRating": "8.0",
       "rottenTomatoes": null,
       "synopsis": "Paul Atreides, un brillante e dotato giovane nato per un grande destino oltre la sua comprensione, deve viaggiare sul pianeta più pericoloso dell'universo per garantire il futuro della sua famiglia e del suo popolo. Mentre forze malevole esplodono in conflitti per la riserva esclusiva del pianeta della risorsa più preziosa esistente, \"la spezia\", una merce capace di sbloccare il massimo potenziale dell'umanità, soltanto chi riesce a superare la propria paura sopravvivrà.",
-      "awards": "Won 6 Oscars. 177 wins & 299 nominations total",
+      "awards": "Won 6 Oscars",
       "showtimes": [
         {
           "id": "grotta-dune-2026-12-15-2100",

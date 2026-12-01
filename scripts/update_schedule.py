@@ -11,6 +11,7 @@ GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
 
 DATA_PATH = "public/data/programmazione.json"
 CACHE_PATH = "scripts/cache_film.json"
+GEMINI_HOST = "generativelanguage.googleapis.com"
 
 ACTIVE_GEMINI_MODEL = None
 
@@ -85,7 +86,7 @@ def load_json(path, default):
 
 
 def clean_italian_title(raw_title: str) -> str:
-    title = re.sub(r"\((v\.?o\.?s?\.?\vert{}sott\.?\s*ita\vert{}restaurato.*?)\)", "", raw_title, flags=re.I)
+    title = re.sub(r"\((v\.?o\.?s?\.?|sott\.?\s*ita|restaurato.*?)\)", "", raw_title, flags=re.I)
     if ":" in title and any(k in title.lower() for k in ["rassegna", "omaggio", "anteprima", "evento"]):
         title = title.split(":", 1)[1]
     return title.strip(" -–•")
@@ -93,17 +94,19 @@ def clean_italian_title(raw_title: str) -> str:
 
 def get_candidate_gemini_models() -> list:
     candidates = []
+    skip_words = ("image", "tts", "audio", "omni", "embedding")
     for api_ver in ("v1beta", "v1"):
         try:
             r = requests.get(
-                f"https://generativelanguage.googleapis.com/{api_ver}/models?key={GEMINI_API_KEY}",
+                f"https://{GEMINI_HOST}/{api_ver}/models?key={GEMINI_API_KEY}",
                 timeout=15
             )
             if r.ok:
                 for m in r.json().get("models", []):
                     name = m.get("name", "").replace("models/", "")
                     methods = m.get("supportedGenerationMethods", [])
-                    if "generateContent" in methods and "flash" in name.lower():
+                    low = name.lower()
+                    if "generateContent" in methods and "flash" in low and not any(w in low for w in skip_words):
                         candidates.append((api_ver, name))
         except Exception as e:
             print(f"[WARN] Errore lista modelli ({api_ver}): {e}")
@@ -113,7 +116,7 @@ def get_candidate_gemini_models() -> list:
         if item not in seen:
             seen.add(item)
             unique.append(item)
-    return unique or [("v1beta", "gemini-2.0-flash"), ("v1", "gemini-2.0-flash")]
+    return unique or [("v1beta", "gemini-2.5-flash"), ("v1", "gemini-2.5-flash")]
 
 
 def parse_json_response(text: str) -> list:
@@ -149,7 +152,7 @@ Testo pagina:
     to_try = [ACTIVE_GEMINI_MODEL] if ACTIVE_GEMINI_MODEL else get_candidate_gemini_models()
 
     for api_ver, model_name in to_try:
-        url = f"[https://generativelanguage.googleapis.com/](https://generativelanguage.googleapis.com/){api_ver}/models/{model_name}:generateContent?key={GEMINI_API_KEY}"
+        url = f"https://{GEMINI_HOST}/{api_ver}/models/{model_name}:generateContent?key={GEMINI_API_KEY}"
         payload = {"contents": [{"parts": [{"text": prompt}]}]}
         if api_ver == "v1beta":
             payload["generationConfig"] = {"responseMimeType": "application/json"}
@@ -269,32 +272,4 @@ def main():
                         "showtimes": []
                     }
                 time_clean = item["time"].replace(":", "")
-                stable_show_id = f"{cinema['id']}-{slug}-{item['date']}-{time_clean}"
-                grouped_movies[slug]["showtimes"].append({
-                    "id": stable_show_id,
-                    "cinemaId": cinema["id"],
-                    "date": item["date"],
-                    "time": item["time"],
-                    "version": item.get("version", "Italiano"),
-                    "ticketUrl": item.get("ticketUrl") or cinema["shopUrl"]
-                })
-        except Exception as e:
-            print(f"[WARN] Errore lettura {cinema['name']}: {e}")
-
-    if grouped_movies:
-        output = {
-            "lastUpdated": datetime.now(timezone.utc).isoformat(),
-            "cinemas": [{k: v for k, v in c.items() if k != "scrapeUrl"} for c in CINEMAS],
-            "movies": list(grouped_movies.values())
-        }
-        with open(DATA_PATH, "w", encoding="utf-8") as f:
-            json.dump(output, f, indent=2, ensure_ascii=False)
-        with open(CACHE_PATH, "w", encoding="utf-8") as f:
-            json.dump(cache, f, indent=2, ensure_ascii=False)
-        print(f"Aggiornati {len(grouped_movies)} film su 7 sale con successo.")
-    else:
-        print("Nessuna nuova proiezione estratta, mantengo il file attuale.")
-
-
-if __name__ == "__main__":
-    main()
+                stable_show_id = f"{cinema['id']}-{slug}-{item['date']

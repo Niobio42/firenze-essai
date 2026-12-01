@@ -85,37 +85,48 @@ def load_json(path, default):
 
 
 def clean_italian_title(raw_title: str) -> str:
-    title = re.sub(r"\((v\.?o\.?s?\.?|sott\.?\s*ita|restaurato.*?)\)", "", raw_title, flags=re.I)
+    title = re.sub(r"\((v\.?o\.?s?\.?\vert{}sott\.?\s*ita\vert{}restaurato.*?)\)", "", raw_title, flags=re.I)
     if ":" in title and any(k in title.lower() for k in ["rassegna", "omaggio", "anteprima", "evento"]):
         title = title.split(":", 1)[1]
     return title.strip(" -–•")
 
 
-def get_working_gemini_model() -> str:
-    global ACTIVE_GEMINI_MODEL
-    if ACTIVE_GEMINI_MODEL:
-        return ACTIVE_GEMINI_MODEL
-    try:
-        r = requests.get(
-            f"https://generativelanguage.googleapis.com/v1beta/models?key={GEMINI_API_KEY}",
-            timeout=15
-        )
-        r.raise_for_status()
-        models = r.json().get("models", [])
-        for m in models:
-            name = m.get("name", "")
-            methods = m.get("supportedGenerationMethods", [])
-            if "generateContent" in methods and "flash" in name.lower():
-                ACTIVE_GEMINI_MODEL = name.replace("models/", "")
-                print(f"[INFO] Uso modello Gemini: {ACTIVE_GEMINI_MODEL}")
-                return ACTIVE_GEMINI_MODEL
-    except Exception as e:
-        print(f"[WARN] Impossibile elencare i modelli Gemini: {e}")
-    ACTIVE_GEMINI_MODEL = "gemini-2.0-flash"
-    return ACTIVE_GEMINI_MODEL
+def get_candidate_gemini_models() -> list:
+    candidates = []
+    for api_ver in ("v1beta", "v1"):
+        try:
+            r = requests.get(
+                f"https://generativelanguage.googleapis.com/{api_ver}/models?key={GEMINI_API_KEY}",
+                timeout=15
+            )
+            if r.ok:
+                for m in r.json().get("models", []):
+                    name = m.get("name", "").replace("models/", "")
+                    methods = m.get("supportedGenerationMethods", [])
+                    if "generateContent" in methods and "flash" in name.lower():
+                        candidates.append((api_ver, name))
+        except Exception as e:
+            print(f"[WARN] Errore lista modelli ({api_ver}): {e}")
+    seen = set()
+    unique = []
+    for item in reversed(candidates):
+        if item not in seen:
+            seen.add(item)
+            unique.append(item)
+    return unique or [("v1beta", "gemini-2.0-flash"), ("v1", "gemini-2.0-flash")]
+
+
+def parse_json_response(text: str) -> list:
+    cleaned = text.strip()
+    if cleaned.startswith("```"):
+        cleaned = re.sub(r"^```(?:json)?\s*", "", cleaned)
+        cleaned = re.sub(r"\s*```$", "", cleaned)
+    data = json.loads(cleaned)
+    return data if isinstance(data, list) else []
 
 
 def extract_showtimes_with_gemini(cinema: dict, page_text: str) -> list:
+    global ACTIVE_GEMINI_MODEL
     if not GEMINI_API_KEY:
         return []
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
@@ -129,23 +140,33 @@ Ogni oggetto deve avere:
 - "version": "V.O. Sott. Ita" oppure "Italiano"
 - "ticketUrl": link diretto acquisto biglietti se presente, altrimenti "{cinema['shopUrl']}"
 
+Restituisci SOLO l'array JSON valido, senza testo extra.
+
 Testo pagina:
 {page_text[:18000]}
 """
-    model_name = get_working_gemini_model()
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={GEMINI_API_KEY}"
-    payload = {
-        "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {"responseMimeType": "application/json"}
-    }
-    try:
-        r = requests.post(url, json=payload, timeout=30)
-        r.raise_for_status()
-        text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
-        return json.loads(text)
-    except Exception as e:
-        print(f"[WARN] Gemini extraction fallita per {cinema['id']}: {e}")
-        return []
+
+    to_try = [ACTIVE_GEMINI_MODEL] if ACTIVE_GEMINI_MODEL else get_candidate_gemini_models()
+
+    for api_ver, model_name in to_try:
+        url = f"[https://generativelanguage.googleapis.com/](https://generativelanguage.googleapis.com/){api_ver}/models/{model_name}:generateContent?key={GEMINI_API_KEY}"
+        payload = {"contents": [{"parts": [{"text": prompt}]}]}
+        if api_ver == "v1beta":
+            payload["generationConfig"] = {"responseMimeType": "application/json"}
+        try:
+            r = requests.post(url, json=payload, timeout=30)
+            if r.ok:
+                if not ACTIVE_GEMINI_MODEL:
+                    ACTIVE_GEMINI_MODEL = (api_ver, model_name)
+                    print(f"[INFO] Modello Gemini funzionante trovato: {api_ver}/{model_name}")
+                text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
+                return parse_json_response(text)
+            else:
+                print(f"[WARN] {api_ver}/{model_name} ha risposto {r.status_code}: {r.text[:200]}")
+        except Exception as e:
+            print(f"[WARN] Errore {api_ver}/{model_name} su {cinema['id']}: {e}")
+
+    return []
 
 
 def enrich_movie_metadata(raw_title: str, cache: dict) -> dict:
@@ -170,14 +191,14 @@ def enrich_movie_metadata(raw_title: str, cache: dict) -> dict:
     if TMDB_API_KEY:
         try:
             s = requests.get(
-                "https://api.themoviedb.org/3/search/movie",
+                "[https://api.themoviedb.org/3/search/movie](https://api.themoviedb.org/3/search/movie)",
                 params={"api_key": TMDB_API_KEY, "query": clean, "language": "it-IT"},
                 timeout=15
             ).json()
             if s.get("results"):
                 movie_id = s["results"][0]["id"]
                 det = requests.get(
-                    f"https://api.themoviedb.org/3/movie/{movie_id}",
+                    f"[https://api.themoviedb.org/3/movie/](https://api.themoviedb.org/3/movie/){movie_id}",
                     params={"api_key": TMDB_API_KEY, "language": "it-IT", "append_to_response": "credits,external_ids"},
                     timeout=15
                 ).json()
@@ -195,7 +216,7 @@ def enrich_movie_metadata(raw_title: str, cache: dict) -> dict:
     if OMDB_API_KEY and imdb_id:
         try:
             omdb = requests.get(
-                "https://www.omdbapi.com/",
+                "[https://www.omdbapi.com/](https://www.omdbapi.com/)",
                 params={"apikey": OMDB_API_KEY, "i": imdb_id},
                 timeout=15
             ).json()

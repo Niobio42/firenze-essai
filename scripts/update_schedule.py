@@ -2,7 +2,7 @@ import os
 import re
 import json
 import time
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 from html.parser import HTMLParser
 from urllib.parse import urlencode, urljoin, urlunsplit
@@ -28,7 +28,6 @@ HTTP_HEADERS = {
     "Accept-Language": "it-IT,it;q=0.9,en;q=0.5",
 }
 
-# Verified live URLs for Florence independent cinemas (Note: Stensen viale Don Minzoni has suspended screenings for building works; Astra hosts Stensen's programming)
 CINEMAS = [
     {
         "id": "astra",
@@ -36,7 +35,7 @@ CINEMAS = [
         "shortName": "Astra",
         "address": "Piazza Cesare Beccaria 9, Firenze",
         "shopUrl": urlunsplit(("https", "stensen.org", "/cinema-astra/", "", "")),
-        "followProgramLink": "cinema-astra",
+        "followLinkText": ("cinema astra", "programma"),
         "scrapeUrls": [
             urlunsplit(("https", "stensen.org", "/", "", "")),
         ],
@@ -49,7 +48,6 @@ CINEMAS = [
         "shopUrl": urlunsplit(("https", "www.cinemalacompagnia.it", "/", "", "")),
         "scrapeUrls": [
             urlunsplit(("https", "www.cinemalacompagnia.it", "/programma/", "", "")),
-            urlunsplit(("https", "www.cinemalacompagnia.it", "/", "", "")),
         ],
     },
     {
@@ -98,106 +96,10 @@ ITALIAN_WEEKDAYS = [
     "Lunedì", "Martedì", "Mercoledì", "Giovedì", "Venerdì", "Sabato", "Domenica"
 ]
 
-
-class CinemaHTMLCleaner(HTMLParser):
-    """Extracts readable text, spacing inline tags properly, plus JSON-LD, ticketing iframes, and program links."""
-
-    SKIP_TAGS = {"script", "style", "svg", "noscript", "footer", "nav"}
-    BLOCK_TAGS = {"p", "div", "li", "tr", "h1", "h2", "h3", "h4", "h5", "br", "article", "section", "header", "td", "th"}
-    INLINE_SEP_TAGS = {"span", "strong", "b", "em", "i", "time", "small", "label"}
-    TICKET_TOKENS = ("webtic", "liveticket", "boxol", "18tickets", "dice.fm", "acquista", "bigliett", "ticket")
-
-    def __init__(self, base_url: str):
-        super().__init__(convert_charrefs=True)
-        self.base_url = base_url
-        self.skip_depth = 0
-        self.in_ld_json = False
-        self.ld_buffer = []
-        self.pending_ticket_href = None
-        self.discovered_links = []
-        self.lines = []
-        self.extras = []
-
-    def handle_starttag(self, tag, attrs):
-        tag_l = tag.lower()
-        attr_map = {k.lower(): (v or "") for k, v in attrs}
-
-        if tag_l == "script" and "ld+json" in attr_map.get("type", "").lower():
-            self.in_ld_json = True
-            self.ld_buffer = []
-            return
-
-        if tag_l in self.SKIP_TAGS:
-            self.skip_depth += 1
-            return
-
-        if self.skip_depth > 0:
-            return
-
-        if tag_l == "iframe":
-            src = attr_map.get("src", "").strip()
-            if src:
-                full_src = urljoin(self.base_url, src)
-                if any(tok in full_src.lower() for tok in self.TICKET_TOKENS):
-                    self.extras.append(f"LINK BIGLIETTERIA: {full_src}")
-
-        elif tag_l == "a":
-            href = attr_map.get("href", "").strip()
-            if href and not href.startswith(("#", "javascript:", "mailto:", "tel:")):
-                full_href = urljoin(self.base_url, href)
-                self.discovered_links.append(full_href)
-                if any(tok in full_href.lower() for tok in self.TICKET_TOKENS):
-                    self.pending_ticket_href = full_href
-            self.lines.append(" ")
-
-        elif tag_l in self.BLOCK_TAGS:
-            self.lines.append("\n")
-
-        elif tag_l in self.INLINE_SEP_TAGS:
-            self.lines.append(" | ")
-
-    def handle_endtag(self, tag):
-        tag_l = tag.lower()
-        if self.in_ld_json and tag_l == "script":
-            self.in_ld_json = False
-            raw_ld = "".join(self.ld_buffer).strip()
-            if raw_ld:
-                self.extras.append("JSON-LD:\n" + raw_ld[:8000])
-            return
-
-        if tag_l in self.SKIP_TAGS and self.skip_depth > 0:
-            self.skip_depth -= 1
-            return
-
-        if self.skip_depth == 0:
-            if tag_l == "a" and self.pending_ticket_href:
-                self.lines.append(f" [BIGLIETTI: {self.pending_ticket_href}] ")
-                self.pending_ticket_href = None
-            elif tag_l in self.INLINE_SEP_TAGS:
-                self.lines.append(" ")
-
-    def handle_data(self, data):
-        if self.in_ld_json:
-            self.ld_buffer.append(data)
-            return
-        if self.skip_depth > 0:
-            return
-        stripped = data.strip()
-        if stripped:
-            self.lines.append(stripped + " ")
-
-    def get_clean_content(self) -> str:
-        raw = "".join(self.lines)
-        compact_lines = []
-        for ln in raw.splitlines():
-            # Clean redundant pipe separators while keeping tokens clearly separated
-            c = re.sub(r"(?:\s*\|\s*)+", " | ", ln)
-            c = re.sub(r"\s+", " ", c).strip(" |")
-            if len(c) > 1:
-                compact_lines.append(c)
-        body = "\n".join(compact_lines)
-        prefix = "\n".join(self.extras)
-        return (prefix + "\n" + body).strip() if prefix else body
+MONTH_MAP = {
+    "gen": 1, "feb": 2, "mar": 3, "apr": 4, "mag": 5, "giu": 6,
+    "lug": 7, "ago": 8, "set": 9, "ott": 10, "nov": 11, "dic": 12,
+}
 
 
 def http_request(url: str, method: str = "GET", payload: dict = None, timeout: int = 25):
@@ -252,7 +154,6 @@ def clean_italian_title(raw_title: str) -> str:
         raw_title,
         flags=re.IGNORECASE,
     )
-    # Remove event prefixes like "“Lavorare Stanca” – Sorry We Missed You" or "Rassegna: Titolo"
     for sep in (":", "–", " - ", "|"):
         if sep in title:
             left, right = title.split(sep, 1)
@@ -266,59 +167,305 @@ def clean_italian_title(raw_title: str) -> str:
     return re.sub(r"\s+", " ", title).strip(" -–—•:|“”\"")
 
 
-def fetch_clean_cinema_text(cinema: dict) -> str:
+class FallbackHTMLCleaner(HTMLParser):
+    """Used only if Playwright is unavailable."""
+    SKIP_TAGS = {"script", "style", "svg", "noscript", "footer", "nav"}
+
+    def __init__(self, base_url: str):
+        super().__init__(convert_charrefs=True)
+        self.base_url = base_url
+        self.skip_depth = 0
+        self.lines = []
+        self.links = []  # (href, text)
+        self._cur_href = None
+        self._cur_link_text = []
+
+    def handle_starttag(self, tag, attrs):
+        t = tag.lower()
+        amap = {k.lower(): (v or "") for k, v in attrs}
+        if t in self.SKIP_TAGS:
+            self.skip_depth += 1
+            return
+        if self.skip_depth > 0:
+            return
+        if t == "a":
+            href = amap.get("href", "").strip()
+            if href and not href.startswith(("#", "javascript:")):
+                self._cur_href = urljoin(self.base_url, href)
+                self._cur_link_text = []
+        elif t in {"p", "div", "li", "tr", "h1", "h2", "h3", "h4", "br", "article", "section"}:
+            self.lines.append("\n")
+        elif t in {"span", "strong", "b", "em", "time"}:
+            self.lines.append(" ")
+
+    def handle_endtag(self, tag):
+        t = tag.lower()
+        if t in self.SKIP_TAGS and self.skip_depth > 0:
+            self.skip_depth -= 1
+            return
+        if self.skip_depth == 0 and t == "a" and self._cur_href:
+            self.links.append((self._cur_href, " ".join(self._cur_link_text).strip()))
+            self._cur_href = None
+            self._cur_link_text = []
+
+    def handle_data(self, data):
+        if self.skip_depth > 0:
+            return
+        s = data.strip()
+        if s:
+            self.lines.append(s + " ")
+            if self._cur_href is not None:
+                self._cur_link_text.append(s)
+
+    def get_text(self) -> str:
+        return "\n".join(
+            re.sub(r"\s+", " ", ln).strip()
+            for ln in "".join(self.lines).splitlines()
+            if len(ln.strip()) > 1
+        )
+
+
+def render_all_cinemas_with_playwright(cinemas: list) -> dict:
+    """Renders JS-heavy cinema pages in headless Chromium so Elementor/WordPress calendars appear."""
+    results = {}
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError:
+        print("[INFO] Playwright non installato, uso fallback HTTP statico.")
+        return results
+
+    js_extract = """() => {
+        // Insert spaces inside spans so adjacent tags like <span>Oggi</span><span>19:00</span> don't glue together
+        document.querySelectorAll('span, a, strong, time, td, li').forEach(el => {
+            el.insertAdjacentText('beforebegin', ' ');
+            el.insertAdjacentText('afterend', ' ');
+        });
+        const links = Array.from(document.querySelectorAll('a[href]')).map(a => ({
+            href: a.href,
+            text: (a.innerText || '').trim()
+        }));
+        const ticketLinks = links
+            .filter(l => /webtic|liveticket|boxol|18tickets|dice\\.fm/i.test(l.href))
+            .slice(0, 15)
+            .map(l => `BIGLIETTERIA: ${l.text} -> ${l.href}`);
+        return {
+            text: document.body ? document.body.innerText : '',
+            links: links,
+            tickets: ticketLinks.join('\\n')
+        };
+    }"""
+
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        context = browser.new_context(
+            locale="it-IT",
+            timezone_id="Europe/Rome",
+            user_agent=HTTP_HEADERS["User-Agent"],
+            viewport={"width": 1366, "height": 900},
+        )
+        page = context.new_page()
+
+        for cinema in cinemas:
+            collected = []
+            visited = set()
+            urls = list(cinema.get("scrapeUrls", []))
+            follow_tokens = cinema.get("followLinkText")
+
+            i = 0
+            while i < len(urls):
+                u = urls[i]
+                i += 1
+                if u in visited:
+                    continue
+                visited.add(u)
+                try:
+                    page.goto(u, wait_until="domcontentloaded", timeout=30000)
+                    page.wait_for_timeout(3500)
+                    # Scroll down to trigger lazy-loaded Elementor / calendar widgets
+                    page.evaluate("window.scrollTo(0, document.body.scrollHeight / 2)")
+                    page.wait_for_timeout(1000)
+                    data = page.evaluate(js_extract)
+                    txt = re.sub(r"[ \t]+", " ", data.get("text", ""))
+                    txt = "\n".join(ln.strip() for ln in txt.splitlines() if len(ln.strip()) > 1)
+                    if data.get("tickets"):
+                        txt = data["tickets"] + "\n" + txt
+                    if len(txt) > 150:
+                        collected.append(f"--- FONTE: {u} ---\n{txt[:32000]}")
+
+                    if follow_tokens and len(visited) == 1:
+                        for lk in data.get("links", []):
+                            combined = (lk.get("text", "") + " " + lk.get("href", "")).lower()
+                            if all(tok in combined for tok in follow_tokens):
+                                target = lk.get("href", "")
+                                if target.startswith("http") and target not in visited and target not in urls:
+                                    urls.insert(i, target)
+                                    break
+                except Exception as exc:
+                    print(f"[WARN] Playwright errore su {u}: {exc}")
+
+            results[cinema["id"]] = "\n\n".join(collected)[:50000]
+
+        browser.close()
+    return results
+
+
+def fetch_fallback_text(cinema: dict) -> str:
     chunks = []
-    seen_urls = set()
-    urls_to_visit = list(cinema.get("scrapeUrls", []))
-    follow_kw = cinema.get("followProgramLink")
-
-    idx = 0
-    while idx < len(urls_to_visit):
-        url = urls_to_visit[idx]
-        idx += 1
-        if url in seen_urls:
-            continue
-        seen_urls.add(url)
+    for url in cinema.get("scrapeUrls", []):
         try:
-            status, html = http_request(url, timeout=20)
-            if status >= 400 or not html:
-                continue
-            parser = CinemaHTMLCleaner(url)
-            parser.feed(html)
-            cleaned = parser.get_clean_content()
-
-            # Automatically follow weekly program post link if present (e.g. stensen.org -> cinema-astra-il-programma-della-settimana)
-            if follow_kw and len(seen_urls) == 1:
-                for link in parser.discovered_links:
-                    low_l = link.lower()
-                    if follow_kw in low_l and ("programma" in low_l or "settimana" in low_l):
-                        if link not in seen_urls and link not in urls_to_visit:
-                            urls_to_visit.insert(idx, link)
-                            break
-
-            if len(cleaned) > 200:
-                # Keep full page up to 35k chars so schedules in the bottom half (like stensen.org) are never cut off!
-                chunks.append(f"--- FONTE: {url} ---\n{cleaned[:35000]}")
+            st, html = http_request(url, timeout=20)
+            if st < 400 and html:
+                cleaner = FallbackHTMLCleaner(url)
+                cleaner.feed(html)
+                txt = cleaner.get_text()
+                if len(txt) > 150:
+                    chunks.append(txt[:32000])
         except Exception as exc:
-            print(f"[WARN] Connessione fallita su {url}: {exc}")
+            print(f"[WARN] Fallback HTTP fallito su {url}: {exc}")
+    return "\n\n".join(chunks)[:50000]
 
-    return "\n\n".join(chunks)[:55000]
+
+def parse_spazio_alfieri_deterministic(page_text: str, today_rome: date, shop_url: str) -> list:
+    """Directly parses Spazio Alfieri's 'Calendario / Cinema' block so zero shows are missed."""
+    shows = []
+    cal_idx = page_text.lower().find("calendario / cinema")
+    target = page_text[cal_idx:] if cal_idx >= 0 else page_text
+
+    # Normalize newlines into tokens to scan month headers + day headers
+    cur_year = today_rome.year
+    cur_month = today_rome.month
+
+    # Pattern matches optional Month+Year before Day+Weekday @ timestamp, followed by content up to next day header or footer
+    header_re = re.compile(
+        r"(?:(Gen|Feb|Mar|Apr|Mag|Giu|Lug|Ago|Set|Ott|Nov|Dic)[a-z]*\s+(20\d{2})\s+)?"
+        r"(\d{1,2})\s+(?:Lun|Mar|Mer|Gio|Ven|Sab|Dom)\s*@\s*\d{1,2}:\d{2}\s*(?:am|pm)",
+        flags=re.IGNORECASE,
+    )
+    matches = list(header_re.finditer(target))
+    for idx, m in enumerate(matches):
+        m_name, y_str, d_str = m.group(1), m.group(2), m.group(3)
+        if m_name:
+            cur_month = MONTH_MAP.get(m_name[:3].lower(), cur_month)
+        if y_str:
+            cur_year = int(y_str)
+        day_num = int(d_str)
+        try:
+            show_date = date(cur_year, cur_month, day_num)
+        except ValueError:
+            continue
+
+        if show_date < today_rome:
+            continue
+
+        start_pos = m.end()
+        end_pos = matches[idx + 1].start() if idx + 1 < len(matches) else min(len(target), start_pos + 600)
+        block = target[start_pos:end_pos].split("©")[0].strip()
+
+        for part in re.split(r";|\n", block):
+            part = part.strip()
+            if not part:
+                continue
+            # Match e.g. "Il canto della foresta, 15.45 (ita)" or "La ballata del re delle api, 21.15 (vos)"
+            tm = re.search(r"^(.*?)[,\s]+(\d{1,2})[.:](\d{2})(.*)$", part)
+            if not tm:
+                continue
+            raw_t = tm.group(1).strip(" ,–-|")
+            hh, mm = int(tm.group(2)), int(tm.group(3))
+            tail = tm.group(4) or ""
+            if not raw_t or not (0 <= hh <= 23 and 0 <= mm <= 59):
+                continue
+            ver = "V.O. Sott. Ita" if re.search(r"vos|v\.o|sub|sott", part, re.I) else "Italiano"
+            shows.append({
+                "title": raw_t,
+                "date": show_date.strftime("%Y-%m-%d"),
+                "time": f"{hh:02d}:{mm:02d}",
+                "version": ver,
+                "ticketUrl": shop_url,
+            })
+    return shows
+
+
+def parse_grotta_deterministic(page_text: str, today_rome: date, shop_url: str) -> list:
+    """Directly parses Multisala Grotta's rendered schedule ('Oggi 19:00 · SALA 3 Mar 01/12 21:15 · SALA 3')."""
+    shows = []
+    slot_re = re.compile(
+        r"(Oggi|(?:Lun|Mar|Mer|Gio|Ven|Sab|Dom)[a-z]*\s*\d{1,2}/\d{1,2})\s*(\d{1,2}:\d{2})\s*·\s*SALA\s*\d+",
+        flags=re.IGNORECASE,
+    )
+    lines = [ln.strip() for ln in page_text.splitlines() if ln.strip()]
+    skip_titles = {
+        "programmazione settimanale", "tutti i giorni", "acquisto rapido",
+        "seleziona film", "news & eventi", "altri orari"
+    }
+
+    for i, ln in enumerate(lines):
+        slots = list(slot_re.finditer(ln))
+        if not slots:
+            continue
+        # Look backwards 1-3 lines for the movie title (skipping duration/genre lines like "93 min Dramma")
+        movie_title = None
+        for back in range(i - 1, max(-1, i - 5), -1):
+            cand = lines[back].strip()
+            low = cand.lower()
+            if low in skip_titles:
+                continue
+            if re.match(r"^\d+\s*min\b", low):
+                continue
+            if slot_re.search(cand):
+                break
+            if len(cand) >= 2:
+                movie_title = cand
+                break
+
+        if not movie_title:
+            continue
+
+        for sl in slots:
+            day_tok = sl.group(1).strip()
+            time_tok = sl.group(2).strip()
+            if day_tok.lower().startswith("oggi"):
+                d_obj = today_rome
+            else:
+                dm = re.search(r"(\d{1,2})/(\d{1,2})", day_tok)
+                if not dm:
+                    continue
+                dd, mm = int(dm.group(1)), int(dm.group(2))
+                yr = today_rome.year
+                if mm < today_rome.month - 6:
+                    yr += 1
+                try:
+                    d_obj = date(yr, mm, dd)
+                except ValueError:
+                    continue
+
+            if d_obj < today_rome:
+                continue
+
+            hh, mi = [int(x) for x in time_tok.split(":")]
+            ver = "V.O. Sott. Ita" if re.search(r"v\.?\s*o|sub|sott", movie_title, re.I) else "Italiano"
+            shows.append({
+                "title": movie_title,
+                "date": d_obj.strftime("%Y-%m-%d"),
+                "time": f"{hh:02d}:{mi:02d}",
+                "version": ver,
+                "ticketUrl": shop_url,
+            })
+    return shows
 
 
 def get_candidate_gemini_models() -> list:
-    """Prioritize full reasoning Flash models over '-lite' models so tricky Italian date formats are parsed accurately."""
-    skip_tokens = ("image", "tts", "audio", "omni", "embedding", "vision", "robotics", "computer-use")
-    full_flash = []
-    lite_flash = []
-    preview_flash = []
+    """
+    Prioritizes fast, high-availability 3.x-flash-lite models on v1beta first!
+    Skips retired 2.5 models (404 for new keys) and congested non-lite 3.x endpoints (503).
+    """
+    skip_tokens = ("2.5", "2.0", "1.5", "image", "tts", "audio", "omni", "embedding", "vision", "robotics", "computer-use")
+    lite_models = []
+    other_flash = []
 
-    for api_ver in ("v1beta", "v1"):
-        try:
-            status, body = http_request(gemini_url(api_ver, "models"), timeout=15)
-            if status >= 400:
-                continue
-            models = json.loads(body).get("models", [])
-            for m in models:
+    try:
+        status, body = http_request(gemini_url("v1beta", "models"), timeout=15)
+        if status < 400:
+            for m in json.loads(body).get("models", []):
                 name = m.get("name", "").replace("models/", "")
                 methods = m.get("supportedGenerationMethods", [])
                 low = name.lower()
@@ -326,51 +473,24 @@ def get_candidate_gemini_models() -> list:
                     continue
                 if any(tok in low for tok in skip_tokens):
                     continue
-                pair = (api_ver, name)
-                if "preview" in low or "exp" in low:
-                    preview_flash.append(pair)
-                elif "lite" in low:
-                    lite_flash.append(pair)
+                if "preview" in low or "exp" in low or "latest" in low:
+                    continue
+                if "lite" in low:
+                    lite_models.append(("v1beta", name))
                 else:
-                    full_flash.append(pair)
-        except Exception as exc:
-            print(f"[WARN] Lista modelli ({api_ver}) non riuscita: {exc}")
+                    other_flash.append(("v1beta", name))
+    except Exception:
+        pass
 
-    def prefer_stable_generations(pairs):
-        # Put proven 2.5 / 2.0 / 3.5 full flash ahead of brand-new overloaded endpoints
-        def sort_key(p):
-            api_v, nm = p
-            v_Bonus = 0 if api_v == "v1beta" else 1
-            if "2.5-flash" in nm:
-                gen_rank = 0
-            elif "3.5-flash" in nm:
-                gen_rank = 1
-            elif "2.0-flash" in nm:
-                gen_rank = 2
-            else:
-                gen_rank = 3
-            return (v_Bonus, gen_rank, nm)
-        return sorted(pairs, key=sort_key)
-
-    ordered = (
-        prefer_stable_generations(full_flash)
-        + prefer_stable_generations(lite_flash)
-        + list(reversed(preview_flash))
-    )
-
-    deduped = []
-    seen = set()
-    for item in ordered:
-        if item not in seen:
-            seen.add(item)
-            deduped.append(item)
-
-    if not deduped:
-        deduped = [
-            ("v1beta", "gemini-2.5-flash"),
-            ("v1beta", "gemini-2.0-flash"),
+    # Put 3.5-flash-lite first (proven reliable & fast), then other 3.x-flash-lite, then non-lite fallback
+    lite_models.sort(key=lambda p: (0 if "3.5-flash-lite" in p[1] else 1, p[1]))
+    ordered = lite_models + other_flash
+    if not ordered:
+        ordered = [
+            ("v1beta", "gemini-3.5-flash-lite"),
+            ("v1beta", "gemini-3.6-flash-lite"),
         ]
-    return deduped
+    return ordered[:4]
 
 
 def parse_json_showtimes(raw_text: str) -> list:
@@ -400,14 +520,12 @@ def parse_json_showtimes(raw_text: str) -> list:
     return []
 
 
-def build_calendar_reference(today_rome) -> str:
+def build_calendar_reference(today_rome: date) -> str:
     items = []
     for offset in range(16):
         d = today_rome + timedelta(days=offset)
         wd = ITALIAN_WEEKDAYS[d.weekday()]
-        items.append(
-            f"{d.strftime('%Y-%m-%d')} ({wd} {d.day:02d}/{d.month:02d}, anche scritto {d.month:02d}.{d.day:02d}.{d.year})"
-        )
+        items.append(f"{d.strftime('%Y-%m-%d')} = {wd} {d.day:02d}/{d.month:02d}")
     return "\n".join(items)
 
 
@@ -449,7 +567,7 @@ def validate_and_normalize_item(item: dict, today_str: str, default_shop: str):
     }
 
 
-def extract_showtimes_with_gemini(cinema: dict, page_text: str, today_rome) -> list:
+def extract_showtimes_with_gemini(cinema: dict, page_text: str, today_rome: date) -> list:
     global ACTIVE_GEMINI_ENDPOINT
     if not GEMINI_API_KEY or not page_text.strip():
         return []
@@ -458,43 +576,38 @@ def extract_showtimes_with_gemini(cinema: dict, page_text: str, today_rome) -> l
     cal_ref = build_calendar_reference(today_rome)
 
     prompt = (
-        f"Sei un estrattore rigoroso della programmazione cinematografica per {cinema['name']} ({cinema['address']}).\n"
-        f"OGGI a Firenze è: {today_str} ({ITALIAN_WEEKDAYS[today_rome.weekday()]}).\n\n"
-        f"TABELLA DI CONVERSIONE DATE (prossimi 16 giorni):\n{cal_ref}\n\n"
-        "ISTRUZIONI FONDAMENTALI SUI FORMATI DEI CINEMA FIORENTINI:\n"
-        f"1. Se trovi la parola 'Oggi' seguita da un orario (es. 'Oggi | 19:00' o 'Oggi19:00'), usa la data {today_str}.\n"
-        "2. Se trovi abbreviazioni come 'Mar 01/12 | 21:15', 'Mer 02/12 | 19:00', 'Gio 10/12', convertile usando la tabella sopra in YYYY-MM-DD.\n"
-        "3. ATTENZIONE a Spazio Alfieri: nella sezione 'Calendario / Cinema' i numeri '01 Mar @ 12:51 pm' indicano Giorno 01 Martedì (l'ora in am/pm è solo il timestamp di pubblicazione del post, IGNORALA!). Gli orari veri dei film sono scritti nel testo subito dopo in formato 24h col punto, separati da punto e virgola, es: 'Il canto della foresta, 15.45 (ita); Sorry We Missed You, 17.30 (ita); La ballata del re delle api, 21.15 (vos)'. Estrai SOLO i film che hanno un orario numerico esplicito.\n"
-        "4. ATTENZIONE a Cinema Astra / Stensen: nella griglia settimanale i blocchi ripetuti 'CINEMA ASTRA: IL PROGRAMMA DELLA SETTIMANA' corrispondono in ordine ai giorni della settimana corrente (da Lunedì a Domenica) o alle date indicate. Se un evento è una rassegna (es. 'TI AMO SEAN BAKER | 20:30 | Un sogno chiamato Florida'), il titolo del film è 'Un sogno chiamato Florida'.\n"
-        "5. Estrai SOLO proiezioni cinematografiche con data >= oggi e con orario esplicito. Ignora teatro, concerti, presentazioni libri.\n"
-        "6. Restituisci ESCLUSIVAMENTE un array JSON di oggetti con queste chiavi:\n"
-        '   - "title": titolo del film\n'
-        '   - "date": "YYYY-MM-DD"\n'
-        '   - "time": "HH:MM" (formato 24h)\n'
-        '   - "version": "V.O. Sott. Ita" (se vos / versione originale / sott. ita) oppure "Italiano"\n'
-        f'   - "ticketUrl": link diretto acquisto se presente, altrimenti "{cinema["shopUrl"]}"\n\n'
-        f"TESTO PAGINA:\n{page_text}"
+        f"Estrai la programmazione cinematografica per {cinema['name']} ({cinema['address']}).\n"
+        f"Data di oggi: {today_str} ({ITALIAN_WEEKDAYS[today_rome.weekday()]}).\n"
+        f"Calendario prossimi giorni:\n{cal_ref}\n\n"
+        "REGOLE:\n"
+        f"- 'Oggi' corrisponde a {today_str}.\n"
+        "- Converti date come 'Mar 01/12' o 'Mercoledì 2 dicembre' nel formato YYYY-MM-DD usando il calendario sopra.\n"
+        "- Estrai SOLO proiezioni di film con data >= oggi e orario esplicito (HH:MM). Ignora teatro, concerti, libri.\n"
+        "- Se il film fa parte di una rassegna (es. 'TI AMO SEAN BAKER 20:30 Un sogno chiamato Florida'), usa il titolo del film ('Un sogno chiamato Florida').\n"
+        "- Restituisci SOLO un array JSON con chiavi: "
+        '"title", "date" (YYYY-MM-DD), "time" (HH:MM), '
+        '"version" ("V.O. Sott. Ita" oppure "Italiano"), '
+        f'"ticketUrl" (link biglietti se presente, altrimenti "{cinema["shopUrl"]}").\n\n'
+        f"TESTO PAGINA:\n{page_text[:36000]}"
     )
 
     candidates = [ACTIVE_GEMINI_ENDPOINT] if ACTIVE_GEMINI_ENDPOINT else get_candidate_gemini_models()
 
-    for idx, (api_ver, model_name) in enumerate(candidates):
+    for api_ver, model_name in candidates:
         url = gemini_url(api_ver, f"models/{model_name}:generateContent")
-        payload = {"contents": [{"parts": [{"text": prompt}]}]}
-        if api_ver == "v1beta":
-            payload["generationConfig"] = {
+        payload = {
+            "contents": [{"parts": [{"text": prompt}]}],
+            "generationConfig": {
                 "responseMimeType": "application/json",
                 "temperature": 0.1,
-            }
-        else:
-            payload["generationConfig"] = {"temperature": 0.1}
+            },
+        }
 
         for attempt in range(2):
             try:
-                status, body = http_request(url, method="POST", payload=payload, timeout=45)
-                if status == 429 and attempt == 0:
-                    print(f"[INFO] Rate limit su {model_name}, attendo 12s e riprovo...")
-                    time.sleep(12)
+                status, body = http_request(url, method="POST", payload=payload, timeout=40)
+                if status in (429, 503) and attempt == 0:
+                    time.sleep(6)
                     continue
                 if 200 <= status < 300:
                     resp_json = json.loads(body)
@@ -508,7 +621,7 @@ def extract_showtimes_with_gemini(cinema: dict, page_text: str, today_rome) -> l
                     parsed = parse_json_showtimes(parts[0]["text"])
                     if not ACTIVE_GEMINI_ENDPOINT:
                         ACTIVE_GEMINI_ENDPOINT = (api_ver, model_name)
-                        print(f"[INFO] Modello Gemini attivo selezionato: {api_ver}/{model_name}")
+                        print(f"[INFO] Modello Gemini selezionato: {api_ver}/{model_name}")
                     valid = []
                     for raw_item in parsed:
                         norm = validate_and_normalize_item(raw_item, today_str, cinema["shopUrl"])
@@ -516,19 +629,13 @@ def extract_showtimes_with_gemini(cinema: dict, page_text: str, today_rome) -> l
                             valid.append(norm)
                     return valid
                 else:
-                    msg = body.replace("\n", " ")[:160]
-                    print(f"[WARN] {api_ver}/{model_name} HTTP {status}: {msg}")
                     if ACTIVE_GEMINI_ENDPOINT == (api_ver, model_name):
                         ACTIVE_GEMINI_ENDPOINT = None
                     break
-            except Exception as exc:
-                print(f"[WARN] Eccezione Gemini ({api_ver}/{model_name}) su {cinema['id']}: {exc}")
+            except Exception:
                 if ACTIVE_GEMINI_ENDPOINT == (api_ver, model_name):
                     ACTIVE_GEMINI_ENDPOINT = None
                 break
-
-        if idx < len(candidates) - 1:
-            time.sleep(1)
 
     return []
 
@@ -623,25 +730,38 @@ def main():
         print("[ERROR] GEMINI_API_KEY mancante nei GitHub Secrets.")
         return
 
+    rendered_pages = render_all_cinemas_with_playwright(CINEMAS)
+
     grouped_movies = {}
     seen_show_ids = set()
 
     for idx, cinema in enumerate(CINEMAS):
-        page_text = fetch_clean_cinema_text(cinema)
+        cid = cinema["id"]
+        page_text = rendered_pages.get(cid) or fetch_fallback_text(cinema)
         if not page_text:
-            print(f"[WARN] {cinema['name']}: nessun testo scaricato dalle pagine configurate.")
+            print(f"[WARN] {cinema['name']}: nessun testo scaricato.")
             continue
 
-        shows = extract_showtimes_with_gemini(cinema, page_text, today_rome)
+        # Deterministic parsers first for Spazio Alfieri & Multisala Grotta, with Gemini fallback
+        shows = []
+        if cid == "alfieri":
+            shows = parse_spazio_alfieri_deterministic(page_text, today_rome, cinema["shopUrl"])
+        elif cid == "grotta":
+            shows = parse_grotta_deterministic(page_text, today_rome, cinema["shopUrl"])
+
+        if not shows:
+            shows = extract_showtimes_with_gemini(cinema, page_text, today_rome)
+            if idx < len(CINEMAS) - 1:
+                time.sleep(2)
+
         print(f"[INFO] {cinema['name']}: estratte {len(shows)} proiezioni valide")
 
         for item in shows:
             meta = enrich_movie_metadata(item["title"], cache)
             slug = re.sub(r"[^a-z0-9]+", "-", meta["title"].lower()).strip("-") or "film"
             time_compact = item["time"].replace(":", "")
-            cinema_id = cinema["id"]
             date_val = item["date"]
-            stable_show_id = "-".join([cinema_id, slug, date_val, time_compact])
+            stable_show_id = "-".join([cid, slug, date_val, time_compact])
 
             if stable_show_id in seen_show_ids:
                 continue
@@ -656,15 +776,12 @@ def main():
 
             grouped_movies[slug]["showtimes"].append({
                 "id": stable_show_id,
-                "cinemaId": cinema_id,
+                "cinemaId": cid,
                 "date": date_val,
                 "time": item["time"],
                 "version": item["version"],
                 "ticketUrl": item["ticketUrl"],
             })
-
-        if idx < len(CINEMAS) - 1:
-            time.sleep(4)
 
     if grouped_movies:
         movies_list = []
@@ -674,7 +791,7 @@ def main():
         movies_list.sort(key=lambda m: (m["showtimes"][0]["date"], m["showtimes"][0]["time"]))
 
         public_cinemas = [
-            {k: v for k, v in c.items() if k not in ("scrapeUrls", "followProgramLink")}
+            {k: v for k, v in c.items() if k not in ("scrapeUrls", "followLinkText")}
             for c in CINEMAS
         ]
         output = {

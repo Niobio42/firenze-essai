@@ -12,6 +12,8 @@ GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
 DATA_PATH = "public/data/programmazione.json"
 CACHE_PATH = "scripts/cache_film.json"
 
+ACTIVE_GEMINI_MODEL = None
+
 CINEMAS = [
     {
         "id": "astra",
@@ -42,8 +44,8 @@ CINEMAS = [
         "name": "Cinema Fiorella",
         "shortName": "Fiorella",
         "address": "Via Gabriele D'Annunzio 21, Firenze",
-        "shopUrl": "https://www.cinemafiorella.it/",
-        "scrapeUrl": "https://www.cinemafiorella.it/"
+        "shopUrl": "https://www.cinemap.it/firenze/cinema/fiorella-atelier-firenze",
+        "scrapeUrl": "https://www.cinemap.it/firenze/cinema/fiorella-atelier-firenze"
     },
     {
         "id": "stensen",
@@ -66,8 +68,8 @@ CINEMAS = [
         "name": "Multisala Grotta",
         "shortName": "Grotta (Sesto)",
         "address": "Via Antonio Gramsci 387, Sesto Fiorentino",
-        "shopUrl": "https://www.cinemagrotta.it/",
-        "scrapeUrl": "https://www.cinemagrotta.it/"
+        "shopUrl": "https://www.grotta.it/programmazione/",
+        "scrapeUrl": "https://www.grotta.it/programmazione/"
     }
 ]
 
@@ -89,13 +91,37 @@ def clean_italian_title(raw_title: str) -> str:
     return title.strip(" -–•")
 
 
+def get_working_gemini_model() -> str:
+    global ACTIVE_GEMINI_MODEL
+    if ACTIVE_GEMINI_MODEL:
+        return ACTIVE_GEMINI_MODEL
+    try:
+        r = requests.get(
+            f"https://generativelanguage.googleapis.com/v1beta/models?key={GEMINI_API_KEY}",
+            timeout=15
+        )
+        r.raise_for_status()
+        models = r.json().get("models", [])
+        for m in models:
+            name = m.get("name", "")
+            methods = m.get("supportedGenerationMethods", [])
+            if "generateContent" in methods and "flash" in name.lower():
+                ACTIVE_GEMINI_MODEL = name.replace("models/", "")
+                print(f"[INFO] Uso modello Gemini: {ACTIVE_GEMINI_MODEL}")
+                return ACTIVE_GEMINI_MODEL
+    except Exception as e:
+        print(f"[WARN] Impossibile elencare i modelli Gemini: {e}")
+    ACTIVE_GEMINI_MODEL = "gemini-2.0-flash"
+    return ACTIVE_GEMINI_MODEL
+
+
 def extract_showtimes_with_gemini(cinema: dict, page_text: str) -> list:
     if not GEMINI_API_KEY:
         return []
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     prompt = f"""
 Sei un estrattore dati per il cinema {cinema['name']} ({cinema['address']}, data odierna: {today}).
-Dal testo seguente della pagina programmazione, estrai tutte le proiezioni future in formato JSON puro (array di oggetti).
+Dal testo seguente della pagina programmazione, estrai tutte le proiezioni future (o di oggi) in formato JSON puro (array di oggetti).
 Ogni oggetto deve avere:
 - "title": titolo del film
 - "date": data YYYY-MM-DD
@@ -106,7 +132,8 @@ Ogni oggetto deve avere:
 Testo pagina:
 {page_text[:18000]}
 """
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={GEMINI_API_KEY}"
+    model_name = get_working_gemini_model()
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={GEMINI_API_KEY}"
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"responseMimeType": "application/json"}
@@ -203,9 +230,11 @@ def main():
     for cinema in CINEMAS:
         try:
             resp = requests.get(cinema["scrapeUrl"], headers={"User-Agent": "Mozilla/5.0"}, timeout=20)
+            resp.raise_for_status()
             soup = BeautifulSoup(resp.text, "html.parser")
             text = soup.get_text(separator="\n", strip=True)
             shows = extract_showtimes_with_gemini(cinema, text)
+            print(f"[INFO] {cinema['name']}: estratte {len(shows)} proiezioni")
             for item in shows:
                 title = item.get("title")
                 if not title or not item.get("date") or not item.get("time"):
@@ -218,7 +247,6 @@ def main():
                         **meta,
                         "showtimes": []
                     }
-                # Deterministic showtime ID so group votes survive daily schedule refreshes!
                 time_clean = item["time"].replace(":", "")
                 stable_show_id = f"{cinema['id']}-{slug}-{item['date']}-{time_clean}"
                 grouped_movies[slug]["showtimes"].append({

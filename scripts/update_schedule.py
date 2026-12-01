@@ -28,6 +28,7 @@ HTTP_HEADERS = {
     "Accept-Language": "it-IT,it;q=0.9,en;q=0.5",
 }
 
+# Verified live URLs for Florence independent cinemas (Note: Stensen viale Don Minzoni has suspended screenings for building works; Astra hosts Stensen's programming)
 CINEMAS = [
     {
         "id": "astra",
@@ -35,8 +36,9 @@ CINEMAS = [
         "shortName": "Astra",
         "address": "Piazza Cesare Beccaria 9, Firenze",
         "shopUrl": urlunsplit(("https", "stensen.org", "/cinema-astra/", "", "")),
+        "followProgramLink": "cinema-astra",
         "scrapeUrls": [
-            urlunsplit(("https", "stensen.org", "/cinema-astra/", "", "")),
+            urlunsplit(("https", "stensen.org", "/", "", "")),
         ],
     },
     {
@@ -57,8 +59,6 @@ CINEMAS = [
         "address": "Via dell'Ulivo 8, Firenze",
         "shopUrl": urlunsplit(("https", "www.spazioalfieri.it", "/", "", "")),
         "scrapeUrls": [
-            urlunsplit(("https", "www.spazioalfieri.it", "/cinema/", "", "")),
-            urlunsplit(("https", "www.spazioalfieri.it", "/programmazione/", "", "")),
             urlunsplit(("https", "www.spazioalfieri.it", "/", "", "")),
         ],
     },
@@ -70,17 +70,6 @@ CINEMAS = [
         "shopUrl": urlunsplit(("https", "www.cinemap.it", "/firenze/cinema/fiorella-atelier-firenze", "", "")),
         "scrapeUrls": [
             urlunsplit(("https", "www.cinemap.it", "/firenze/cinema/fiorella-atelier-firenze", "", "")),
-        ],
-    },
-    {
-        "id": "stensen",
-        "name": "Fondazione Stensen",
-        "shortName": "Stensen",
-        "address": "Viale Don Giovanni Minzoni 25/c, Firenze",
-        "shopUrl": urlunsplit(("https", "stensen.org", "/", "", "")),
-        "scrapeUrls": [
-            urlunsplit(("https", "stensen.org", "/cinema-stensen/", "", "")),
-            urlunsplit(("https", "stensen.org", "/", "", "")),
         ],
     },
     {
@@ -111,10 +100,12 @@ ITALIAN_WEEKDAYS = [
 
 
 class CinemaHTMLCleaner(HTMLParser):
-    """Extracts readable text, JSON-LD events, ticketing iframes, and ticket links without external dependencies."""
+    """Extracts readable text, spacing inline tags properly, plus JSON-LD, ticketing iframes, and program links."""
 
     SKIP_TAGS = {"script", "style", "svg", "noscript", "footer", "nav"}
-    TICKET_TOKENS = ("webtic", "liveticket", "boxol", "18tickets", "acquista", "bigliett", "ticket")
+    BLOCK_TAGS = {"p", "div", "li", "tr", "h1", "h2", "h3", "h4", "h5", "br", "article", "section", "header", "td", "th"}
+    INLINE_SEP_TAGS = {"span", "strong", "b", "em", "i", "time", "small", "label"}
+    TICKET_TOKENS = ("webtic", "liveticket", "boxol", "18tickets", "dice.fm", "acquista", "bigliett", "ticket")
 
     def __init__(self, base_url: str):
         super().__init__(convert_charrefs=True)
@@ -123,6 +114,7 @@ class CinemaHTMLCleaner(HTMLParser):
         self.in_ld_json = False
         self.ld_buffer = []
         self.pending_ticket_href = None
+        self.discovered_links = []
         self.lines = []
         self.extras = []
 
@@ -151,13 +143,18 @@ class CinemaHTMLCleaner(HTMLParser):
 
         elif tag_l == "a":
             href = attr_map.get("href", "").strip()
-            if href:
+            if href and not href.startswith(("#", "javascript:", "mailto:", "tel:")):
                 full_href = urljoin(self.base_url, href)
+                self.discovered_links.append(full_href)
                 if any(tok in full_href.lower() for tok in self.TICKET_TOKENS):
                     self.pending_ticket_href = full_href
+            self.lines.append(" ")
 
-        elif tag_l in {"p", "div", "li", "tr", "h1", "h2", "h3", "h4", "br", "article", "section"}:
+        elif tag_l in self.BLOCK_TAGS:
             self.lines.append("\n")
+
+        elif tag_l in self.INLINE_SEP_TAGS:
+            self.lines.append(" | ")
 
     def handle_endtag(self, tag):
         tag_l = tag.lower()
@@ -172,9 +169,12 @@ class CinemaHTMLCleaner(HTMLParser):
             self.skip_depth -= 1
             return
 
-        if self.skip_depth == 0 and tag_l == "a" and self.pending_ticket_href:
-            self.lines.append(f" [BIGLIETTI: {self.pending_ticket_href}] ")
-            self.pending_ticket_href = None
+        if self.skip_depth == 0:
+            if tag_l == "a" and self.pending_ticket_href:
+                self.lines.append(f" [BIGLIETTI: {self.pending_ticket_href}] ")
+                self.pending_ticket_href = None
+            elif tag_l in self.INLINE_SEP_TAGS:
+                self.lines.append(" ")
 
     def handle_data(self, data):
         if self.in_ld_json:
@@ -188,11 +188,14 @@ class CinemaHTMLCleaner(HTMLParser):
 
     def get_clean_content(self) -> str:
         raw = "".join(self.lines)
-        compact_lines = [
-            re.sub(r"\s+", " ", ln).strip()
-            for ln in raw.splitlines()
-        ]
-        body = "\n".join(ln for ln in compact_lines if len(ln) > 1)
+        compact_lines = []
+        for ln in raw.splitlines():
+            # Clean redundant pipe separators while keeping tokens clearly separated
+            c = re.sub(r"(?:\s*\|\s*)+", " | ", ln)
+            c = re.sub(r"\s+", " ", c).strip(" |")
+            if len(c) > 1:
+                compact_lines.append(c)
+        body = "\n".join(compact_lines)
         prefix = "\n".join(self.extras)
         return (prefix + "\n" + body).strip() if prefix else body
 
@@ -244,23 +247,35 @@ def load_json(path: str, default):
 
 def clean_italian_title(raw_title: str) -> str:
     title = re.sub(
-        r"\((?:v\.?\s*o\.?\s*s?\.?|sott\.?\s*ita.*?|restaurat[oa].*?|4k|versione.*?)\)",
+        r"\((?:v\.?\s*o\.?\s*s?\.?|sott\.?\s*ita.*?|ita|vos|restaurat[oa].*?|4k|versione.*?|a seguire)\)",
         "",
         raw_title,
         flags=re.IGNORECASE,
     )
-    if ":" in title:
-        prefix, rest = title.split(":", 1)
-        if any(k in prefix.lower() for k in ("rassegna", "omaggio", "anteprima", "evento", "ciclo", "matinée")):
-            title = rest
-    return re.sub(r"\s+", " ", title).strip(" -–—•:|")
+    # Remove event prefixes like "“Lavorare Stanca” – Sorry We Missed You" or "Rassegna: Titolo"
+    for sep in (":", "–", " - ", "|"):
+        if sep in title:
+            left, right = title.split(sep, 1)
+            if any(k in left.lower() for k in (
+                "rassegna", "omaggio", "anteprima", "evento", "ciclo",
+                "matinée", "lavorare stanca", "ecce pizze", "buio in sala", "ti amo"
+            )):
+                title = right
+            elif any(k in right.lower() for k in ("ospiti in sala", "un mondo da a(ni)mare", "anteprima")):
+                title = left
+    return re.sub(r"\s+", " ", title).strip(" -–—•:|“”\"")
 
 
 def fetch_clean_cinema_text(cinema: dict) -> str:
     chunks = []
     seen_urls = set()
+    urls_to_visit = list(cinema.get("scrapeUrls", []))
+    follow_kw = cinema.get("followProgramLink")
 
-    for url in cinema.get("scrapeUrls", []):
+    idx = 0
+    while idx < len(urls_to_visit):
+        url = urls_to_visit[idx]
+        idx += 1
         if url in seen_urls:
             continue
         seen_urls.add(url)
@@ -271,20 +286,31 @@ def fetch_clean_cinema_text(cinema: dict) -> str:
             parser = CinemaHTMLCleaner(url)
             parser.feed(html)
             cleaned = parser.get_clean_content()
+
+            # Automatically follow weekly program post link if present (e.g. stensen.org -> cinema-astra-il-programma-della-settimana)
+            if follow_kw and len(seen_urls) == 1:
+                for link in parser.discovered_links:
+                    low_l = link.lower()
+                    if follow_kw in low_l and ("programma" in low_l or "settimana" in low_l):
+                        if link not in seen_urls and link not in urls_to_visit:
+                            urls_to_visit.insert(idx, link)
+                            break
+
             if len(cleaned) > 200:
-                chunks.append(f"--- FONTE: {url} ---\n{cleaned[:24000]}")
-                if len(cleaned) > 1500:
-                    break
+                # Keep full page up to 35k chars so schedules in the bottom half (like stensen.org) are never cut off!
+                chunks.append(f"--- FONTE: {url} ---\n{cleaned[:35000]}")
         except Exception as exc:
             print(f"[WARN] Connessione fallita su {url}: {exc}")
 
-    return "\n\n".join(chunks)[:38000]
+    return "\n\n".join(chunks)[:55000]
 
 
 def get_candidate_gemini_models() -> list:
+    """Prioritize full reasoning Flash models over '-lite' models so tricky Italian date formats are parsed accurately."""
     skip_tokens = ("image", "tts", "audio", "omni", "embedding", "vision", "robotics", "computer-use")
-    standard = []
-    preview = []
+    full_flash = []
+    lite_flash = []
+    preview_flash = []
 
     for api_ver in ("v1beta", "v1"):
         try:
@@ -302,15 +328,35 @@ def get_candidate_gemini_models() -> list:
                     continue
                 pair = (api_ver, name)
                 if "preview" in low or "exp" in low:
-                    preview.append(pair)
+                    preview_flash.append(pair)
+                elif "lite" in low:
+                    lite_flash.append(pair)
                 else:
-                    standard.append(pair)
+                    full_flash.append(pair)
         except Exception as exc:
             print(f"[WARN] Lista modelli ({api_ver}) non riuscita: {exc}")
 
-    v1beta_std = [p for p in reversed(standard) if p[0] == "v1beta"]
-    v1_std = [p for p in reversed(standard) if p[0] == "v1"]
-    ordered = v1beta_std + v1_std + list(reversed(preview))
+    def prefer_stable_generations(pairs):
+        # Put proven 2.5 / 2.0 / 3.5 full flash ahead of brand-new overloaded endpoints
+        def sort_key(p):
+            api_v, nm = p
+            v_Bonus = 0 if api_v == "v1beta" else 1
+            if "2.5-flash" in nm:
+                gen_rank = 0
+            elif "3.5-flash" in nm:
+                gen_rank = 1
+            elif "2.0-flash" in nm:
+                gen_rank = 2
+            else:
+                gen_rank = 3
+            return (v_Bonus, gen_rank, nm)
+        return sorted(pairs, key=sort_key)
+
+    ordered = (
+        prefer_stable_generations(full_flash)
+        + prefer_stable_generations(lite_flash)
+        + list(reversed(preview_flash))
+    )
 
     deduped = []
     seen = set()
@@ -323,7 +369,6 @@ def get_candidate_gemini_models() -> list:
         deduped = [
             ("v1beta", "gemini-2.5-flash"),
             ("v1beta", "gemini-2.0-flash"),
-            ("v1", "gemini-2.5-flash"),
         ]
     return deduped
 
@@ -357,11 +402,13 @@ def parse_json_showtimes(raw_text: str) -> list:
 
 def build_calendar_reference(today_rome) -> str:
     items = []
-    for offset in range(14):
+    for offset in range(16):
         d = today_rome + timedelta(days=offset)
         wd = ITALIAN_WEEKDAYS[d.weekday()]
-        items.append(f"{d.strftime('%Y-%m-%d')} = {wd} {d.day}/{d.month:02d}")
-    return "; ".join(items)
+        items.append(
+            f"{d.strftime('%Y-%m-%d')} ({wd} {d.day:02d}/{d.month:02d}, anche scritto {d.month:02d}.{d.day:02d}.{d.year})"
+        )
+    return "\n".join(items)
 
 
 def validate_and_normalize_item(item: dict, today_str: str, default_shop: str):
@@ -387,7 +434,7 @@ def validate_and_normalize_item(item: dict, today_str: str, default_shop: str):
     norm_time = f"{hh:02d}:{mm:02d}"
 
     ver_raw = str(item.get("version") or "Italiano").strip()
-    version = "V.O. Sott. Ita" if re.search(r"v\.?\s*o|orig|sub|sott", ver_raw, re.I) else "Italiano"
+    version = "V.O. Sott. Ita" if re.search(r"v\.?\s*o|vos|orig|sub|sott", ver_raw, re.I) else "Italiano"
 
     ticket_url = str(item.get("ticketUrl") or "").strip()
     if not ticket_url.startswith("http"):
@@ -412,19 +459,20 @@ def extract_showtimes_with_gemini(cinema: dict, page_text: str, today_rome) -> l
 
     prompt = (
         f"Sei un estrattore rigoroso della programmazione cinematografica per {cinema['name']} ({cinema['address']}).\n"
-        f"Data odierna a Firenze: {today_str}.\n"
-        f"Riferimento date prossime due settimane: {cal_ref}.\n\n"
-        "REGOLE:\n"
-        "1. Estrai SOLO proiezioni cinematografiche reali presenti nel testo con data uguale o successiva a oggi.\n"
-        "2. Ignora spettacoli teatrali, concerti, presentazioni libri o corsi.\n"
-        "3. Non inventare orari o date non presenti nel testo.\n"
-        "4. Restituisci ESCLUSIVAMENTE un array JSON valido di oggetti con queste chiavi esatte:\n"
-        '   - "title": stringa (titolo del film pulito)\n'
-        '   - "date": stringa "YYYY-MM-DD"\n'
-        '   - "time": stringa "HH:MM" (formato 24h)\n'
-        '   - "version": "V.O. Sott. Ita" se in lingua originale/sottotitolato, altrimenti "Italiano"\n'
-        f'   - "ticketUrl": link diretto acquisto se presente nel testo, altrimenti "{cinema["shopUrl"]}"\n'
-        "Se non ci sono proiezioni con orari espliciti nel testo, restituisci [].\n\n"
+        f"OGGI a Firenze è: {today_str} ({ITALIAN_WEEKDAYS[today_rome.weekday()]}).\n\n"
+        f"TABELLA DI CONVERSIONE DATE (prossimi 16 giorni):\n{cal_ref}\n\n"
+        "ISTRUZIONI FONDAMENTALI SUI FORMATI DEI CINEMA FIORENTINI:\n"
+        f"1. Se trovi la parola 'Oggi' seguita da un orario (es. 'Oggi | 19:00' o 'Oggi19:00'), usa la data {today_str}.\n"
+        "2. Se trovi abbreviazioni come 'Mar 01/12 | 21:15', 'Mer 02/12 | 19:00', 'Gio 10/12', convertile usando la tabella sopra in YYYY-MM-DD.\n"
+        "3. ATTENZIONE a Spazio Alfieri: nella sezione 'Calendario / Cinema' i numeri '01 Mar @ 12:51 pm' indicano Giorno 01 Martedì (l'ora in am/pm è solo il timestamp di pubblicazione del post, IGNORALA!). Gli orari veri dei film sono scritti nel testo subito dopo in formato 24h col punto, separati da punto e virgola, es: 'Il canto della foresta, 15.45 (ita); Sorry We Missed You, 17.30 (ita); La ballata del re delle api, 21.15 (vos)'. Estrai SOLO i film che hanno un orario numerico esplicito.\n"
+        "4. ATTENZIONE a Cinema Astra / Stensen: nella griglia settimanale i blocchi ripetuti 'CINEMA ASTRA: IL PROGRAMMA DELLA SETTIMANA' corrispondono in ordine ai giorni della settimana corrente (da Lunedì a Domenica) o alle date indicate. Se un evento è una rassegna (es. 'TI AMO SEAN BAKER | 20:30 | Un sogno chiamato Florida'), il titolo del film è 'Un sogno chiamato Florida'.\n"
+        "5. Estrai SOLO proiezioni cinematografiche con data >= oggi e con orario esplicito. Ignora teatro, concerti, presentazioni libri.\n"
+        "6. Restituisci ESCLUSIVAMENTE un array JSON di oggetti con queste chiavi:\n"
+        '   - "title": titolo del film\n'
+        '   - "date": "YYYY-MM-DD"\n'
+        '   - "time": "HH:MM" (formato 24h)\n'
+        '   - "version": "V.O. Sott. Ita" (se vos / versione originale / sott. ita) oppure "Italiano"\n'
+        f'   - "ticketUrl": link diretto acquisto se presente, altrimenti "{cinema["shopUrl"]}"\n\n'
         f"TESTO PAGINA:\n{page_text}"
     )
 
@@ -443,7 +491,7 @@ def extract_showtimes_with_gemini(cinema: dict, page_text: str, today_rome) -> l
 
         for attempt in range(2):
             try:
-                status, body = http_request(url, method="POST", payload=payload, timeout=40)
+                status, body = http_request(url, method="POST", payload=payload, timeout=45)
                 if status == 429 and attempt == 0:
                     print(f"[INFO] Rate limit su {model_name}, attendo 12s e riprovo...")
                     time.sleep(12)
@@ -475,6 +523,8 @@ def extract_showtimes_with_gemini(cinema: dict, page_text: str, today_rome) -> l
                     break
             except Exception as exc:
                 print(f"[WARN] Eccezione Gemini ({api_ver}/{model_name}) su {cinema['id']}: {exc}")
+                if ACTIVE_GEMINI_ENDPOINT == (api_ver, model_name):
+                    ACTIVE_GEMINI_ENDPOINT = None
                 break
 
         if idx < len(candidates) - 1:
@@ -624,7 +674,7 @@ def main():
         movies_list.sort(key=lambda m: (m["showtimes"][0]["date"], m["showtimes"][0]["time"]))
 
         public_cinemas = [
-            {k: v for k, v in c.items() if k != "scrapeUrls"}
+            {k: v for k, v in c.items() if k not in ("scrapeUrls", "followProgramLink")}
             for c in CINEMAS
         ]
         output = {

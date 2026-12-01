@@ -5,6 +5,9 @@ on:
     - cron: '0 5 * * *' # Ogni mattina alle 06:00 ora italiana
   workflow_dispatch:    # Pulsante manuale su GitHub per test immediato
 
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+
 jobs:
   scrape-and-update:
     runs-on: ubuntu-latest
@@ -19,8 +22,10 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Installa librerie leggere
-        run: pip install requests beautifulsoup4
+      - name: Installa Playwright e Chromium (per siti cinema in JavaScript)
+        run: |
+          pip install playwright
+          playwright install chromium --with-deps
 
       - name: Aggiorna orari + voti IMDb e Rotten Tomatoes
         env:

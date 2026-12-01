@@ -682,5 +682,77 @@
     "rottenTomatoes": null,
     "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
     "awards": null
+  },
+  "sandiwara": {
+    "title": "Sandiwara",
+    "originalTitle": "Sandiwara",
+    "director": "Sean Baker",
+    "year": 2026,
+    "duration": 11,
+    "country": "United States / Malaysia",
+    "imdbRating": null,
+    "rottenTomatoes": null,
+    "synopsis": "In un mercato notturno, cinque personaggi raccontano la propria storia unica, rappresentando un aspetto della cultura malese raramente esplorato.",
+    "awards": null
+  },
+  "club kid": {
+    "title": "Club kid",
+    "originalTitle": "Club Kid",
+    "director": "Jordan Firstman",
+    "year": 2026,
+    "duration": 122,
+    "country": "United States",
+    "imdbRating": "8.1",
+    "rottenTomatoes": null,
+    "synopsis": "Diretto da Jordan Firstman",
+    "awards": null
+  },
+  "il corsetto – iron boy": {
+    "title": "Il corsetto – Iron boy",
+    "originalTitle": "Le Corset",
+    "director": "Louis Clichy",
+    "year": 2026,
+    "duration": 90,
+    "country": "France / Belgium",
+    "imdbRating": "7.6",
+    "rottenTomatoes": null,
+    "synopsis": "Il undicenne Christophe cerca di essere all'altezza del padre rigido e distante nella fattoria di famiglia nella Francia rurale, ma il ragazzo comincia a piegarsi e a crollare all'improvviso, ovunque si trovi. Quando un medico scopre la soluzione e lo costringe a indossare un corsetto di ferro per tenersi in piedi, Christophe è costretto a reinventare la sua vita lontano dalla fattoria, scoprendo una nuova passione per la musica, facendo amicizia e seguendola nelle sue prime marachelle.",
+    "awards": null
+  },
+  "behemoth! - una vita. da ricomporre.": {
+    "title": "BEHEMOTH! - UNA VITA. DA RICOMPORRE.",
+    "originalTitle": "Behemoth!",
+    "director": "Tony Gilroy",
+    "year": 2026,
+    "duration": 127,
+    "country": "United States",
+    "imdbRating": null,
+    "rottenTomatoes": null,
+    "synopsis": "Alex Serian (Pedro Pascal), un violoncellista di grande talento, torna a casa a Los Angeles dopo vent’anni trascorsi in tournée. La musica, che è stata il filo conduttore e la forza trainante della sua vita, inizia a trascinare Alex in un’avventura che lo cambierà per sempre.",
+    "awards": null
+  },
+  "kiki - consegne a domicilio": {
+    "title": "KIKI - CONSEGNE A DOMICILIO",
+    "originalTitle": "魔女の宅急便",
+    "director": "Hayao Miyazaki",
+    "year": 1989,
+    "duration": 99,
+    "country": "Japan",
+    "imdbRating": "7.8",
+    "rottenTomatoes": null,
+    "synopsis": "Nella parabola della streghetta dagli umili abiti rivive il consueto viaggio iniziatico di Miyazaki, spesso condotto tra i cieli (in precedenza ne Il castello nel cielo, mentre Porco rosso innalzerà ai massimi livelli il feeling eroico con l'aria) e spesso con una ragazzina come protagonista. Kiki raggiunge la fatidica età di passaggio, quella dei quattordici anni, per abbandonare la dimora natia e scoprire la vecchia Europa, ancora una volta coacervo ideale di stilemi miyazakiani. Modellata su Stoccolma e Lisbona, la città in cui Kiki approda a cavallo della sua scopa volante è il luogo dello smarrimento e dell'emancipazione, in cui l'eroina è da un lato costretta ben presto a una necessaria e dura introspezione, ma può anche sentirsi accettata nonostante la sua diversità; il luogo in cui, attraverso il duro lavoro, conquistare la propria matura autonomia.",
+    "awards": null
+  },
+  "storie parallele": {
+    "title": "STORIE PARALLELE",
+    "originalTitle": "Histoires parallèles",
+    "director": "Asghar Farhadi",
+    "year": 2026,
+    "duration": 139,
+    "country": "France / Belgium",
+    "imdbRating": "5.9",
+    "rottenTomatoes": null,
+    "synopsis": "Sylvie, una scrittrice in cerca d’ispirazione per il suo nuovo romanzo, inizia a osservare di nascosto i vicini, immaginando le loro vite. Quando assume il giovane Adam per aiutarla nella quotidianità, la sua presenza sconvolge ogni equilibrio, fino a rendere sempre più sottile il confine tra realtà e finzione.",
+    "awards": null
   }
 }

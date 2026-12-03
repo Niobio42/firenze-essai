@@ -104,8 +104,8 @@
     "country": "India",
     "imdbRating": "7.3",
     "rottenTomatoes": null,
-    "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
-    "awards": "1 win & 15 nominations total"
+    "synopsis": "Ambientato nel corso di un'unica giornata a Delhi, la scrittrice Bani sta lottando contro il tempo per rispettare una scadenza fondamentale per la sua carriera, fissata a dodici ore. Madri, zie, cugini e vecchi amori invadono il suo appartamento portando ciascuno le proprie emergenze, costringendola a districarsi tra tensioni interreligiose, conflitti generazionali e aspettative familiari mentre affronta un dilemma che potrebbe cambiare per sempre la sua vita.",
+    "awards": null
   },
   "loving karma": {
     "title": "Loving Karma",
@@ -753,6 +753,42 @@
     "imdbRating": "5.9",
     "rottenTomatoes": null,
     "synopsis": "Sylvie, una scrittrice in cerca d’ispirazione per il suo nuovo romanzo, inizia a osservare di nascosto i vicini, immaginando le loro vite. Quando assume il giovane Adam per aiutarla nella quotidianità, la sua presenza sconvolge ogni equilibrio, fino a rendere sempre più sottile il confine tra realtà e finzione.",
+    "awards": null
+  },
+  "pinocchio": {
+    "title": "PINOCCHIO",
+    "originalTitle": "Pinocchio: Unstrung",
+    "director": "Rhys Frake-Waterfield",
+    "year": 2026,
+    "duration": 82,
+    "country": "United Kingdom",
+    "imdbRating": "5.4",
+    "rottenTomatoes": null,
+    "synopsis": "Influenzato da un Grillo Parlante sinistro e creato da Geppetto, Pinocchio intraprende una violenta crociata per trasformarsi, pezzo dopo pezzo, in un bambino vero come suo fratello Giacomo.",
+    "awards": null
+  },
+  "shrek": {
+    "title": "SHREK",
+    "originalTitle": "Shrek",
+    "director": "Andrew Adamson, Vicky Jenson",
+    "year": 2001,
+    "duration": 89,
+    "country": "United States",
+    "imdbRating": "7.9",
+    "rottenTomatoes": null,
+    "synopsis": "Shrek, un orco dal cuore d'oro, insieme al suo \"destriero\" Ciuchino cerca di tornare in possesso della sua palude, ora occupata dai personaggi delle fiabe, i quali sono stati imprigionati dal perfido Lord Farquaad, tiranno della terra di Duloc. L'orco e l'inseparabile asinello devono inoltre darsi da fare per liberare una principessa sottoposta a un sortilegio e tenuta prigioniera in un castello sorvegliato da un drago.",
+    "awards": "Won 1 Oscar"
+  },
+  "(jp) kiki consegne a domicilio 4k": {
+    "title": "(JP) KIKI CONSEGNE A DOMICILIO 4K",
+    "originalTitle": "(JP) KIKI CONSEGNE A DOMICILIO 4K",
+    "director": "Regia non specificata",
+    "year": 2026,
+    "duration": 110,
+    "country": "Internazionale",
+    "imdbRating": null,
+    "rottenTomatoes": null,
+    "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
     "awards": null
   }
 }

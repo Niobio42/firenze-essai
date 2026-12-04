@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T05:46:26.266634+01:00",
+  "lastUpdated": "2026-12-04T06:50:55.319623+01:00",
   "cinemas": [
     {
       "id": "astra",
@@ -59,28 +59,20 @@
       "awards": null,
       "showtimes": [
         {
-          "id": "astra-se-domani-non-torno-2026-12-03-1100",
-          "cinemaId": "astra",
-          "date": "2026-12-03",
-          "time": "11:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "grotta-se-domani-non-torno-2026-12-03-2115",
-          "cinemaId": "grotta",
-          "date": "2026-12-03",
-          "time": "21:15",
-          "version": "Italiano",
-          "ticketUrl": "https://www.grotta.it/programmazione/"
-        },
-        {
           "id": "astra-se-domani-non-torno-2026-12-04-1100",
           "cinemaId": "astra",
           "date": "2026-12-04",
           "time": "11:00",
           "version": "Italiano",
           "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "grotta-se-domani-non-torno-2026-12-05-1720",
+          "cinemaId": "grotta",
+          "date": "2026-12-05",
+          "time": "17:20",
+          "version": "Italiano",
+          "ticketUrl": "https://www.grotta.it/programmazione/"
         },
         {
           "id": "astra-se-domani-non-torno-2026-12-05-1915",
@@ -109,251 +101,6 @@
       ]
     },
     {
-      "id": "succeder-questa-notte",
-      "title": "SUCCEDERÀ QUESTA NOTTE",
-      "originalTitle": "Succederà questa notte",
-      "director": "Nanni Moretti",
-      "year": 2026,
-      "duration": 103,
-      "country": "Italy / Spain",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "A Oslo, Thea e Matteo attendono la nascita del loro bambino. Nel frattempo, a Mumbai, Carlo chiede a Greta di sposarlo in pubblico. Sette anni dopo, a Roma, Matteo sta giocando a tennis quando Greta si presenta per una partita, vestita da sposa. Per lui è amore a prima vista, ma lei si è appena sposata. La vita continua e Matteo non riesce a dimenticare Greta. Sette anni dopo, si incontrano di nuovo per caso. Entrambi sono sposati e hanno figli con altre persone. L'amore li fa sempre incontrare nel momento sbagliato. Liberamente ispirato alla raccolta di racconti \"Legami\" di Eshkol Nevo.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "fiorella-succeder-questa-notte-2026-12-03-1530",
-          "cinemaId": "fiorella",
-          "date": "2026-12-03",
-          "time": "15:30",
-          "version": "Italiano",
-          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/96515/638fb0c6-17a0-4804-bcbc-017591f1732d#theater-init"
-        },
-        {
-          "id": "fiorella-succeder-questa-notte-2026-12-03-1730",
-          "cinemaId": "fiorella",
-          "date": "2026-12-03",
-          "time": "17:30",
-          "version": "Italiano",
-          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/96515/0941a9fc-f742-4dbf-a7ca-435d84448b11#theater-init"
-        },
-        {
-          "id": "grotta-succeder-questa-notte-2026-12-03-1900",
-          "cinemaId": "grotta",
-          "date": "2026-12-03",
-          "time": "19:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.grotta.it/programmazione/"
-        },
-        {
-          "id": "fiorella-succeder-questa-notte-2026-12-03-1930",
-          "cinemaId": "fiorella",
-          "date": "2026-12-03",
-          "time": "19:30",
-          "version": "Italiano",
-          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/96515/b4c5b58b-185e-47e6-b37e-db2867cf836c#theater-init"
-        },
-        {
-          "id": "fiorella-succeder-questa-notte-2026-12-03-2130",
-          "cinemaId": "fiorella",
-          "date": "2026-12-03",
-          "time": "21:30",
-          "version": "Italiano",
-          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/96515/9ef494b4-1984-439b-970f-74cb1c562e6e#theater-init"
-        },
-        {
-          "id": "grotta-succeder-questa-notte-2026-12-10-1900",
-          "cinemaId": "grotta",
-          "date": "2026-12-10",
-          "time": "19:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.grotta.it/programmazione/"
-        }
-      ]
-    },
-    {
-      "id": "fjord",
-      "title": "Fjord",
-      "originalTitle": "Fjord",
-      "director": "Cristian Mungiu",
-      "year": 2026,
-      "duration": 147,
-      "country": "Romania / Norway",
-      "imdbRating": "7.6",
-      "rottenTomatoes": null,
-      "synopsis": "Una famiglia rumeno-norvegese profondamente religiosa si trasferisce in un remoto villaggio tra i fiordi della Norvegia per ricominciare una nuova vita. Quando la figlia maggiore arriva a scuola con alcuni lividi, la comunità e le autorità iniziano a sospettare che l'educazione tradizionale impartita dai genitori possa nascondere abusi. Ne nasce un intenso dramma giudiziario e morale che mette a confronto valori, fede, identità culturale e i limiti della tolleranza.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "fiorella-fjord-2026-12-03-1545",
-          "cinemaId": "fiorella",
-          "date": "2026-12-03",
-          "time": "15:45",
-          "version": "Italiano",
-          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/94502/96ebad25-f9b6-4883-b602-1b1a893cf50d#theater-init"
-        },
-        {
-          "id": "astra-fjord-2026-12-03-1615",
-          "cinemaId": "astra",
-          "date": "2026-12-03",
-          "time": "16:15",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "fiorella-fjord-2026-12-03-1830",
-          "cinemaId": "fiorella",
-          "date": "2026-12-03",
-          "time": "18:30",
-          "version": "Italiano",
-          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/94502/99858e21-7269-4b5b-8519-fb78d3dc679b#theater-init"
-        },
-        {
-          "id": "fiorella-fjord-2026-12-03-2100",
-          "cinemaId": "fiorella",
-          "date": "2026-12-03",
-          "time": "21:00",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/94535/6b88bf51-dce1-4a0f-9011-2c22d9c66e5e#theater-init"
-        },
-        {
-          "id": "astra-fjord-2026-12-04-1600",
-          "cinemaId": "astra",
-          "date": "2026-12-04",
-          "time": "16:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-fjord-2026-12-04-1845",
-          "cinemaId": "astra",
-          "date": "2026-12-04",
-          "time": "18:45",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-fjord-2026-12-04-2130",
-          "cinemaId": "astra",
-          "date": "2026-12-04",
-          "time": "21:30",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-fjord-2026-12-05-1600",
-          "cinemaId": "astra",
-          "date": "2026-12-05",
-          "time": "16:00",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-fjord-2026-12-05-2130",
-          "cinemaId": "astra",
-          "date": "2026-12-05",
-          "time": "21:30",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-fjord-2026-12-06-1515",
-          "cinemaId": "astra",
-          "date": "2026-12-06",
-          "time": "15:15",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-fjord-2026-12-06-1800",
-          "cinemaId": "astra",
-          "date": "2026-12-06",
-          "time": "18:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-fjord-2026-12-07-1515",
-          "cinemaId": "astra",
-          "date": "2026-12-07",
-          "time": "15:15",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-fjord-2026-12-07-1800",
-          "cinemaId": "astra",
-          "date": "2026-12-07",
-          "time": "18:00",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-fjord-2026-12-08-1830",
-          "cinemaId": "astra",
-          "date": "2026-12-08",
-          "time": "18:30",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-fjord-2026-12-08-2115",
-          "cinemaId": "astra",
-          "date": "2026-12-08",
-          "time": "21:15",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-fjord-2026-12-09-1615",
-          "cinemaId": "astra",
-          "date": "2026-12-09",
-          "time": "16:15",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        }
-      ]
-    },
-    {
-      "id": "wild-horse-nine",
-      "title": "Wild Horse Nine",
-      "originalTitle": "Wild Horse Nine",
-      "director": "Martin McDonagh",
-      "year": 2026,
-      "duration": 117,
-      "country": "United Kingdom / United States",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "Cile, 1973. Chris e Lee sono due agenti della CIA distaccati in Sud America, costretti ad affrontare un complicato viaggio da Santiago all'Isola di Pasqua che metterà a dura prova la loro fiducia reciproca.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "fiorella-wild-horse-nine-2026-12-03-1630",
-          "cinemaId": "fiorella",
-          "date": "2026-12-03",
-          "time": "16:30",
-          "version": "Italiano",
-          "ticketUrl": "https://www.cinemap.it/firenze/cinema/fiorella-atelier-firenze"
-        },
-        {
-          "id": "fiorella-wild-horse-nine-2026-12-03-1845",
-          "cinemaId": "fiorella",
-          "date": "2026-12-03",
-          "time": "18:45",
-          "version": "Italiano",
-          "ticketUrl": "https://www.cinemap.it/firenze/cinema/fiorella-atelier-firenze"
-        },
-        {
-          "id": "fiorella-wild-horse-nine-2026-12-03-2115",
-          "cinemaId": "fiorella",
-          "date": "2026-12-03",
-          "time": "21:15",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.cinemap.it/firenze/cinema/fiorella-atelier-firenze"
-        }
-      ]
-    },
-    {
       "id": "club-kid",
       "title": "Club kid",
       "originalTitle": "Club Kid",
@@ -366,14 +113,6 @@
       "synopsis": "Diretto da Jordan Firstman",
       "awards": null,
       "showtimes": [
-        {
-          "id": "alfieri-club-kid-2026-12-03-1645",
-          "cinemaId": "alfieri",
-          "date": "2026-12-03",
-          "time": "16:45",
-          "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        },
         {
           "id": "alfieri-club-kid-2026-12-04-1500",
           "cinemaId": "alfieri",
@@ -473,342 +212,239 @@
       ]
     },
     {
-      "id": "kumhar-s-magic-clay-weeps-softly",
-      "title": "Kumhar’s Magic Clay Weeps Softly",
-      "originalTitle": "Kumhar’s Magic Clay Weeps Softly",
-      "director": "Regia non specificata",
+      "id": "succeder-questa-notte",
+      "title": "SUCCEDERÀ QUESTA NOTTE",
+      "originalTitle": "Succederà questa notte",
+      "director": "Nanni Moretti",
       "year": 2026,
-      "duration": 110,
-      "country": "Internazionale",
+      "duration": 103,
+      "country": "Italy / Spain",
       "imdbRating": null,
       "rottenTomatoes": null,
-      "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
+      "synopsis": "A Oslo, Thea e Matteo attendono la nascita del loro bambino. Nel frattempo, a Mumbai, Carlo chiede a Greta di sposarlo in pubblico. Sette anni dopo, a Roma, Matteo sta giocando a tennis quando Greta si presenta per una partita, vestita da sposa. Per lui è amore a prima vista, ma lei si è appena sposata. La vita continua e Matteo non riesce a dimenticare Greta. Sette anni dopo, si incontrano di nuovo per caso. Entrambi sono sposati e hanno figli con altre persone. L'amore li fa sempre incontrare nel momento sbagliato. Liberamente ispirato alla raccolta di racconti \"Legami\" di Eshkol Nevo.",
       "awards": null,
       "showtimes": [
         {
-          "id": "compagnia-kumhar-s-magic-clay-weeps-softly-2026-12-03-1830",
-          "cinemaId": "compagnia",
-          "date": "2026-12-03",
-          "time": "18:30",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.cinemalacompagnia.it/"
+          "id": "fiorella-succeder-questa-notte-2026-12-04-1530",
+          "cinemaId": "fiorella",
+          "date": "2026-12-04",
+          "time": "15:30",
+          "version": "Italiano",
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/96515/d72c975e-4cb0-400a-9ca0-3b4e3ed66889#theater-init"
+        },
+        {
+          "id": "fiorella-succeder-questa-notte-2026-12-04-1730",
+          "cinemaId": "fiorella",
+          "date": "2026-12-04",
+          "time": "17:30",
+          "version": "Italiano",
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/96515/fbc5848a-a197-4dc4-a522-6724e79dcbeb#theater-init"
+        },
+        {
+          "id": "grotta-succeder-questa-notte-2026-12-04-1900",
+          "cinemaId": "grotta",
+          "date": "2026-12-04",
+          "time": "19:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.grotta.it/programmazione/"
+        },
+        {
+          "id": "fiorella-succeder-questa-notte-2026-12-04-1930",
+          "cinemaId": "fiorella",
+          "date": "2026-12-04",
+          "time": "19:30",
+          "version": "Italiano",
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/96515/47c3af23-e87f-4700-8616-a64d26b569f8#theater-init"
+        },
+        {
+          "id": "fiorella-succeder-questa-notte-2026-12-04-2130",
+          "cinemaId": "fiorella",
+          "date": "2026-12-04",
+          "time": "21:30",
+          "version": "Italiano",
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/96515/93bfbe91-22f7-46bd-a018-d465aaefa359#theater-init"
+        },
+        {
+          "id": "grotta-succeder-questa-notte-2026-12-10-1900",
+          "cinemaId": "grotta",
+          "date": "2026-12-10",
+          "time": "19:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.grotta.it/programmazione/"
         }
       ]
     },
     {
-      "id": "four-letter-words",
-      "title": "Four Letter Words",
-      "originalTitle": "Four Letter Words",
-      "director": "Sean Baker",
-      "year": 2000,
-      "duration": 82,
-      "country": "United States",
-      "imdbRating": "5.2",
+      "id": "fjord",
+      "title": "Fjord",
+      "originalTitle": "Fjord",
+      "director": "Cristian Mungiu",
+      "year": 2026,
+      "duration": 147,
+      "country": "Romania / Norway",
+      "imdbRating": "7.6",
       "rottenTomatoes": null,
-      "synopsis": "Alla fine di una festa in una notte d'estate, il tasso di immaturità sale alle stelle tra un gruppo di ragazzi sulla ventina, mentre si infangano le reputazioni e, naturalmente, scoppia l'attesa rissa da ubriachi.",
+      "synopsis": "Una famiglia rumeno-norvegese profondamente religiosa si trasferisce in un remoto villaggio tra i fiordi della Norvegia per ricominciare una nuova vita. Quando la figlia maggiore arriva a scuola con alcuni lividi, la comunità e le autorità iniziano a sospettare che l'educazione tradizionale impartita dai genitori possa nascondere abusi. Ne nasce un intenso dramma giudiziario e morale che mette a confronto valori, fede, identità culturale e i limiti della tolleranza.",
       "awards": null,
       "showtimes": [
         {
-          "id": "astra-four-letter-words-2026-12-03-1900",
+          "id": "fiorella-fjord-2026-12-04-1545",
+          "cinemaId": "fiorella",
+          "date": "2026-12-04",
+          "time": "15:45",
+          "version": "Italiano",
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/94502/6854a7a1-f48c-4cf3-9e40-03d008d2092b#theater-init"
+        },
+        {
+          "id": "astra-fjord-2026-12-04-1600",
           "cinemaId": "astra",
-          "date": "2026-12-03",
-          "time": "19:00",
-          "version": "V.O. Sott. Ita",
+          "date": "2026-12-04",
+          "time": "16:00",
+          "version": "Italiano",
           "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        }
-      ]
-    },
-    {
-      "id": "la-notte-delle-fragole",
-      "title": "LA NOTTE DELLE FRAGOLE",
-      "originalTitle": "La notte delle fragole",
-      "director": "Alessandro Genovesi",
-      "year": 2026,
-      "duration": 91,
-      "country": "Italy",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "Valentino (Valentino Picone) ha una vita perfettamente organizzata, accanto alla moglie Elena (Anna Foglietta) e a Carolina (Giovanna Rosace), la figlia adolescente di lei. Il suo equilibrio viene però stravolto dall’arrivo di Salvo (Salvo Ficarra), ex marito di Elena e padre di Carolina, un uomo impulsivo, disordinato e imprevedibile. Dopo una lite con la compagna Tania (Giulia Fiume), Salvo chiede ospitalità per una sola notte, ma finisce per stabilirsi in casa, scatenando una serie di equivoci, bugie e situazioni esilaranti. L’arrivo di Francesca (Vittoria Puccini), la sua nuova fiamma, complica ulteriormente la situazione, mettendo a dura prova i già fragili equilibri familiari. Tra convivenze impossibili, amori inattesi e seconde possibilità, i protagonisti scopriranno che la vita, soprattutto in amore, raramente segue i piani prestabiliti.",
-      "awards": null,
-      "showtimes": [
+        },
         {
-          "id": "grotta-la-notte-delle-fragole-2026-12-03-1900",
-          "cinemaId": "grotta",
-          "date": "2026-12-03",
-          "time": "19:00",
+          "id": "fiorella-fjord-2026-12-04-1830",
+          "cinemaId": "fiorella",
+          "date": "2026-12-04",
+          "time": "18:30",
           "version": "Italiano",
-          "ticketUrl": "https://www.grotta.it/programmazione/"
-        }
-      ]
-    },
-    {
-      "id": "behemoth-una-vita-da-ricomporre",
-      "title": "BEHEMOTH! - UNA VITA. DA RICOMPORRE.",
-      "originalTitle": "Behemoth!",
-      "director": "Tony Gilroy",
-      "year": 2026,
-      "duration": 127,
-      "country": "United States",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "Alex Serian (Pedro Pascal), un violoncellista di grande talento, torna a casa a Los Angeles dopo vent’anni trascorsi in tournée. La musica, che è stata il filo conduttore e la forza trainante della sua vita, inizia a trascinare Alex in un’avventura che lo cambierà per sempre.",
-      "awards": null,
-      "showtimes": [
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/94502/7aa3a592-64e3-4ff5-9ce4-47e47c67195f#theater-init"
+        },
         {
-          "id": "grotta-behemoth-una-vita-da-ricomporre-2026-12-03-1900",
-          "cinemaId": "grotta",
-          "date": "2026-12-03",
-          "time": "19:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.grotta.it/programmazione/"
-        }
-      ]
-    },
-    {
-      "id": "kiki-consegne-a-domicilio",
-      "title": "KIKI - CONSEGNE A DOMICILIO",
-      "originalTitle": "魔女の宅急便",
-      "director": "Hayao Miyazaki",
-      "year": 1989,
-      "duration": 99,
-      "country": "Japan",
-      "imdbRating": "7.8",
-      "rottenTomatoes": null,
-      "synopsis": "Nella parabola della streghetta dagli umili abiti rivive il consueto viaggio iniziatico di Miyazaki, spesso condotto tra i cieli (in precedenza ne Il castello nel cielo, mentre Porco rosso innalzerà ai massimi livelli il feeling eroico con l'aria) e spesso con una ragazzina come protagonista. Kiki raggiunge la fatidica età di passaggio, quella dei quattordici anni, per abbandonare la dimora natia e scoprire la vecchia Europa, ancora una volta coacervo ideale di stilemi miyazakiani. Modellata su Stoccolma e Lisbona, la città in cui Kiki approda a cavallo della sua scopa volante è il luogo dello smarrimento e dell'emancipazione, in cui l'eroina è da un lato costretta ben presto a una necessaria e dura introspezione, ma può anche sentirsi accettata nonostante la sua diversità; il luogo in cui, attraverso il duro lavoro, conquistare la propria matura autonomia.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "grotta-kiki-consegne-a-domicilio-2026-12-03-1900",
-          "cinemaId": "grotta",
-          "date": "2026-12-03",
-          "time": "19:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.grotta.it/programmazione/"
-        }
-      ]
-    },
-    {
-      "id": "l-anima-della-terra-vista-dalle-stelle",
-      "title": "L’anima della Terra vista dalle Stelle",
-      "originalTitle": "L’anima della Terra vista dalle Stelle",
-      "director": "Regia non specificata",
-      "year": 2026,
-      "duration": 110,
-      "country": "Internazionale",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "alfieri-l-anima-della-terra-vista-dalle-stelle-2026-12-03-1915",
-          "cinemaId": "alfieri",
-          "date": "2026-12-03",
-          "time": "19:15",
-          "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        }
-      ]
-    },
-    {
-      "id": "the-great-shamsuddin-family",
-      "title": "The Great Shamsuddin Family",
-      "originalTitle": "द ग्रेट शम्सुद्दीन फ़ैमिली",
-      "director": "Anusha Rizvi",
-      "year": 2025,
-      "duration": 97,
-      "country": "India",
-      "imdbRating": "7.3",
-      "rottenTomatoes": null,
-      "synopsis": "Ambientato nel corso di un'unica giornata a Delhi, la scrittrice Bani sta lottando contro il tempo per rispettare una scadenza fondamentale per la sua carriera, fissata a dodici ore. Madri, zie, cugini e vecchi amori invadono il suo appartamento portando ciascuno le proprie emergenze, costringendola a districarsi tra tensioni interreligiose, conflitti generazionali e aspettative familiari mentre affronta un dilemma che potrebbe cambiare per sempre la sua vita.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "compagnia-the-great-shamsuddin-family-2026-12-03-2030",
-          "cinemaId": "compagnia",
-          "date": "2026-12-03",
-          "time": "20:30",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.cinemalacompagnia.it/"
-        }
-      ]
-    },
-    {
-      "id": "la-gradiva",
-      "title": "La Gradiva",
-      "originalTitle": "La Gradiva",
-      "director": "Marine Atlan",
-      "year": 2026,
-      "duration": 145,
-      "country": "France / Italy",
-      "imdbRating": "6.3",
-      "rottenTomatoes": null,
-      "synopsis": "Una classe di liceali si reca a Pompei alla scoperta delle rovine e dei corpi pietrificati dal Vesuvio. Il viaggio si trasforma in un momento unico in cui la forza della giovinezza incontra un mondo congelato nel tempo. I loro desideri cominciano ad affiorare con intensità inaspettata, conducendoli verso una frattura irreversibile.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "astra-la-gradiva-2026-12-03-2100",
+          "id": "astra-fjord-2026-12-04-1845",
           "cinemaId": "astra",
-          "date": "2026-12-03",
-          "time": "21:00",
+          "date": "2026-12-04",
+          "time": "18:45",
           "version": "V.O. Sott. Ita",
           "ticketUrl": "https://www.liveticket.it/astrafirenze"
         },
         {
-          "id": "astra-la-gradiva-2026-12-08-1030",
+          "id": "fiorella-fjord-2026-12-04-2100",
+          "cinemaId": "fiorella",
+          "date": "2026-12-04",
+          "time": "21:00",
+          "version": "Italiano",
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/94502/c82a435f-2d69-4bb0-8340-041f54b55736#theater-init"
+        },
+        {
+          "id": "astra-fjord-2026-12-04-2130",
+          "cinemaId": "astra",
+          "date": "2026-12-04",
+          "time": "21:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-fjord-2026-12-05-1600",
+          "cinemaId": "astra",
+          "date": "2026-12-05",
+          "time": "16:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-fjord-2026-12-05-2130",
+          "cinemaId": "astra",
+          "date": "2026-12-05",
+          "time": "21:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-fjord-2026-12-06-1515",
+          "cinemaId": "astra",
+          "date": "2026-12-06",
+          "time": "15:15",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-fjord-2026-12-06-1800",
+          "cinemaId": "astra",
+          "date": "2026-12-06",
+          "time": "18:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-fjord-2026-12-07-1515",
+          "cinemaId": "astra",
+          "date": "2026-12-07",
+          "time": "15:15",
+          "version": "Italiano",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-fjord-2026-12-07-1800",
+          "cinemaId": "astra",
+          "date": "2026-12-07",
+          "time": "18:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-fjord-2026-12-08-1830",
           "cinemaId": "astra",
           "date": "2026-12-08",
-          "time": "10:30",
+          "time": "18:30",
+          "version": "Italiano",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-fjord-2026-12-08-2115",
+          "cinemaId": "astra",
+          "date": "2026-12-08",
+          "time": "21:15",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-fjord-2026-12-09-1615",
+          "cinemaId": "astra",
+          "date": "2026-12-09",
+          "time": "16:15",
           "version": "V.O. Sott. Ita",
           "ticketUrl": "https://www.liveticket.it/astrafirenze"
         }
       ]
     },
     {
-      "id": "radio-praga",
-      "title": "Radio Praga",
-      "originalTitle": "Vlny",
-      "director": "Jiří Mádl",
-      "year": 2024,
-      "duration": 132,
-      "country": "Czech Republic / Slovakia",
-      "imdbRating": "7.7",
+      "id": "wild-horse-nine",
+      "title": "Wild Horse Nine",
+      "originalTitle": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "year": 2026,
+      "duration": 117,
+      "country": "United Kingdom / United States",
+      "imdbRating": null,
       "rottenTomatoes": null,
-      "synopsis": "Alla fine degli anni '60, quando l'aria vibra a ritmo di rock & roll e le rivolte studentesche stanno cambiando il mondo, il maggiore di due fratelli viene assunto in una prestigiosa redazione dell'emittente radiofonica pubblica e in breve tempo si ritrova invischiato in un pericoloso conflitto tra i giornalisti e i servizi segreti. Ben presto, un vortice di eventi metterà in pericolo le vite di tutti. Il protagonista si ritrova davanti a una scelta difficile: proteggere il fratello o lottare per la verità e per i suoi colleghi?",
+      "synopsis": "Cile, 1973. Chris e Lee sono due agenti della CIA distaccati in Sud America, costretti ad affrontare un complicato viaggio da Santiago all'Isola di Pasqua che metterà a dura prova la loro fiducia reciproca.",
       "awards": null,
       "showtimes": [
         {
-          "id": "alfieri-radio-praga-2026-12-03-2115",
-          "cinemaId": "alfieri",
-          "date": "2026-12-03",
-          "time": "21:15",
-          "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        },
-        {
-          "id": "alfieri-radio-praga-2026-12-04-2115",
-          "cinemaId": "alfieri",
+          "id": "fiorella-wild-horse-nine-2026-12-04-1630",
+          "cinemaId": "fiorella",
           "date": "2026-12-04",
-          "time": "21:15",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        },
-        {
-          "id": "alfieri-radio-praga-2026-12-05-1445",
-          "cinemaId": "alfieri",
-          "date": "2026-12-05",
-          "time": "14:45",
-          "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        },
-        {
-          "id": "alfieri-radio-praga-2026-12-05-1915",
-          "cinemaId": "alfieri",
-          "date": "2026-12-05",
-          "time": "19:15",
-          "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        },
-        {
-          "id": "alfieri-radio-praga-2026-12-06-1630",
-          "cinemaId": "alfieri",
-          "date": "2026-12-06",
           "time": "16:30",
           "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
+          "ticketUrl": "https://www.cinemap.it/firenze/cinema/fiorella-atelier-firenze"
         },
         {
-          "id": "alfieri-radio-praga-2026-12-07-1845",
-          "cinemaId": "alfieri",
-          "date": "2026-12-07",
+          "id": "fiorella-wild-horse-nine-2026-12-04-1845",
+          "cinemaId": "fiorella",
+          "date": "2026-12-04",
           "time": "18:45",
           "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
+          "ticketUrl": "https://www.cinemap.it/firenze/cinema/fiorella-atelier-firenze"
         },
         {
-          "id": "alfieri-radio-praga-2026-12-08-1630",
-          "cinemaId": "alfieri",
-          "date": "2026-12-08",
-          "time": "16:30",
-          "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        },
-        {
-          "id": "alfieri-radio-praga-2026-12-09-1830",
-          "cinemaId": "alfieri",
-          "date": "2026-12-09",
-          "time": "18:30",
-          "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        }
-      ]
-    },
-    {
-      "id": "il-grande-dittatore",
-      "title": "IL GRANDE DITTATORE",
-      "originalTitle": "The Great Dictator",
-      "director": "Charlie Chaplin",
-      "year": 1940,
-      "duration": 126,
-      "country": "United States",
-      "imdbRating": "8.4",
-      "rottenTomatoes": null,
-      "synopsis": "In Tomania il dittatore Adenoid Hynkel scatena la repressione contro gli ebrei. La bella Hannah e il suo innamorato, un barbiere straordinariamente somigliante a Hynkel, fuggono. Il barbiere, dapprima catturato, scappa dal lager e si imbatte per caso nel vero dittatore che viene arrestato in vece sua. Dai microfoni del führer il barbiere pronuncia al mondo un lungo messaggio di pace e speranza.  Primo film interamente parlato di Chaplin, è una geniale satira antinazista realizzata quando le armate del Terzo Reich avevano ormai soggiogato l'intera Europa. Tra le sequenze da antologia, la danza di Hynkel con il mappamondo e i duetti con Napoloni/ Mussolini.",
-      "awards": "Nominated for 5 Oscars",
-      "showtimes": [
-        {
-          "id": "castello-il-grande-dittatore-2026-12-03-2115",
-          "cinemaId": "castello",
-          "date": "2026-12-03",
-          "time": "21:15",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.cinemacastello.it/"
-        }
-      ]
-    },
-    {
-      "id": "storie-parallele",
-      "title": "STORIE PARALLELE",
-      "originalTitle": "Histoires parallèles",
-      "director": "Asghar Farhadi",
-      "year": 2026,
-      "duration": 139,
-      "country": "France / Belgium",
-      "imdbRating": "5.9",
-      "rottenTomatoes": null,
-      "synopsis": "Sylvie, una scrittrice in cerca d’ispirazione per il suo nuovo romanzo, inizia a osservare di nascosto i vicini, immaginando le loro vite. Quando assume il giovane Adam per aiutarla nella quotidianità, la sua presenza sconvolge ogni equilibrio, fino a rendere sempre più sottile il confine tra realtà e finzione.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "grotta-storie-parallele-2026-12-03-2115",
-          "cinemaId": "grotta",
-          "date": "2026-12-03",
+          "id": "fiorella-wild-horse-nine-2026-12-04-2115",
+          "cinemaId": "fiorella",
+          "date": "2026-12-04",
           "time": "21:15",
           "version": "Italiano",
-          "ticketUrl": "https://www.grotta.it/programmazione/"
-        }
-      ]
-    },
-    {
-      "id": "andata-cos",
-      "title": "È ANDATA COSÌ",
-      "originalTitle": "È andata così",
-      "director": "Gianni Zanasi",
-      "year": 2026,
-      "duration": 120,
-      "country": "Albania / Italy",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "Cecilia (Valentina Lodovini), determinata e appassionata, due figli a carico e tre relazioni fallite alle spalle. Per fronteggiare un’improvvisa situazione di crisi chiede aiuto agli uomini della sua vita: Christophe (Valerio Mastandrea), il suo primo grande amore e padre della sua figlia maggiore, regista teatrale che vive nel ricordo della sua sfolgorante carriera. Guido (Leonardo Lidi), padre del suo secondo figlio, ex manager promettente, che ha deciso di dare una svolta alla sua vita diventando un rider. E, infine, Tony (Michele Riondino), sedicente manager musicale, ma l’unico che l’ha sposata… per poi lasciarla per un’altra.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "grotta-andata-cos-2026-12-03-2115",
-          "cinemaId": "grotta",
-          "date": "2026-12-03",
-          "time": "21:15",
-          "version": "Italiano",
-          "ticketUrl": "https://www.grotta.it/programmazione/"
+          "ticketUrl": "https://www.cinemap.it/firenze/cinema/fiorella-atelier-firenze"
         }
       ]
     },
@@ -885,6 +521,192 @@
           "cinemaId": "grotta",
           "date": "2026-12-04",
           "time": "19:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.grotta.it/programmazione/"
+        }
+      ]
+    },
+    {
+      "id": "andata-cos",
+      "title": "È ANDATA COSÌ",
+      "originalTitle": "È andata così",
+      "director": "Gianni Zanasi",
+      "year": 2026,
+      "duration": 120,
+      "country": "Albania / Italy",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "Cecilia (Valentina Lodovini), determinata e appassionata, due figli a carico e tre relazioni fallite alle spalle. Per fronteggiare un’improvvisa situazione di crisi chiede aiuto agli uomini della sua vita: Christophe (Valerio Mastandrea), il suo primo grande amore e padre della sua figlia maggiore, regista teatrale che vive nel ricordo della sua sfolgorante carriera. Guido (Leonardo Lidi), padre del suo secondo figlio, ex manager promettente, che ha deciso di dare una svolta alla sua vita diventando un rider. E, infine, Tony (Michele Riondino), sedicente manager musicale, ma l’unico che l’ha sposata… per poi lasciarla per un’altra.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "grotta-andata-cos-2026-12-04-1900",
+          "cinemaId": "grotta",
+          "date": "2026-12-04",
+          "time": "19:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.grotta.it/programmazione/"
+        }
+      ]
+    },
+    {
+      "id": "kiki-consegne-a-domicilio",
+      "title": "KIKI - CONSEGNE A DOMICILIO",
+      "originalTitle": "魔女の宅急便",
+      "director": "Hayao Miyazaki",
+      "year": 1989,
+      "duration": 99,
+      "country": "Japan",
+      "imdbRating": "7.8",
+      "rottenTomatoes": null,
+      "synopsis": "Nella parabola della streghetta dagli umili abiti rivive il consueto viaggio iniziatico di Miyazaki, spesso condotto tra i cieli (in precedenza ne Il castello nel cielo, mentre Porco rosso innalzerà ai massimi livelli il feeling eroico con l'aria) e spesso con una ragazzina come protagonista. Kiki raggiunge la fatidica età di passaggio, quella dei quattordici anni, per abbandonare la dimora natia e scoprire la vecchia Europa, ancora una volta coacervo ideale di stilemi miyazakiani. Modellata su Stoccolma e Lisbona, la città in cui Kiki approda a cavallo della sua scopa volante è il luogo dello smarrimento e dell'emancipazione, in cui l'eroina è da un lato costretta ben presto a una necessaria e dura introspezione, ma può anche sentirsi accettata nonostante la sua diversità; il luogo in cui, attraverso il duro lavoro, conquistare la propria matura autonomia.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "grotta-kiki-consegne-a-domicilio-2026-12-04-1900",
+          "cinemaId": "grotta",
+          "date": "2026-12-04",
+          "time": "19:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.grotta.it/programmazione/"
+        }
+      ]
+    },
+    {
+      "id": "radio-praga",
+      "title": "Radio Praga",
+      "originalTitle": "Vlny",
+      "director": "Jiří Mádl",
+      "year": 2024,
+      "duration": 132,
+      "country": "Czech Republic / Slovakia",
+      "imdbRating": "7.7",
+      "rottenTomatoes": null,
+      "synopsis": "Alla fine degli anni '60, quando l'aria vibra a ritmo di rock & roll e le rivolte studentesche stanno cambiando il mondo, il maggiore di due fratelli viene assunto in una prestigiosa redazione dell'emittente radiofonica pubblica e in breve tempo si ritrova invischiato in un pericoloso conflitto tra i giornalisti e i servizi segreti. Ben presto, un vortice di eventi metterà in pericolo le vite di tutti. Il protagonista si ritrova davanti a una scelta difficile: proteggere il fratello o lottare per la verità e per i suoi colleghi?",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "alfieri-radio-praga-2026-12-04-2115",
+          "cinemaId": "alfieri",
+          "date": "2026-12-04",
+          "time": "21:15",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "alfieri-radio-praga-2026-12-05-1445",
+          "cinemaId": "alfieri",
+          "date": "2026-12-05",
+          "time": "14:45",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "alfieri-radio-praga-2026-12-05-1915",
+          "cinemaId": "alfieri",
+          "date": "2026-12-05",
+          "time": "19:15",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "alfieri-radio-praga-2026-12-06-1630",
+          "cinemaId": "alfieri",
+          "date": "2026-12-06",
+          "time": "16:30",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "alfieri-radio-praga-2026-12-07-1845",
+          "cinemaId": "alfieri",
+          "date": "2026-12-07",
+          "time": "18:45",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "alfieri-radio-praga-2026-12-08-1630",
+          "cinemaId": "alfieri",
+          "date": "2026-12-08",
+          "time": "16:30",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "alfieri-radio-praga-2026-12-09-1830",
+          "cinemaId": "alfieri",
+          "date": "2026-12-09",
+          "time": "18:30",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        }
+      ]
+    },
+    {
+      "id": "la-notte-delle-fragole",
+      "title": "LA NOTTE DELLE FRAGOLE",
+      "originalTitle": "La notte delle fragole",
+      "director": "Alessandro Genovesi",
+      "year": 2026,
+      "duration": 91,
+      "country": "Italy",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "Valentino (Valentino Picone) ha una vita perfettamente organizzata, accanto alla moglie Elena (Anna Foglietta) e a Carolina (Giovanna Rosace), la figlia adolescente di lei. Il suo equilibrio viene però stravolto dall’arrivo di Salvo (Salvo Ficarra), ex marito di Elena e padre di Carolina, un uomo impulsivo, disordinato e imprevedibile. Dopo una lite con la compagna Tania (Giulia Fiume), Salvo chiede ospitalità per una sola notte, ma finisce per stabilirsi in casa, scatenando una serie di equivoci, bugie e situazioni esilaranti. L’arrivo di Francesca (Vittoria Puccini), la sua nuova fiamma, complica ulteriormente la situazione, mettendo a dura prova i già fragili equilibri familiari. Tra convivenze impossibili, amori inattesi e seconde possibilità, i protagonisti scopriranno che la vita, soprattutto in amore, raramente segue i piani prestabiliti.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "grotta-la-notte-delle-fragole-2026-12-04-2115",
+          "cinemaId": "grotta",
+          "date": "2026-12-04",
+          "time": "21:15",
+          "version": "Italiano",
+          "ticketUrl": "https://www.grotta.it/programmazione/"
+        }
+      ]
+    },
+    {
+      "id": "behemoth-una-vita-da-ricomporre",
+      "title": "BEHEMOTH! - UNA VITA. DA RICOMPORRE.",
+      "originalTitle": "Behemoth!",
+      "director": "Tony Gilroy",
+      "year": 2026,
+      "duration": 127,
+      "country": "United States",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "Alex Serian (Pedro Pascal), un violoncellista di grande talento, torna a casa a Los Angeles dopo vent’anni trascorsi in tournée. La musica, che è stata il filo conduttore e la forza trainante della sua vita, inizia a trascinare Alex in un’avventura che lo cambierà per sempre.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "grotta-behemoth-una-vita-da-ricomporre-2026-12-04-2115",
+          "cinemaId": "grotta",
+          "date": "2026-12-04",
+          "time": "21:15",
+          "version": "Italiano",
+          "ticketUrl": "https://www.grotta.it/programmazione/"
+        }
+      ]
+    },
+    {
+      "id": "storie-parallele",
+      "title": "STORIE PARALLELE",
+      "originalTitle": "Histoires parallèles",
+      "director": "Asghar Farhadi",
+      "year": 2026,
+      "duration": 139,
+      "country": "France / Belgium",
+      "imdbRating": "5.9",
+      "rottenTomatoes": null,
+      "synopsis": "Sylvie, una scrittrice in cerca d’ispirazione per il suo nuovo romanzo, inizia a osservare di nascosto i vicini, immaginando le loro vite. Quando assume il giovane Adam per aiutarla nella quotidianità, la sua presenza sconvolge ogni equilibrio, fino a rendere sempre più sottile il confine tra realtà e finzione.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "grotta-storie-parallele-2026-12-04-2115",
+          "cinemaId": "grotta",
+          "date": "2026-12-04",
+          "time": "21:15",
           "version": "Italiano",
           "ticketUrl": "https://www.grotta.it/programmazione/"
         }
@@ -1123,6 +945,29 @@
       ]
     },
     {
+      "id": "la-gradiva",
+      "title": "La Gradiva",
+      "originalTitle": "La Gradiva",
+      "director": "Marine Atlan",
+      "year": 2026,
+      "duration": 145,
+      "country": "France / Italy",
+      "imdbRating": "6.3",
+      "rottenTomatoes": null,
+      "synopsis": "Una classe di liceali si reca a Pompei alla scoperta delle rovine e dei corpi pietrificati dal Vesuvio. Il viaggio si trasforma in un momento unico in cui la forza della giovinezza incontra un mondo congelato nel tempo. I loro desideri cominciano ad affiorare con intensità inaspettata, conducendoli verso una frattura irreversibile.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "astra-la-gradiva-2026-12-08-1030",
+          "cinemaId": "astra",
+          "date": "2026-12-08",
+          "time": "10:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        }
+      ]
+    },
+    {
       "id": "lorenzo-l-incredibile-avventura-di-jovanotti",
       "title": "Lorenzo – L’incredibile avventura di Jovanotti",
       "originalTitle": "Lorenzo - L’incredibile avventura di Jovanotti",
@@ -1204,6 +1049,121 @@
           "time": "21:00",
           "version": "V.O. Sott. Ita",
           "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        }
+      ]
+    },
+    {
+      "id": "loving-karma",
+      "title": "Loving Karma",
+      "originalTitle": "Loving Karma",
+      "director": "Johnny Burke, Andrew Hinton",
+      "year": 2026,
+      "duration": 85,
+      "country": "India / United Kingdom",
+      "imdbRating": "6.8",
+      "rottenTomatoes": null,
+      "synopsis": "*Loving Karma* è il seguito del documentario vincitore di un Emmy *Tashi and the Monk*. Ambientato nelle remote colline himalayane dell'Arunachal Pradesh, in India, il film ripropone la storia originale in una nuova versione del regista ed espande il percorso di Tashi, una vivace ragazzina che un tempo era stata una delle bambine più problematiche della comunità infantile di Jhamtse Gatsal.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "compagnia-loving-karma-2026-12-10-1500",
+          "cinemaId": "compagnia",
+          "date": "2026-12-10",
+          "time": "15:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "konark-the-sun-temple",
+      "title": "Konark – The Sun Temple",
+      "originalTitle": "Konark – The Sun Temple",
+      "director": "Regia non specificata",
+      "year": 2026,
+      "duration": 110,
+      "country": "Internazionale",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "compagnia-konark-the-sun-temple-2026-12-10-1630",
+          "cinemaId": "compagnia",
+          "date": "2026-12-10",
+          "time": "16:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "a-song-for-birsa",
+      "title": "A Song for Birsa",
+      "originalTitle": "A Song for Birsa",
+      "director": "Regia non specificata",
+      "year": 2026,
+      "duration": 18,
+      "country": "India",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "Breve film biografico sulla vita del lottatore per la libertà Birsa Munda, che ne celebra il coraggio e la lotta contro l'oppressione coloniale per difendere i diritti del suo popolo.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "compagnia-a-song-for-birsa-2026-12-10-1630",
+          "cinemaId": "compagnia",
+          "date": "2026-12-10",
+          "time": "16:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "shob-bhooturey",
+      "title": "Shob Bhooturey",
+      "originalTitle": "Shob Bhooturey",
+      "director": "Birsa Dasgupta",
+      "year": 2017,
+      "duration": 108,
+      "country": "India",
+      "imdbRating": "5.3",
+      "rottenTomatoes": null,
+      "synopsis": "Aniket e Kripadhar Babu, il caporedattore della rivista horror del defunto padre, si recano in un misterioso e inquietante villaggio chiamato Kushumpur insieme alla loro enigmatica compagna Nandini per scoprire la triste verità su una scuola infestata dai fantasmi.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "compagnia-shob-bhooturey-2026-12-10-1730",
+          "cinemaId": "compagnia",
+          "date": "2026-12-10",
+          "time": "17:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "52-blue",
+      "title": "52 Blue",
+      "originalTitle": "52 Blue",
+      "director": "Ali El Arabi",
+      "year": 2026,
+      "duration": 91,
+      "country": "Egypt / United Arab Emirates",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "Isolato dal padre e sostenuto fermamente dalla madre, a ventitré anni Ashish fugge di casa per andare a incontrare il suo idolo Messi ai Mondiali del Qatar del 2022. Ha così inizio un viaggio che lo porterà a scoprire per la prima volta se stesso e il mondo.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "compagnia-52-blue-2026-12-10-2030",
+          "cinemaId": "compagnia",
+          "date": "2026-12-10",
+          "time": "20:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
         }
       ]
     },

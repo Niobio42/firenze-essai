@@ -177,7 +177,7 @@
     "imdbRating": "6.6",
     "rottenTomatoes": null,
     "synopsis": "La famiglia di Roberto Rossellini si racconta davanti alla telecamera del nipote Alessandro.",
-    "awards": "1 win & 2 nominations"
+    "awards": null
   },
   "dear tillo": {
     "title": "Dear Tillo",
@@ -248,7 +248,7 @@
     "country": "Canada",
     "imdbRating": null,
     "rottenTomatoes": null,
-    "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
+    "synopsis": "*Calorie* segue tre generazioni di donne il cui presente e passato si scontrano durante un'estate carica di emozioni in India. Quando la madre single Monika manda le sue due figlie adolescenti – l'ossessionata dalle calorie Alia e la ribelle Simi – a trovare i prozii nel Punjab, spera di rimetterle in riga attraverso le loro radici. Tra shock culturale, scontri familiari e legami inaspettati, le ragazze scopriranno una tragica verità che Monika aveva nascosto loro, minacciando di frantumare l'intera famiglia in questo dramma agrodolce al femminile.",
     "awards": null
   },
   "sandokan – ep.1": {
@@ -397,14 +397,14 @@
   },
   "il caso marie claire": {
     "title": "Il caso Marie Claire",
-    "originalTitle": "Il caso Marie Claire",
-    "director": "Regia non specificata",
+    "originalTitle": "L’Affaire Marie-Claire",
+    "director": "Lauriane Escaffre, Yvo Muller",
     "year": 2026,
-    "duration": 110,
-    "country": "Internazionale",
+    "duration": 102,
+    "country": "France",
     "imdbRating": null,
     "rottenTomatoes": null,
-    "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
+    "synopsis": "Bobigny, 1972. Michelle Chevalier, madre single di tre ragazze, e sua figlia sedicenne Marie-Claire vengono accusate a causa dell'aborto compiuto dalla minorenne. A denunciarle è stato proprio il ragazzo che aveva violentato e messa incinta Marie-Claire, e con loro sono accusate anche la donna che ha procurato l'aborto e la collega di Michelle che aveva trovato il contatto. Nessuno vuole difenderle tranne Gisèle Halimi, un'avvocatessa di origine tunisina vicina ai movimenti femministi e amica della scrittrice e filosofa Simone de Beauvoir.",
     "awards": null
   },
   "lorenzo – l’incredibile avventura di jovanotti": {
@@ -782,6 +782,18 @@
   "(jp) kiki consegne a domicilio 4k": {
     "title": "(JP) KIKI CONSEGNE A DOMICILIO 4K",
     "originalTitle": "(JP) KIKI CONSEGNE A DOMICILIO 4K",
+    "director": "Regia non specificata",
+    "year": 2026,
+    "duration": 110,
+    "country": "Internazionale",
+    "imdbRating": null,
+    "rottenTomatoes": null,
+    "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
+    "awards": null
+  },
+  "usa vs raj": {
+    "title": "USA vs Raj",
+    "originalTitle": "USA vs Raj",
     "director": "Regia non specificata",
     "year": 2026,
     "duration": 110,

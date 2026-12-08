@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T17:50:24.309725+01:00",
+  "lastUpdated": "2026-12-08T17:31:30.313599+01:00",
   "cinemas": [
     {
       "id": "astra",
@@ -46,6 +46,485 @@
   ],
   "movies": [
     {
+      "id": "la-gradiva",
+      "title": "La Gradiva",
+      "originalTitle": "La Gradiva",
+      "director": "Marine Atlan",
+      "year": 2026,
+      "duration": 145,
+      "country": "France / Italy",
+      "imdbRating": "6.3",
+      "rottenTomatoes": null,
+      "synopsis": "Una classe di liceali si reca a Pompei alla scoperta delle rovine e dei corpi pietrificati dal Vesuvio. Il viaggio si trasforma in un momento unico in cui la forza della giovinezza incontra un mondo congelato nel tempo. I loro desideri cominciano ad affiorare con intensità inaspettata, conducendoli verso una frattura irreversibile.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "astra-la-gradiva-2026-12-08-1030",
+          "cinemaId": "astra",
+          "date": "2026-12-08",
+          "time": "10:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        }
+      ]
+    },
+    {
+      "id": "se-domani-non-torno",
+      "title": "Se domani non torno",
+      "originalTitle": "Se domani non torno",
+      "director": "Paola Randi",
+      "year": 2026,
+      "duration": 106,
+      "country": "Italy",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "Giulia è la figlia ideale. Studia, disegna, sogna di vivere in una brughiera, colleziona scatole e regala sorrisi dolcissimi. Poi una sera scompare, inghiottita da una morte assurda: un femminicidio. Travolto dal dolore più atroce che un padre possa sopportare, Gino Cecchettin sceglie di non stare in silenzio, si interroga sugli esiti più efferati di una cultura patriarcale che ancora ci riguarda e trova le parole per ricordare chi era Giulia e cosa ha imparato da lei. In questa lunga lettera scritta insieme a Marco Franzoso, Gino ripercorre la sua storia di padre, i giorni della gioia e quelli del dolore. Commuove e invita a “costruire un’alleanza tra i sessi, anziché consolidare la prevaricazione di uno sull’altro”. Ci esorta ad ascoltare le giovani e i giovani del nostro Paese e a lavorare insieme per costruire relazioni fondate sull’empatia e sul rispetto reciproco.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "astra-se-domani-non-torno-2026-12-08-1315",
+          "cinemaId": "astra",
+          "date": "2026-12-08",
+          "time": "13:15",
+          "version": "Italiano",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "grotta-se-domani-non-torno-2026-12-08-2115",
+          "cinemaId": "grotta",
+          "date": "2026-12-08",
+          "time": "21:15",
+          "version": "Italiano",
+          "ticketUrl": "https://www.grotta.it/programmazione/"
+        }
+      ]
+    },
+    {
+      "id": "la-gabbianella-e-il-gatto",
+      "title": "La gabbianella e il gatto",
+      "originalTitle": "La gabbianella e il gatto",
+      "director": "Enzo D'Alò",
+      "year": 1998,
+      "duration": 75,
+      "country": "Italy",
+      "imdbRating": "7.2",
+      "rottenTomatoes": null,
+      "synopsis": "Avvelenata da una macchia di petrolio, una gabbiana riesce ad affidare il proprio uovo ad un gatto facendosi promettere di prendersi cura e di insegnare a volare al nascituro.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "alfieri-la-gabbianella-e-il-gatto-2026-12-08-1500",
+          "cinemaId": "alfieri",
+          "date": "2026-12-08",
+          "time": "15:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        }
+      ]
+    },
+    {
+      "id": "gli-uccelli-del-monte-qaf",
+      "title": "Gli uccelli del Monte Qaf",
+      "originalTitle": "گذشته آینده استمراری",
+      "director": "Firouzeh Khosrovani, Morteza Ahmadvand",
+      "year": 2025,
+      "duration": 76,
+      "country": "Iran / Norway",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "A vent'anni Maryam è fuggita dall'Iran nascosta in una pelle di pecora. Decenni dopo, ora residente negli Stati Uniti, resta legata alla casa in cui non può più fare ritorno. Attraverso le telecamere di sorveglianza installate nell'abitazione dei suoi anziani genitori, i flussi video intermittenti diventano la sua unica finestra su un mondo lasciato alle spalle.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "astra-gli-uccelli-del-monte-qaf-2026-12-08-1515",
+          "cinemaId": "astra",
+          "date": "2026-12-08",
+          "time": "15:15",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        }
+      ]
+    },
+    {
+      "id": "tight-the-world-of-indian-bodybuilding",
+      "title": "Tight: The World of Indian Bodybuilding",
+      "originalTitle": "Tight: The World of Indian Bodybuilding",
+      "director": "Elliott Gonzo",
+      "year": 2024,
+      "duration": 80,
+      "country": "United Kingdom",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "Riusciranno il talento e i successi di Aji a riscattarlo dalle sue umili origini tamil e a farlo trionfare sul palcoscenico nazionale di Mr. India? O i suoi sogni si infrangeranno contro la corruzione e le discriminazioni? Il fiorente mondo del bodybuilding indiano offre un'affascinante finestra su una società in rapida trasformazione, mentre il percorso di Aji diventa un inno all'unità, alla fratellanza e alla straordinaria diversità del Paese.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "compagnia-tight-the-world-of-indian-bodybuilding-2026-12-08-1530",
+          "cinemaId": "compagnia",
+          "date": "2026-12-08",
+          "time": "15:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "corti-2-il-tema-dell-identit-personale",
+      "title": "Corti 2 – Il tema dell’identità personale",
+      "originalTitle": "Corti 2 – Il tema dell’identità personale",
+      "director": "Regia non specificata",
+      "year": 2026,
+      "duration": 110,
+      "country": "Internazionale",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "compagnia-corti-2-il-tema-dell-identit-personale-2026-12-08-1600",
+          "cinemaId": "compagnia",
+          "date": "2026-12-08",
+          "time": "16:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "radio-praga",
+      "title": "Radio Praga",
+      "originalTitle": "Vlny",
+      "director": "Jiří Mádl",
+      "year": 2024,
+      "duration": 132,
+      "country": "Czech Republic / Slovakia",
+      "imdbRating": "7.7",
+      "rottenTomatoes": null,
+      "synopsis": "Alla fine degli anni '60, quando l'aria vibra a ritmo di rock & roll e le rivolte studentesche stanno cambiando il mondo, il maggiore di due fratelli viene assunto in una prestigiosa redazione dell'emittente radiofonica pubblica e in breve tempo si ritrova invischiato in un pericoloso conflitto tra i giornalisti e i servizi segreti. Ben presto, un vortice di eventi metterà in pericolo le vite di tutti. Il protagonista si ritrova davanti a una scelta difficile: proteggere il fratello o lottare per la verità e per i suoi colleghi?",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "alfieri-radio-praga-2026-12-08-1630",
+          "cinemaId": "alfieri",
+          "date": "2026-12-08",
+          "time": "16:30",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "alfieri-radio-praga-2026-12-09-1830",
+          "cinemaId": "alfieri",
+          "date": "2026-12-09",
+          "time": "18:30",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        }
+      ]
+    },
+    {
+      "id": "lorenzo-l-incredibile-avventura-di-jovanotti",
+      "title": "Lorenzo – L’incredibile avventura di Jovanotti",
+      "originalTitle": "Lorenzo - L’incredibile avventura di Jovanotti",
+      "director": "Dario Zonta, Carlo Zoratti",
+      "year": 2026,
+      "duration": 83,
+      "country": "Italy",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "Il racconto di una vita straordinaria: le canzoni, il successo, i viaggi, la bici, dalla piccola radio locale alle folle oceaniche di pubblico. Il film attraversa ciò che conosciamo e arriva in un luogo più intimo, segreto, sorprendente. Dove l’artista che tutti conosciamo diventa la persona che pochissimi hanno davvero incontrato.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "astra-lorenzo-l-incredibile-avventura-di-jovanotti-2026-12-08-1650",
+          "cinemaId": "astra",
+          "date": "2026-12-08",
+          "time": "16:50",
+          "version": "Italiano",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        }
+      ]
+    },
+    {
+      "id": "ecovisioni-2",
+      "title": "ECOVISIONI 2",
+      "originalTitle": "ECOVISIONI 2",
+      "director": "Regia non specificata",
+      "year": 2026,
+      "duration": 110,
+      "country": "Internazionale",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "compagnia-ecovisioni-2-2026-12-08-1700",
+          "cinemaId": "compagnia",
+          "date": "2026-12-08",
+          "time": "17:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "succeder-questa-notte",
+      "title": "SUCCEDERÀ QUESTA NOTTE",
+      "originalTitle": "Succederà questa notte",
+      "director": "Nanni Moretti",
+      "year": 2026,
+      "duration": 103,
+      "country": "Italy / Spain",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "A Oslo, Thea e Matteo attendono la nascita del loro bambino. Nel frattempo, a Mumbai, Carlo chiede a Greta di sposarlo in pubblico. Sette anni dopo, a Roma, Matteo sta giocando a tennis quando Greta si presenta per una partita, vestita da sposa. Per lui è amore a prima vista, ma lei si è appena sposata. La vita continua e Matteo non riesce a dimenticare Greta. Sette anni dopo, si incontrano di nuovo per caso. Entrambi sono sposati e hanno figli con altre persone. L'amore li fa sempre incontrare nel momento sbagliato. Liberamente ispirato alla raccolta di racconti \"Legami\" di Eshkol Nevo.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "grotta-succeder-questa-notte-2026-12-08-1715",
+          "cinemaId": "grotta",
+          "date": "2026-12-08",
+          "time": "17:15",
+          "version": "Italiano",
+          "ticketUrl": "https://www.grotta.it/programmazione/"
+        },
+        {
+          "id": "fiorella-succeder-questa-notte-2026-12-08-1730",
+          "cinemaId": "fiorella",
+          "date": "2026-12-08",
+          "time": "17:30",
+          "version": "Italiano",
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/96515/9c2f568b-2481-4da4-99a2-f91d4a3cf6b3#theater-init"
+        },
+        {
+          "id": "fiorella-succeder-questa-notte-2026-12-08-1930",
+          "cinemaId": "fiorella",
+          "date": "2026-12-08",
+          "time": "19:30",
+          "version": "Italiano",
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/96515/ddf9cf27-b510-4cfb-8c93-a3c8b3d9b3d6#theater-init"
+        },
+        {
+          "id": "fiorella-succeder-questa-notte-2026-12-08-2130",
+          "cinemaId": "fiorella",
+          "date": "2026-12-08",
+          "time": "21:30",
+          "version": "Italiano",
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/96515/9e51f4a4-eaaf-41e9-adb2-dbd98dc0070b#theater-init"
+        },
+        {
+          "id": "grotta-succeder-questa-notte-2026-12-10-1900",
+          "cinemaId": "grotta",
+          "date": "2026-12-10",
+          "time": "19:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.grotta.it/programmazione/"
+        }
+      ]
+    },
+    {
+      "id": "la-notte-delle-fragole",
+      "title": "LA NOTTE DELLE FRAGOLE",
+      "originalTitle": "La notte delle fragole",
+      "director": "Alessandro Genovesi",
+      "year": 2026,
+      "duration": 91,
+      "country": "Italy",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "Valentino (Valentino Picone) ha una vita perfettamente organizzata, accanto alla moglie Elena (Anna Foglietta) e a Carolina (Giovanna Rosace), la figlia adolescente di lei. Il suo equilibrio viene però stravolto dall’arrivo di Salvo (Salvo Ficarra), ex marito di Elena e padre di Carolina, un uomo impulsivo, disordinato e imprevedibile. Dopo una lite con la compagna Tania (Giulia Fiume), Salvo chiede ospitalità per una sola notte, ma finisce per stabilirsi in casa, scatenando una serie di equivoci, bugie e situazioni esilaranti. L’arrivo di Francesca (Vittoria Puccini), la sua nuova fiamma, complica ulteriormente la situazione, mettendo a dura prova i già fragili equilibri familiari. Tra convivenze impossibili, amori inattesi e seconde possibilità, i protagonisti scopriranno che la vita, soprattutto in amore, raramente segue i piani prestabiliti.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "grotta-la-notte-delle-fragole-2026-12-08-1720",
+          "cinemaId": "grotta",
+          "date": "2026-12-08",
+          "time": "17:20",
+          "version": "Italiano",
+          "ticketUrl": "https://www.grotta.it/programmazione/"
+        }
+      ]
+    },
+    {
+      "id": "sandokan-ep-5-e-6",
+      "title": "Sandokan Ep.5 e 6",
+      "originalTitle": "Sandokan Ep.5 e 6",
+      "director": "Regia non specificata",
+      "year": 2026,
+      "duration": 110,
+      "country": "Internazionale",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "compagnia-sandokan-ep-5-e-6-2026-12-08-1730",
+          "cinemaId": "compagnia",
+          "date": "2026-12-08",
+          "time": "17:30",
+          "version": "Italiano",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "storie-parallele",
+      "title": "STORIE PARALLELE",
+      "originalTitle": "Histoires parallèles",
+      "director": "Asghar Farhadi",
+      "year": 2026,
+      "duration": 139,
+      "country": "France / Belgium",
+      "imdbRating": "5.9",
+      "rottenTomatoes": null,
+      "synopsis": "Sylvie, una scrittrice in cerca d’ispirazione per il suo nuovo romanzo, inizia a osservare di nascosto i vicini, immaginando le loro vite. Quando assume il giovane Adam per aiutarla nella quotidianità, la sua presenza sconvolge ogni equilibrio, fino a rendere sempre più sottile il confine tra realtà e finzione.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "grotta-storie-parallele-2026-12-08-1730",
+          "cinemaId": "grotta",
+          "date": "2026-12-08",
+          "time": "17:30",
+          "version": "Italiano",
+          "ticketUrl": "https://www.grotta.it/programmazione/"
+        }
+      ]
+    },
+    {
+      "id": "pinocchio",
+      "title": "PINOCCHIO",
+      "originalTitle": "Pinocchio: Unstrung",
+      "director": "Rhys Frake-Waterfield",
+      "year": 2026,
+      "duration": 82,
+      "country": "United Kingdom",
+      "imdbRating": "5.4",
+      "rottenTomatoes": null,
+      "synopsis": "Influenzato da un Grillo Parlante sinistro e creato da Geppetto, Pinocchio intraprende una violenta crociata per trasformarsi, pezzo dopo pezzo, in un bambino vero come suo fratello Giacomo.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "castello-pinocchio-2026-12-08-1800",
+          "cinemaId": "castello",
+          "date": "2026-12-08",
+          "time": "18:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.cinemacastello.it/"
+        }
+      ]
+    },
+    {
+      "id": "behemoth-una-vita-da-ricomporre",
+      "title": "BEHEMOTH! - UNA VITA. DA RICOMPORRE.",
+      "originalTitle": "Behemoth!",
+      "director": "Tony Gilroy",
+      "year": 2026,
+      "duration": 127,
+      "country": "United States",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "Alex Serian (Pedro Pascal), un violoncellista di grande talento, torna a casa a Los Angeles dopo vent’anni trascorsi in tournée. La musica, che è stata il filo conduttore e la forza trainante della sua vita, inizia a trascinare Alex in un’avventura che lo cambierà per sempre.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "grotta-behemoth-una-vita-da-ricomporre-2026-12-08-1800",
+          "cinemaId": "grotta",
+          "date": "2026-12-08",
+          "time": "18:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.grotta.it/programmazione/"
+        }
+      ]
+    },
+    {
+      "id": "fjord",
+      "title": "Fjord",
+      "originalTitle": "Fjord",
+      "director": "Cristian Mungiu",
+      "year": 2026,
+      "duration": 147,
+      "country": "Romania / Norway",
+      "imdbRating": "7.6",
+      "rottenTomatoes": null,
+      "synopsis": "Una famiglia rumeno-norvegese profondamente religiosa si trasferisce in un remoto villaggio tra i fiordi della Norvegia per ricominciare una nuova vita. Quando la figlia maggiore arriva a scuola con alcuni lividi, la comunità e le autorità iniziano a sospettare che l'educazione tradizionale impartita dai genitori possa nascondere abusi. Ne nasce un intenso dramma giudiziario e morale che mette a confronto valori, fede, identità culturale e i limiti della tolleranza.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "astra-fjord-2026-12-08-1830",
+          "cinemaId": "astra",
+          "date": "2026-12-08",
+          "time": "18:30",
+          "version": "Italiano",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "fiorella-fjord-2026-12-08-1830",
+          "cinemaId": "fiorella",
+          "date": "2026-12-08",
+          "time": "18:30",
+          "version": "Italiano",
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/94502/cd7d0a2f-ac66-47ed-9f8e-5ac145b20833#theater-init"
+        },
+        {
+          "id": "fiorella-fjord-2026-12-08-2100",
+          "cinemaId": "fiorella",
+          "date": "2026-12-08",
+          "time": "21:00",
+          "version": "Italiano",
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/94502/4caa7a16-2500-4c01-9ae9-c18e11358bd6#theater-init"
+        },
+        {
+          "id": "astra-fjord-2026-12-08-2115",
+          "cinemaId": "astra",
+          "date": "2026-12-08",
+          "time": "21:15",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-fjord-2026-12-09-1615",
+          "cinemaId": "astra",
+          "date": "2026-12-09",
+          "time": "16:15",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        }
+      ]
+    },
+    {
+      "id": "wild-horse-nine",
+      "title": "Wild Horse Nine",
+      "originalTitle": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "year": 2026,
+      "duration": 117,
+      "country": "United Kingdom / United States",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "Cile, 1973. Chris e Lee sono due agenti della CIA distaccati in Sud America, costretti ad affrontare un complicato viaggio da Santiago all'Isola di Pasqua che metterà a dura prova la loro fiducia reciproca.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "fiorella-wild-horse-nine-2026-12-08-1845",
+          "cinemaId": "fiorella",
+          "date": "2026-12-08",
+          "time": "18:45",
+          "version": "Italiano",
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/86681/f6b3a856-4022-4d9b-9fc9-8c9adadd7117#theater-init"
+        },
+        {
+          "id": "fiorella-wild-horse-nine-2026-12-08-2115",
+          "cinemaId": "fiorella",
+          "date": "2026-12-08",
+          "time": "21:15",
+          "version": "Italiano",
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/86681/ba8dc84e-e12f-45ec-9f4a-69bedb4ee016#theater-init"
+        }
+      ]
+    },
+    {
       "id": "club-kid",
       "title": "Club kid",
       "originalTitle": "Club Kid",
@@ -58,22 +537,6 @@
       "synopsis": "Diretto da Jordan Firstman",
       "awards": null,
       "showtimes": [
-        {
-          "id": "alfieri-club-kid-2026-12-07-1500",
-          "cinemaId": "alfieri",
-          "date": "2026-12-07",
-          "time": "15:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        },
-        {
-          "id": "alfieri-club-kid-2026-12-07-2115",
-          "cinemaId": "alfieri",
-          "date": "2026-12-07",
-          "time": "21:15",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        },
         {
           "id": "alfieri-club-kid-2026-12-08-1900",
           "cinemaId": "alfieri",
@@ -109,281 +572,48 @@
       ]
     },
     {
-      "id": "fjord",
-      "title": "Fjord",
-      "originalTitle": "Fjord",
-      "director": "Cristian Mungiu",
+      "id": "un-weekend-artificiale",
+      "title": "UN WEEKEND ARTIFICIALE",
+      "originalTitle": "Un weekend artificiale",
+      "director": "Leonardo Pieraccioni",
       "year": 2026,
-      "duration": 147,
-      "country": "Romania / Norway",
-      "imdbRating": "7.6",
-      "rottenTomatoes": null,
-      "synopsis": "Una famiglia rumeno-norvegese profondamente religiosa si trasferisce in un remoto villaggio tra i fiordi della Norvegia per ricominciare una nuova vita. Quando la figlia maggiore arriva a scuola con alcuni lividi, la comunità e le autorità iniziano a sospettare che l'educazione tradizionale impartita dai genitori possa nascondere abusi. Ne nasce un intenso dramma giudiziario e morale che mette a confronto valori, fede, identità culturale e i limiti della tolleranza.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "astra-fjord-2026-12-07-1515",
-          "cinemaId": "astra",
-          "date": "2026-12-07",
-          "time": "15:15",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-fjord-2026-12-07-1800",
-          "cinemaId": "astra",
-          "date": "2026-12-07",
-          "time": "18:00",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-fjord-2026-12-08-1830",
-          "cinemaId": "astra",
-          "date": "2026-12-08",
-          "time": "18:30",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-fjord-2026-12-08-2115",
-          "cinemaId": "astra",
-          "date": "2026-12-08",
-          "time": "21:15",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-fjord-2026-12-09-1615",
-          "cinemaId": "astra",
-          "date": "2026-12-09",
-          "time": "16:15",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        }
-      ]
-    },
-    {
-      "id": "dispatches-from-the-wall-corner",
-      "title": "Dispatches From The Wall Corner",
-      "originalTitle": "Dispatches From The Wall Corner",
-      "director": "Regia non specificata",
-      "year": 2026,
-      "duration": 110,
-      "country": "Internazionale",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "compagnia-dispatches-from-the-wall-corner-2026-12-07-1530",
-          "cinemaId": "compagnia",
-          "date": "2026-12-07",
-          "time": "15:30",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.cinemalacompagnia.it/"
-        }
-      ]
-    },
-    {
-      "id": "sandokan-ep-3-e-4",
-      "title": "Sandokan Ep.3 e 4",
-      "originalTitle": "Sandokan Ep.3 e 4",
-      "director": "Regia non specificata",
-      "year": 2026,
-      "duration": 110,
-      "country": "Internazionale",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "compagnia-sandokan-ep-3-e-4-2026-12-07-1630",
-          "cinemaId": "compagnia",
-          "date": "2026-12-07",
-          "time": "16:30",
-          "version": "Italiano",
-          "ticketUrl": "https://www.cinemalacompagnia.it/"
-        }
-      ]
-    },
-    {
-      "id": "la-gabbianella-e-il-gatto",
-      "title": "La gabbianella e il gatto",
-      "originalTitle": "La gabbianella e il gatto",
-      "director": "Enzo D'Alò",
-      "year": 1998,
-      "duration": 75,
-      "country": "Italy",
-      "imdbRating": "7.2",
-      "rottenTomatoes": null,
-      "synopsis": "Avvelenata da una macchia di petrolio, una gabbiana riesce ad affidare il proprio uovo ad un gatto facendosi promettere di prendersi cura e di insegnare a volare al nascituro.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "alfieri-la-gabbianella-e-il-gatto-2026-12-07-1715",
-          "cinemaId": "alfieri",
-          "date": "2026-12-07",
-          "time": "17:15",
-          "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        },
-        {
-          "id": "alfieri-la-gabbianella-e-il-gatto-2026-12-08-1500",
-          "cinemaId": "alfieri",
-          "date": "2026-12-08",
-          "time": "15:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        }
-      ]
-    },
-    {
-      "id": "at-the-end-of-the-day-it-is-your-body",
-      "title": "At the End of the Day, it is Your Body",
-      "originalTitle": "At the End of the Day, it is Your Body",
-      "director": "Regia non specificata",
-      "year": 2026,
-      "duration": 110,
-      "country": "Internazionale",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "compagnia-at-the-end-of-the-day-it-is-your-body-2026-12-07-1830",
-          "cinemaId": "compagnia",
-          "date": "2026-12-07",
-          "time": "18:30",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.cinemalacompagnia.it/"
-        }
-      ]
-    },
-    {
-      "id": "radio-praga",
-      "title": "Radio Praga",
-      "originalTitle": "Vlny",
-      "director": "Jiří Mádl",
-      "year": 2024,
-      "duration": 132,
-      "country": "Czech Republic / Slovakia",
-      "imdbRating": "7.7",
-      "rottenTomatoes": null,
-      "synopsis": "Alla fine degli anni '60, quando l'aria vibra a ritmo di rock & roll e le rivolte studentesche stanno cambiando il mondo, il maggiore di due fratelli viene assunto in una prestigiosa redazione dell'emittente radiofonica pubblica e in breve tempo si ritrova invischiato in un pericoloso conflitto tra i giornalisti e i servizi segreti. Ben presto, un vortice di eventi metterà in pericolo le vite di tutti. Il protagonista si ritrova davanti a una scelta difficile: proteggere il fratello o lottare per la verità e per i suoi colleghi?",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "alfieri-radio-praga-2026-12-07-1845",
-          "cinemaId": "alfieri",
-          "date": "2026-12-07",
-          "time": "18:45",
-          "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        },
-        {
-          "id": "alfieri-radio-praga-2026-12-08-1630",
-          "cinemaId": "alfieri",
-          "date": "2026-12-08",
-          "time": "16:30",
-          "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        },
-        {
-          "id": "alfieri-radio-praga-2026-12-09-1830",
-          "cinemaId": "alfieri",
-          "date": "2026-12-09",
-          "time": "18:30",
-          "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        }
-      ]
-    },
-    {
-      "id": "se-domani-non-torno",
-      "title": "Se domani non torno",
-      "originalTitle": "Se domani non torno",
-      "director": "Paola Randi",
-      "year": 2026,
-      "duration": 106,
+      "duration": 100,
       "country": "Italy",
       "imdbRating": null,
       "rottenTomatoes": null,
-      "synopsis": "Giulia è la figlia ideale. Studia, disegna, sogna di vivere in una brughiera, colleziona scatole e regala sorrisi dolcissimi. Poi una sera scompare, inghiottita da una morte assurda: un femminicidio. Travolto dal dolore più atroce che un padre possa sopportare, Gino Cecchettin sceglie di non stare in silenzio, si interroga sugli esiti più efferati di una cultura patriarcale che ancora ci riguarda e trova le parole per ricordare chi era Giulia e cosa ha imparato da lei. In questa lunga lettera scritta insieme a Marco Franzoso, Gino ripercorre la sua storia di padre, i giorni della gioia e quelli del dolore. Commuove e invita a “costruire un’alleanza tra i sessi, anziché consolidare la prevaricazione di uno sull’altro”. Ci esorta ad ascoltare le giovani e i giovani del nostro Paese e a lavorare insieme per costruire relazioni fondate sull’empatia e sul rispetto reciproco.",
+      "synopsis": "Leonardo, parrucchiere fiorentino, viene invitato insieme ad altri sei sconosciuti in una villa da sogno per partecipare a un esperimento senza precedenti: dovranno scoprire chi tra di loro è un umanoide creato con l’intelligenza artificiale. Un incasinatissimo weekend di sospetti, emozioni e colpi di scena… prima che siano i sentimenti e la vita vera a mandare tutti in tilt.",
       "awards": null,
       "showtimes": [
         {
-          "id": "grotta-se-domani-non-torno-2026-12-07-1900",
+          "id": "grotta-un-weekend-artificiale-2026-12-08-1930",
           "cinemaId": "grotta",
-          "date": "2026-12-07",
-          "time": "19:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.grotta.it/programmazione/"
-        },
-        {
-          "id": "astra-se-domani-non-torno-2026-12-08-1315",
-          "cinemaId": "astra",
           "date": "2026-12-08",
-          "time": "13:15",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        }
-      ]
-    },
-    {
-      "id": "andata-cos",
-      "title": "È ANDATA COSÌ",
-      "originalTitle": "È andata così",
-      "director": "Gianni Zanasi",
-      "year": 2026,
-      "duration": 120,
-      "country": "Albania / Italy",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "Cecilia (Valentina Lodovini), determinata e appassionata, due figli a carico e tre relazioni fallite alle spalle. Per fronteggiare un’improvvisa situazione di crisi chiede aiuto agli uomini della sua vita: Christophe (Valerio Mastandrea), il suo primo grande amore e padre della sua figlia maggiore, regista teatrale che vive nel ricordo della sua sfolgorante carriera. Guido (Leonardo Lidi), padre del suo secondo figlio, ex manager promettente, che ha deciso di dare una svolta alla sua vita diventando un rider. E, infine, Tony (Michele Riondino), sedicente manager musicale, ma l’unico che l’ha sposata… per poi lasciarla per un’altra.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "grotta-andata-cos-2026-12-07-1900",
-          "cinemaId": "grotta",
-          "date": "2026-12-07",
-          "time": "19:00",
+          "time": "19:30",
           "version": "Italiano",
           "ticketUrl": "https://www.grotta.it/programmazione/"
         }
       ]
     },
     {
-      "id": "succeder-questa-notte",
-      "title": "SUCCEDERÀ QUESTA NOTTE",
-      "originalTitle": "Succederà questa notte",
-      "director": "Nanni Moretti",
-      "year": 2026,
-      "duration": 103,
-      "country": "Italy / Spain",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "A Oslo, Thea e Matteo attendono la nascita del loro bambino. Nel frattempo, a Mumbai, Carlo chiede a Greta di sposarlo in pubblico. Sette anni dopo, a Roma, Matteo sta giocando a tennis quando Greta si presenta per una partita, vestita da sposa. Per lui è amore a prima vista, ma lei si è appena sposata. La vita continua e Matteo non riesce a dimenticare Greta. Sette anni dopo, si incontrano di nuovo per caso. Entrambi sono sposati e hanno figli con altre persone. L'amore li fa sempre incontrare nel momento sbagliato. Liberamente ispirato alla raccolta di racconti \"Legami\" di Eshkol Nevo.",
-      "awards": null,
+      "id": "lagaan-c-era-una-volta-in-india",
+      "title": "Lagaan: C’era una volta in India",
+      "originalTitle": "लगान",
+      "director": "Ashutosh Gowariker",
+      "year": 2001,
+      "duration": 224,
+      "country": "India",
+      "imdbRating": "8.1",
+      "rottenTomatoes": "95%",
+      "synopsis": "Siamo nel 1893, nell'India sconvolta dalle siccità, gli inglesi opprimono ancor di più il popolo indigeno (ricordiamo che l'India è stata sotto il dominio britannico per 190 anni tra il 1757 e il 1947, anno della sua indipendenza ottenuta grazie a Gandhi) costringendolo a pagare il lagaan (da qui il titolo originale della pellicola), un balzello sul raccolto. In particolare, i contadini del villaggio di Champaner, guidati dal giovane Bhuvan, sfidano a cricket gli inglesi guidati dal capitano Russell, che anzi lancia la sfida seppur pungolato.",
+      "awards": "Nominated for 1 Oscar",
       "showtimes": [
         {
-          "id": "grotta-succeder-questa-notte-2026-12-07-1900",
-          "cinemaId": "grotta",
-          "date": "2026-12-07",
-          "time": "19:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.grotta.it/programmazione/"
-        },
-        {
-          "id": "grotta-succeder-questa-notte-2026-12-10-1900",
-          "cinemaId": "grotta",
-          "date": "2026-12-10",
-          "time": "19:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.grotta.it/programmazione/"
+          "id": "compagnia-lagaan-c-era-una-volta-in-india-2026-12-08-2030",
+          "cinemaId": "compagnia",
+          "date": "2026-12-08",
+          "time": "20:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
         }
       ]
     },
@@ -401,320 +631,35 @@
       "awards": null,
       "showtimes": [
         {
-          "id": "grotta-kiki-consegne-a-domicilio-2026-12-07-1900",
+          "id": "grotta-kiki-consegne-a-domicilio-2026-12-08-2030",
           "cinemaId": "grotta",
-          "date": "2026-12-07",
-          "time": "19:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.grotta.it/programmazione/"
-        }
-      ]
-    },
-    {
-      "id": "alpha",
-      "title": "Alpha",
-      "originalTitle": "Alpha",
-      "director": "Albert Hughes",
-      "year": 2018,
-      "duration": 96,
-      "country": "Canada / United States",
-      "imdbRating": "6.6",
-      "rottenTomatoes": null,
-      "synopsis": "Dopo una battuta di caccia finita male, un giovane uomo delle caverne lotta contro una serie di ostacoli per ritrovare la strada di casa. Un'emozionante storia di crescita ed iniziazione arricchita dal forte rapporto tra il protagonista e un lupo.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "compagnia-alpha-2026-12-07-2030",
-          "cinemaId": "compagnia",
-          "date": "2026-12-07",
+          "date": "2026-12-08",
           "time": "20:30",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.cinemalacompagnia.it/"
-        }
-      ]
-    },
-    {
-      "id": "il-caso-marie-claire",
-      "title": "Il caso Marie Claire",
-      "originalTitle": "L’Affaire Marie-Claire",
-      "director": "Lauriane Escaffre, Yvo Muller",
-      "year": 2026,
-      "duration": 102,
-      "country": "France",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "Bobigny, 1972. Michelle Chevalier, madre single di tre ragazze, e sua figlia sedicenne Marie-Claire vengono accusate a causa dell'aborto compiuto dalla minorenne. A denunciarle è stato proprio il ragazzo che aveva violentato e messa incinta Marie-Claire, e con loro sono accusate anche la donna che ha procurato l'aborto e la collega di Michelle che aveva trovato il contatto. Nessuno vuole difenderle tranne Gisèle Halimi, un'avvocatessa di origine tunisina vicina ai movimenti femministi e amica della scrittrice e filosofa Simone de Beauvoir.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "astra-il-caso-marie-claire-2026-12-07-2100",
-          "cinemaId": "astra",
-          "date": "2026-12-07",
-          "time": "21:00",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-il-caso-marie-claire-2026-12-10-1630",
-          "cinemaId": "astra",
-          "date": "2026-12-10",
-          "time": "16:30",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-il-caso-marie-claire-2026-12-10-2100",
-          "cinemaId": "astra",
-          "date": "2026-12-10",
-          "time": "21:00",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-il-caso-marie-claire-2026-12-11-1700",
-          "cinemaId": "astra",
-          "date": "2026-12-11",
-          "time": "17:00",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-il-caso-marie-claire-2026-12-11-1900",
-          "cinemaId": "astra",
-          "date": "2026-12-11",
-          "time": "19:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        }
-      ]
-    },
-    {
-      "id": "la-notte-delle-fragole",
-      "title": "LA NOTTE DELLE FRAGOLE",
-      "originalTitle": "La notte delle fragole",
-      "director": "Alessandro Genovesi",
-      "year": 2026,
-      "duration": 91,
-      "country": "Italy",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "Valentino (Valentino Picone) ha una vita perfettamente organizzata, accanto alla moglie Elena (Anna Foglietta) e a Carolina (Giovanna Rosace), la figlia adolescente di lei. Il suo equilibrio viene però stravolto dall’arrivo di Salvo (Salvo Ficarra), ex marito di Elena e padre di Carolina, un uomo impulsivo, disordinato e imprevedibile. Dopo una lite con la compagna Tania (Giulia Fiume), Salvo chiede ospitalità per una sola notte, ma finisce per stabilirsi in casa, scatenando una serie di equivoci, bugie e situazioni esilaranti. L’arrivo di Francesca (Vittoria Puccini), la sua nuova fiamma, complica ulteriormente la situazione, mettendo a dura prova i già fragili equilibri familiari. Tra convivenze impossibili, amori inattesi e seconde possibilità, i protagonisti scopriranno che la vita, soprattutto in amore, raramente segue i piani prestabiliti.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "grotta-la-notte-delle-fragole-2026-12-07-2115",
-          "cinemaId": "grotta",
-          "date": "2026-12-07",
-          "time": "21:15",
           "version": "Italiano",
           "ticketUrl": "https://www.grotta.it/programmazione/"
         }
       ]
     },
     {
-      "id": "behemoth-una-vita-da-ricomporre",
-      "title": "BEHEMOTH! - UNA VITA. DA RICOMPORRE.",
-      "originalTitle": "Behemoth!",
-      "director": "Tony Gilroy",
+      "id": "andata-cos",
+      "title": "È ANDATA COSÌ",
+      "originalTitle": "È andata così",
+      "director": "Gianni Zanasi",
       "year": 2026,
-      "duration": 127,
-      "country": "United States",
+      "duration": 120,
+      "country": "Albania / Italy",
       "imdbRating": null,
       "rottenTomatoes": null,
-      "synopsis": "Alex Serian (Pedro Pascal), un violoncellista di grande talento, torna a casa a Los Angeles dopo vent’anni trascorsi in tournée. La musica, che è stata il filo conduttore e la forza trainante della sua vita, inizia a trascinare Alex in un’avventura che lo cambierà per sempre.",
+      "synopsis": "Cecilia (Valentina Lodovini), determinata e appassionata, due figli a carico e tre relazioni fallite alle spalle. Per fronteggiare un’improvvisa situazione di crisi chiede aiuto agli uomini della sua vita: Christophe (Valerio Mastandrea), il suo primo grande amore e padre della sua figlia maggiore, regista teatrale che vive nel ricordo della sua sfolgorante carriera. Guido (Leonardo Lidi), padre del suo secondo figlio, ex manager promettente, che ha deciso di dare una svolta alla sua vita diventando un rider. E, infine, Tony (Michele Riondino), sedicente manager musicale, ma l’unico che l’ha sposata… per poi lasciarla per un’altra.",
       "awards": null,
       "showtimes": [
         {
-          "id": "grotta-behemoth-una-vita-da-ricomporre-2026-12-07-2115",
-          "cinemaId": "grotta",
-          "date": "2026-12-07",
-          "time": "21:15",
-          "version": "Italiano",
-          "ticketUrl": "https://www.grotta.it/programmazione/"
-        }
-      ]
-    },
-    {
-      "id": "storie-parallele",
-      "title": "STORIE PARALLELE",
-      "originalTitle": "Histoires parallèles",
-      "director": "Asghar Farhadi",
-      "year": 2026,
-      "duration": 139,
-      "country": "France / Belgium",
-      "imdbRating": "5.9",
-      "rottenTomatoes": null,
-      "synopsis": "Sylvie, una scrittrice in cerca d’ispirazione per il suo nuovo romanzo, inizia a osservare di nascosto i vicini, immaginando le loro vite. Quando assume il giovane Adam per aiutarla nella quotidianità, la sua presenza sconvolge ogni equilibrio, fino a rendere sempre più sottile il confine tra realtà e finzione.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "grotta-storie-parallele-2026-12-07-2115",
-          "cinemaId": "grotta",
-          "date": "2026-12-07",
-          "time": "21:15",
-          "version": "Italiano",
-          "ticketUrl": "https://www.grotta.it/programmazione/"
-        }
-      ]
-    },
-    {
-      "id": "la-gradiva",
-      "title": "La Gradiva",
-      "originalTitle": "La Gradiva",
-      "director": "Marine Atlan",
-      "year": 2026,
-      "duration": 145,
-      "country": "France / Italy",
-      "imdbRating": "6.3",
-      "rottenTomatoes": null,
-      "synopsis": "Una classe di liceali si reca a Pompei alla scoperta delle rovine e dei corpi pietrificati dal Vesuvio. Il viaggio si trasforma in un momento unico in cui la forza della giovinezza incontra un mondo congelato nel tempo. I loro desideri cominciano ad affiorare con intensità inaspettata, conducendoli verso una frattura irreversibile.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "astra-la-gradiva-2026-12-08-1030",
-          "cinemaId": "astra",
-          "date": "2026-12-08",
-          "time": "10:30",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        }
-      ]
-    },
-    {
-      "id": "gli-uccelli-del-monte-qaf",
-      "title": "Gli uccelli del Monte Qaf",
-      "originalTitle": "گذشته آینده استمراری",
-      "director": "Firouzeh Khosrovani, Morteza Ahmadvand",
-      "year": 2025,
-      "duration": 76,
-      "country": "Iran / Norway",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "A vent'anni Maryam è fuggita dall'Iran nascosta in una pelle di pecora. Decenni dopo, ora residente negli Stati Uniti, resta legata alla casa in cui non può più fare ritorno. Attraverso le telecamere di sorveglianza installate nell'abitazione dei suoi anziani genitori, i flussi video intermittenti diventano la sua unica finestra su un mondo lasciato alle spalle.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "astra-gli-uccelli-del-monte-qaf-2026-12-08-1515",
-          "cinemaId": "astra",
-          "date": "2026-12-08",
-          "time": "15:15",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        }
-      ]
-    },
-    {
-      "id": "un-weekend-artificiale",
-      "title": "UN WEEKEND ARTIFICIALE",
-      "originalTitle": "Un weekend artificiale",
-      "director": "Leonardo Pieraccioni",
-      "year": 2026,
-      "duration": 100,
-      "country": "Italy",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "Leonardo, parrucchiere fiorentino, viene invitato insieme ad altri sei sconosciuti in una villa da sogno per partecipare a un esperimento senza precedenti: dovranno scoprire chi tra di loro è un umanoide creato con l’intelligenza artificiale. Un incasinatissimo weekend di sospetti, emozioni e colpi di scena… prima che siano i sentimenti e la vita vera a mandare tutti in tilt.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "grotta-un-weekend-artificiale-2026-12-08-1530",
+          "id": "grotta-andata-cos-2026-12-08-2030",
           "cinemaId": "grotta",
           "date": "2026-12-08",
-          "time": "15:30",
+          "time": "20:30",
           "version": "Italiano",
           "ticketUrl": "https://www.grotta.it/programmazione/"
-        }
-      ]
-    },
-    {
-      "id": "shrek",
-      "title": "SHREK",
-      "originalTitle": "Shrek",
-      "director": "Andrew Adamson, Vicky Jenson",
-      "year": 2001,
-      "duration": 89,
-      "country": "United States",
-      "imdbRating": "7.9",
-      "rottenTomatoes": null,
-      "synopsis": "Shrek, un orco dal cuore d'oro, insieme al suo \"destriero\" Ciuchino cerca di tornare in possesso della sua palude, ora occupata dai personaggi delle fiabe, i quali sono stati imprigionati dal perfido Lord Farquaad, tiranno della terra di Duloc. L'orco e l'inseparabile asinello devono inoltre darsi da fare per liberare una principessa sottoposta a un sortilegio e tenuta prigioniera in un castello sorvegliato da un drago.",
-      "awards": "Won 1 Oscar",
-      "showtimes": [
-        {
-          "id": "grotta-shrek-2026-12-08-1530",
-          "cinemaId": "grotta",
-          "date": "2026-12-08",
-          "time": "15:30",
-          "version": "Italiano",
-          "ticketUrl": "https://www.grotta.it/programmazione/"
-        }
-      ]
-    },
-    {
-      "id": "hexe-il-regno-delle-streghe",
-      "title": "HEXE: IL REGNO DELLE STREGHE",
-      "originalTitle": "Hexed",
-      "director": "Jason Hand, ฝน วีระสุนทร",
-      "year": 2026,
-      "duration": 103,
-      "country": "United States / Canada",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe. Con la cauta madre Alice indaga sui segreti di famiglia legati al mondo delle streghe.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "grotta-hexe-il-regno-delle-streghe-2026-12-08-1545",
-          "cinemaId": "grotta",
-          "date": "2026-12-08",
-          "time": "15:45",
-          "version": "Italiano",
-          "ticketUrl": "https://www.grotta.it/programmazione/"
-        }
-      ]
-    },
-    {
-      "id": "lorenzo-l-incredibile-avventura-di-jovanotti",
-      "title": "Lorenzo – L’incredibile avventura di Jovanotti",
-      "originalTitle": "Lorenzo - L’incredibile avventura di Jovanotti",
-      "director": "Dario Zonta, Carlo Zoratti",
-      "year": 2026,
-      "duration": 83,
-      "country": "Italy",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "Il racconto di una vita straordinaria: le canzoni, il successo, i viaggi, la bici, dalla piccola radio locale alle folle oceaniche di pubblico. Il film attraversa ciò che conosciamo e arriva in un luogo più intimo, segreto, sorprendente. Dove l’artista che tutti conosciamo diventa la persona che pochissimi hanno davvero incontrato.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "astra-lorenzo-l-incredibile-avventura-di-jovanotti-2026-12-08-1650",
-          "cinemaId": "astra",
-          "date": "2026-12-08",
-          "time": "16:50",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        }
-      ]
-    },
-    {
-      "id": "pinocchio",
-      "title": "PINOCCHIO",
-      "originalTitle": "Pinocchio: Unstrung",
-      "director": "Rhys Frake-Waterfield",
-      "year": 2026,
-      "duration": 82,
-      "country": "United Kingdom",
-      "imdbRating": "5.4",
-      "rottenTomatoes": null,
-      "synopsis": "Influenzato da un Grillo Parlante sinistro e creato da Geppetto, Pinocchio intraprende una violenta crociata per trasformarsi, pezzo dopo pezzo, in un bambino vero come suo fratello Giacomo.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "castello-pinocchio-2026-12-08-1800",
-          "cinemaId": "castello",
-          "date": "2026-12-08",
-          "time": "18:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.cinemacastello.it/"
         }
       ]
     },
@@ -771,12 +716,98 @@
           "ticketUrl": "https://www.liveticket.it/astrafirenze"
         },
         {
+          "id": "grotta-i-swear-pi-forte-di-me-2026-12-10-1900",
+          "cinemaId": "grotta",
+          "date": "2026-12-10",
+          "time": "19:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.grotta.it/programmazione/"
+        },
+        {
           "id": "astra-i-swear-pi-forte-di-me-2026-12-11-2100",
           "cinemaId": "astra",
           "date": "2026-12-11",
           "time": "21:00",
           "version": "V.O. Sott. Ita",
           "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        }
+      ]
+    },
+    {
+      "id": "il-caso-marie-claire",
+      "title": "Il caso Marie Claire",
+      "originalTitle": "L’Affaire Marie-Claire",
+      "director": "Lauriane Escaffre, Yvo Muller",
+      "year": 2026,
+      "duration": 102,
+      "country": "France",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "Bobigny, 1972. Michelle Chevalier, madre single di tre ragazze, e sua figlia sedicenne Marie-Claire vengono accusate a causa dell'aborto compiuto dalla minorenne. A denunciarle è stato proprio il ragazzo che aveva violentato e messa incinta Marie-Claire, e con loro sono accusate anche la donna che ha procurato l'aborto e la collega di Michelle che aveva trovato il contatto. Nessuno vuole difenderle tranne Gisèle Halimi, un'avvocatessa di origine tunisina vicina ai movimenti femministi e amica della scrittrice e filosofa Simone de Beauvoir.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "astra-il-caso-marie-claire-2026-12-10-1630",
+          "cinemaId": "astra",
+          "date": "2026-12-10",
+          "time": "16:30",
+          "version": "Italiano",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-il-caso-marie-claire-2026-12-10-2100",
+          "cinemaId": "astra",
+          "date": "2026-12-10",
+          "time": "21:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "grotta-il-caso-marie-claire-2026-12-10-2115",
+          "cinemaId": "grotta",
+          "date": "2026-12-10",
+          "time": "21:15",
+          "version": "Italiano",
+          "ticketUrl": "https://www.grotta.it/programmazione/"
+        },
+        {
+          "id": "astra-il-caso-marie-claire-2026-12-11-1700",
+          "cinemaId": "astra",
+          "date": "2026-12-11",
+          "time": "17:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-il-caso-marie-claire-2026-12-11-1900",
+          "cinemaId": "astra",
+          "date": "2026-12-11",
+          "time": "19:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        }
+      ]
+    },
+    {
+      "id": "la-signora-del-venerd",
+      "title": "LA SIGNORA DEL VENERDÌ",
+      "originalTitle": "His Girl Friday",
+      "director": "Howard Hawks",
+      "year": 1940,
+      "duration": 92,
+      "country": "United States",
+      "imdbRating": "7.8",
+      "rottenTomatoes": "99%",
+      "synopsis": "Walter Burns, giovane e simpatico direttore di un grande quotidiano, divorzia dalla moglie Hilde che tiene una prestigiosa rubrica sul giornale. La donna decide di sposare un assicuratore e per questo motivo è costretta ad abbandonare la sua collaborazione. Siccome Walter tiene molto al suo intervento, tenta in ogni modo di mandare a monte le nozze.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "castello-la-signora-del-venerd-2026-12-10-2130",
+          "cinemaId": "castello",
+          "date": "2026-12-10",
+          "time": "21:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemacastello.it/"
         }
       ]
     },
@@ -800,6 +831,75 @@
           "time": "11:00",
           "version": "Italiano",
           "ticketUrl": "https://www.spazioalfieri.it/"
+        }
+      ]
+    },
+    {
+      "id": "hexe-il-regno-delle-streghe",
+      "title": "HEXE: IL REGNO DELLE STREGHE",
+      "originalTitle": "Hexed",
+      "director": "Jason Hand, ฝน วีระสุนทร",
+      "year": 2026,
+      "duration": 103,
+      "country": "United States / Canada",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe. Con la cauta madre Alice indaga sui segreti di famiglia legati al mondo delle streghe.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "grotta-hexe-il-regno-delle-streghe-2026-12-12-1545",
+          "cinemaId": "grotta",
+          "date": "2026-12-12",
+          "time": "15:45",
+          "version": "Italiano",
+          "ticketUrl": "https://www.grotta.it/programmazione/"
+        }
+      ]
+    },
+    {
+      "id": "il-principe-e-la-ballerina",
+      "title": "IL PRINCIPE E LA BALLERINA",
+      "originalTitle": "The Prince and the Showgirl",
+      "director": "Laurence Olivier",
+      "year": 1957,
+      "duration": 117,
+      "country": "United Kingdom / United States",
+      "imdbRating": "6.4",
+      "rottenTomatoes": "55%",
+      "synopsis": "Il film è ambientato nella Londra del 1911, alla vigilia dell'incoronazione di re Giorgio V (1910-1936). Tra i vari reali pervenuti nella città c'è anche Carlo, principe reggente del piccolo stato della Carpazia, che incontra ad uno spettacolo Elsa, vivace ed esuberante ballerina americana. Grazie alle sue inaspettate doti di acume e sensibilità, la ballerina risolve abilmente un intrigo di corte e la coppia si scopre innamorata, lasciandosi con la promessa di sposarsi non appena Nicolas, il giovane figlio del reggente, salirà al trono.",
+      "awards": "Nominated for 5 BAFTA Awards",
+      "showtimes": [
+        {
+          "id": "castello-il-principe-e-la-ballerina-2026-12-12-1800",
+          "cinemaId": "castello",
+          "date": "2026-12-12",
+          "time": "18:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemacastello.it/"
+        }
+      ]
+    },
+    {
+      "id": "o-v-i-swear",
+      "title": "(O.V.) I SWEAR",
+      "originalTitle": "(O.V.) I SWEAR",
+      "director": "Regia non specificata",
+      "year": 2026,
+      "duration": 110,
+      "country": "Internazionale",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "grotta-o-v-i-swear-2026-12-13-2030",
+          "cinemaId": "grotta",
+          "date": "2026-12-13",
+          "time": "20:30",
+          "version": "Italiano",
+          "ticketUrl": "https://www.grotta.it/programmazione/"
         }
       ]
     },
@@ -867,6 +967,29 @@
           "cinemaId": "grotta",
           "date": "2026-12-16",
           "time": "18:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.grotta.it/programmazione/"
+        }
+      ]
+    },
+    {
+      "id": "dune-parte-tre",
+      "title": "DUNE - PARTE TRE",
+      "originalTitle": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "year": 2026,
+      "duration": 150,
+      "country": "United States / United Arab Emirates",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "grotta-dune-parte-tre-2026-12-16-1815",
+          "cinemaId": "grotta",
+          "date": "2026-12-16",
+          "time": "18:15",
           "version": "Italiano",
           "ticketUrl": "https://www.grotta.it/programmazione/"
         }

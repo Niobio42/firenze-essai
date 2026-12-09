@@ -982,5 +982,101 @@
     "rottenTomatoes": null,
     "synopsis": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
     "awards": null
+  },
+  "butterfly jam": {
+    "title": "Butterfly Jam",
+    "originalTitle": "Butterfly Jam",
+    "director": "Кантемир Балагов",
+    "year": 2026,
+    "duration": 102,
+    "country": "United States / France",
+    "imdbRating": "5.9",
+    "rottenTomatoes": "46%",
+    "synopsis": "Il sedicenne Pyteh divide il suo tempo tra il tappeto da lotta e la tavola calda circassa in difficoltà della sua famiglia a Newark. Una singola decisione impulsiva del padre affarista cambia il corso della sua vita, dando forma a una storia di orgoglio, eredità e mascolinità.",
+    "awards": null
+  },
+  "l’insegna verde": {
+    "title": "L’insegna verde",
+    "originalTitle": "L’insegna verde",
+    "director": "Regia non specificata",
+    "year": 2026,
+    "duration": 110,
+    "country": "Internazionale",
+    "imdbRating": null,
+    "rottenTomatoes": null,
+    "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
+    "awards": null
+  },
+  "wildwood": {
+    "title": "Wildwood",
+    "originalTitle": "Wildwood",
+    "director": "Travis Knight",
+    "year": 2026,
+    "duration": 132,
+    "country": "United States",
+    "imdbRating": "8.7",
+    "rottenTomatoes": "97%",
+    "synopsis": "Wildwood, nei dintorni di Portland, è un posto da cui tenersi lontani e che dovrebbe rimanere nascosto a tutti. Prue McKeel, tuttavia, è costretta a raggiungerlo dopo che il fratellino Mac è stato rapito da uno stormo di corvi e trasportato nei meandri della foresta. Insieme allo sfortunato compagno di classe Curtis, Prue corre a salvare Mac da un pericolo che sembra uscito dalle pagine di una favola.",
+    "awards": null
+  },
+  "persepolis": {
+    "title": "Persepolis",
+    "originalTitle": "Persepolis",
+    "director": "Marjane Satrapi, Vincent Paronnaud",
+    "year": 2007,
+    "duration": 95,
+    "country": "France / United States",
+    "imdbRating": "8.0",
+    "rottenTomatoes": "96%",
+    "synopsis": "La storia di Marjane, una ragazza precoce e ribelle che, cresciuta portando scarpe da ginnastica e giocando alla lotta con i maschietti, si trova costretta ad affrontare, dall'infanzia all'età adulta,  drastici cambiamenti delle proprie abitudini di vita imposti prima dalla monarchia dello Scià e poi dal regime degli ayatollah, fino alla sua partenza per l'Europa.",
+    "awards": "Nominated for 1 Oscar"
+  },
+  "l’incontro": {
+    "title": "L’incontro",
+    "originalTitle": "L’incontro",
+    "director": "Salvatore Romano",
+    "year": 2021,
+    "duration": 88,
+    "country": "Internazionale",
+    "imdbRating": "9.8",
+    "rottenTomatoes": null,
+    "synopsis": "E' la storia di un uomo che cerca perdono, per rinascere, che si converte perché capisce quali sono le priorità della sua vita. E' la storia di una integrazione e di un confronto, della necessità di instaurare un discorso con gli altri, perché degli altri si ha sempre bisogno e nessuno deve essere abbandonato, qualunque cosa abbia fatto.",
+    "awards": null
+  },
+  "ippocrate – una scelta d’amore": {
+    "title": "Ippocrate – Una scelta d’amore",
+    "originalTitle": "Ippocrate – Una scelta d’amore",
+    "director": "Regia non specificata",
+    "year": 2026,
+    "duration": 110,
+    "country": "Internazionale",
+    "imdbRating": null,
+    "rottenTomatoes": null,
+    "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
+    "awards": null
+  },
+  "la signora del venerdĺ": {
+    "title": "LA SIGNORA DEL VENERDĺ",
+    "originalTitle": "LA SIGNORA DEL VENERDĺ",
+    "director": "Regia non specificata",
+    "year": 2026,
+    "duration": 110,
+    "country": "Internazionale",
+    "imdbRating": null,
+    "rottenTomatoes": null,
+    "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
+    "awards": null
+  },
+  "la porta d’oro": {
+    "title": "LA PORTA D’ORO",
+    "originalTitle": "Hold Back the Dawn",
+    "director": "Mitchell Leisen",
+    "year": 1941,
+    "duration": 116,
+    "country": "United States",
+    "imdbRating": "7.3",
+    "rottenTomatoes": "100%",
+    "synopsis": "L'insegnante Emmy è colpita dall'incontro con Georges in una città messicana di confine. Senza sapere che l'uomo è un gigolò alla ricerca di una donna che lo aiuti ad ottenere la cittadinanza, Emmy lo sposa pochi giorni dopo.",
+    "awards": "Nominated for 6 Oscars"
   }
 }

@@ -81,7 +81,7 @@
     "imdbRating": "6.4",
     "rottenTomatoes": null,
     "synopsis": "Dopo aver vinto la Seconda Guerra Mondiale, la Germania nazista negli anni ’60 è ancora in lotta contro la Russia e necessita disperatamente dell’alleanza degli Stati Uniti, per vincere definitivamente la macchina da guerra di Stalin. Un detective nazista della omicidi, Xavier March, indaga sulla misteriosa morte di un ufficiale del partito nazista, e scopre un collegamento con l’olocausto degli ebrei della seconda guerra mondiale. Con l’aiuto di un giornalista americano, March riesce a scoprire tutta la verità su ciò che accadde agli ebrei, una verità che potrebbe compromettere il processo di pace con gli USA.",
-    "awards": "Nominated for 1 Primetime Emmy. 3 wins & 5 nominations total"
+    "awards": "Nominated for 1 Primetime Emmy"
   },
   "kumhar’s magic clay weeps softly": {
     "title": "Kumhar’s Magic Clay Weeps Softly",
@@ -1078,5 +1078,29 @@
     "rottenTomatoes": "100%",
     "synopsis": "L'insegnante Emmy è colpita dall'incontro con Georges in una città messicana di confine. Senza sapere che l'uomo è un gigolò alla ricerca di una donna che lo aiuti ad ottenere la cittadinanza, Emmy lo sposa pochi giorni dopo.",
     "awards": "Nominated for 6 Oscars"
+  },
+  "prince of broadway": {
+    "title": "Prince of Broadway",
+    "originalTitle": "Prince of Broadway",
+    "director": "Sean Baker",
+    "year": 2010,
+    "duration": 102,
+    "country": "United States",
+    "imdbRating": "7.2",
+    "rottenTomatoes": "90%",
+    "synopsis": "Un venditore di strada di New York specializzato in prodotti contraffatti di marca vede la sua redditizia attività improvvisamente complicata dall'arrivo dell'ex fidanzata, che gli lascia il figlio di cui ignorava l'esistenza.",
+    "awards": null
+  },
+  "caro mondo crudele": {
+    "title": "Caro mondo crudele",
+    "originalTitle": "Caro mondo crudele",
+    "director": "Niccolò Falsetti",
+    "year": 2026,
+    "duration": 104,
+    "country": "Italy",
+    "imdbRating": null,
+    "rottenTomatoes": null,
+    "synopsis": "Albinia, fine anni ’90. Giovanna, una dodicenne dalla fantasia straordinaria, non si capacita di come Mirko, suo unico e migliore amico, sia potuto sparire nel nulla, lasciandola da sola fra le vessazioni dei bulli della scuola. Ha così inizio la sua avventura alla ricerca della verità. Fra un mondo di adulti che appare sempre più distante, ed il nascere di nuove e inaspettate amicizie, Giovanna si ritroverà a dover fare i conti con la realtà, segnando il suo ingresso in questo caro mondo crudele.",
+    "awards": null
   }
 }

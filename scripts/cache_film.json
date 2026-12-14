@@ -1234,5 +1234,17 @@
     "rottenTomatoes": null,
     "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
     "awards": null
+  },
+  "a qualcuno piace caldo": {
+    "title": "A QUALCUNO PIACE CALDO",
+    "originalTitle": "Some Like It Hot",
+    "director": "Billy Wilder",
+    "year": 1959,
+    "duration": 120,
+    "country": "United States",
+    "imdbRating": "8.2",
+    "rottenTomatoes": "95%",
+    "synopsis": "Joe e Jerry, due musicisti assistono per errore al massacro del giorno di San Valentino, a Chicago, nel 1929 e sono costretti a scappare. Per nascondersi si inseriscono un una piccola orchestra tutta femminile, fingendosi donne. Ma per per \"Josephine\" e \"Daphne\" sarà l'inizio di una lunga serie di equivoci...",
+    "awards": "Won 1 Oscar"
   }
 }

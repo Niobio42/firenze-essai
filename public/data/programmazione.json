@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T23:11:08.293477+01:00",
+  "lastUpdated": "2026-12-16T01:59:40.877002+01:00",
   "cinemas": [
     {
       "id": "astra",
@@ -59,274 +59,10 @@
       "awards": null,
       "showtimes": [
         {
-          "id": "alfieri-radio-praga-2026-12-14-1500",
-          "cinemaId": "alfieri",
-          "date": "2026-12-14",
-          "time": "15:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        },
-        {
           "id": "alfieri-radio-praga-2026-12-16-1530",
           "cinemaId": "alfieri",
           "date": "2026-12-16",
           "time": "15:30",
-          "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        }
-      ]
-    },
-    {
-      "id": "il-caso-marie-claire",
-      "title": "Il caso Marie Claire",
-      "originalTitle": "L’Affaire Marie-Claire",
-      "director": "Lauriane Escaffre, Yvo Muller",
-      "year": 2026,
-      "duration": 102,
-      "country": "France",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "Bobigny, 1972. Michelle Chevalier, madre single di tre ragazze, e sua figlia sedicenne Marie-Claire vengono accusate a causa dell'aborto compiuto dalla minorenne. A denunciarle è stato proprio il ragazzo che aveva violentato e messa incinta Marie-Claire, e con loro sono accusate anche la donna che ha procurato l'aborto e la collega di Michelle che aveva trovato il contatto. Nessuno vuole difenderle tranne Gisèle Halimi, un'avvocatessa di origine tunisina vicina ai movimenti femministi e amica della scrittrice e filosofa Simone de Beauvoir.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "astra-il-caso-marie-claire-2026-12-14-1615",
-          "cinemaId": "astra",
-          "date": "2026-12-14",
-          "time": "16:15",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-il-caso-marie-claire-2026-12-15-2100",
-          "cinemaId": "astra",
-          "date": "2026-12-15",
-          "time": "21:00",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "grotta-il-caso-marie-claire-2026-12-15-2115",
-          "cinemaId": "grotta",
-          "date": "2026-12-15",
-          "time": "21:15",
-          "version": "Italiano",
-          "ticketUrl": "https://www.grotta.it/programmazione/"
-        },
-        {
-          "id": "astra-il-caso-marie-claire-2026-12-16-2100",
-          "cinemaId": "astra",
-          "date": "2026-12-16",
-          "time": "21:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-il-caso-marie-claire-2026-12-17-1630",
-          "cinemaId": "astra",
-          "date": "2026-12-17",
-          "time": "16:30",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-il-caso-marie-claire-2026-12-18-2100",
-          "cinemaId": "astra",
-          "date": "2026-12-18",
-          "time": "21:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        }
-      ]
-    },
-    {
-      "id": "due-giorni-una-notte",
-      "title": "Due giorni, una notte",
-      "originalTitle": "Deux jours, une nuit",
-      "director": "Jean-Pierre Dardenne, Luc Dardenne",
-      "year": 2014,
-      "duration": 95,
-      "country": "Belgium / France",
-      "imdbRating": "7.3",
-      "rottenTomatoes": null,
-      "synopsis": "Per due giorni e una notte, con l'aiuto del marito, la trentenne Sandra inizia a girare per la città con lo scopo di contattare i suoi colleghi. Il suo intento è di chiedere loro di sacrificare i loro bonus in modo che lei possa continuare a mantenere il suo posto di lavoro.",
-      "awards": "Nominated for 1 Oscar",
-      "showtimes": [
-        {
-          "id": "alfieri-due-giorni-una-notte-2026-12-14-1730",
-          "cinemaId": "alfieri",
-          "date": "2026-12-14",
-          "time": "17:30",
-          "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        }
-      ]
-    },
-    {
-      "id": "la-gradiva",
-      "title": "La Gradiva",
-      "originalTitle": "La Gradiva",
-      "director": "Marine Atlan",
-      "year": 2026,
-      "duration": 145,
-      "country": "France / Italy",
-      "imdbRating": "6.3",
-      "rottenTomatoes": null,
-      "synopsis": "Una classe di liceali si reca a Pompei alla scoperta delle rovine e dei corpi pietrificati dal Vesuvio. Il viaggio si trasforma in un momento unico in cui la forza della giovinezza incontra un mondo congelato nel tempo. I loro desideri cominciano ad affiorare con intensità inaspettata, conducendoli verso una frattura irreversibile.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "astra-la-gradiva-2026-12-14-1815",
-          "cinemaId": "astra",
-          "date": "2026-12-14",
-          "time": "18:15",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        }
-      ]
-    },
-    {
-      "id": "i-swear-pi-forte-di-me",
-      "title": "I Swear – È più forte di me",
-      "originalTitle": "I Swear",
-      "director": "Kirk Jones",
-      "year": 2025,
-      "duration": 121,
-      "country": "United Kingdom",
-      "imdbRating": "8.3",
-      "rottenTomatoes": null,
-      "synopsis": "A quindici anni, John Davidson riceve una diagnosi di sindrome di Tourette. Sfidando ogni difficoltà, affronta un'adolescenza complicata e il passaggio all'età adulta, trovando nella gentilezza degli altri la forza e l'ispirazione necessarie per scoprire il suo vero scopo nella vita.",
-      "awards": "Won 2 BAFTA Awards",
-      "showtimes": [
-        {
-          "id": "astra-i-swear-pi-forte-di-me-2026-12-14-2100",
-          "cinemaId": "astra",
-          "date": "2026-12-14",
-          "time": "21:00",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "grotta-i-swear-pi-forte-di-me-2026-12-15-1900",
-          "cinemaId": "grotta",
-          "date": "2026-12-15",
-          "time": "19:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.grotta.it/programmazione/"
-        },
-        {
-          "id": "astra-i-swear-pi-forte-di-me-2026-12-16-1640",
-          "cinemaId": "astra",
-          "date": "2026-12-16",
-          "time": "16:40",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        }
-      ]
-    },
-    {
-      "id": "persepolis",
-      "title": "Persepolis",
-      "originalTitle": "Persepolis",
-      "director": "Marjane Satrapi, Vincent Paronnaud",
-      "year": 2007,
-      "duration": 95,
-      "country": "France / United States",
-      "imdbRating": "8.0",
-      "rottenTomatoes": "96%",
-      "synopsis": "La storia di Marjane, una ragazza precoce e ribelle che, cresciuta portando scarpe da ginnastica e giocando alla lotta con i maschietti, si trova costretta ad affrontare, dall'infanzia all'età adulta,  drastici cambiamenti delle proprie abitudini di vita imposti prima dalla monarchia dello Scià e poi dal regime degli ayatollah, fino alla sua partenza per l'Europa.",
-      "awards": "Nominated for 1 Oscar",
-      "showtimes": [
-        {
-          "id": "alfieri-persepolis-2026-12-14-2100",
-          "cinemaId": "alfieri",
-          "date": "2026-12-14",
-          "time": "21:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        }
-      ]
-    },
-    {
-      "id": "fjord",
-      "title": "Fjord",
-      "originalTitle": "Fjord",
-      "director": "Cristian Mungiu",
-      "year": 2026,
-      "duration": 147,
-      "country": "Romania / Norway",
-      "imdbRating": "7.6",
-      "rottenTomatoes": null,
-      "synopsis": "Una famiglia rumeno-norvegese profondamente religiosa si trasferisce in un remoto villaggio tra i fiordi della Norvegia per ricominciare una nuova vita. Quando la figlia maggiore arriva a scuola con alcuni lividi, la comunità e le autorità iniziano a sospettare che l'educazione tradizionale impartita dai genitori possa nascondere abusi. Ne nasce un intenso dramma giudiziario e morale che mette a confronto valori, fede, identità culturale e i limiti della tolleranza.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "alfieri-fjord-2026-12-15-1545",
-          "cinemaId": "alfieri",
-          "date": "2026-12-15",
-          "time": "15:45",
-          "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        },
-        {
-          "id": "alfieri-fjord-2026-12-16-1745",
-          "cinemaId": "alfieri",
-          "date": "2026-12-16",
-          "time": "17:45",
-          "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        },
-        {
-          "id": "compagnia-fjord-2026-12-20-1800",
-          "cinemaId": "compagnia",
-          "date": "2026-12-20",
-          "time": "18:00",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.cinemalacompagnia.it/"
-        }
-      ]
-    },
-    {
-      "id": "fatherland",
-      "title": "Fatherland",
-      "originalTitle": "Fatherland",
-      "director": "Christopher Menaul",
-      "year": 1994,
-      "duration": 106,
-      "country": "United States",
-      "imdbRating": "6.4",
-      "rottenTomatoes": null,
-      "synopsis": "Dopo aver vinto la Seconda Guerra Mondiale, la Germania nazista negli anni ’60 è ancora in lotta contro la Russia e necessita disperatamente dell’alleanza degli Stati Uniti, per vincere definitivamente la macchina da guerra di Stalin. Un detective nazista della omicidi, Xavier March, indaga sulla misteriosa morte di un ufficiale del partito nazista, e scopre un collegamento con l’olocausto degli ebrei della seconda guerra mondiale. Con l’aiuto di un giornalista americano, March riesce a scoprire tutta la verità su ciò che accadde agli ebrei, una verità che potrebbe compromettere il processo di pace con gli USA.",
-      "awards": "Nominated for 1 Primetime Emmy",
-      "showtimes": [
-        {
-          "id": "astra-fatherland-2026-12-15-1730",
-          "cinemaId": "astra",
-          "date": "2026-12-15",
-          "time": "17:30",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        }
-      ]
-    },
-    {
-      "id": "l-incontro",
-      "title": "L’incontro",
-      "originalTitle": "L’incontro",
-      "director": "Salvatore Romano",
-      "year": 2021,
-      "duration": 88,
-      "country": "Internazionale",
-      "imdbRating": "9.8",
-      "rottenTomatoes": null,
-      "synopsis": "E' la storia di un uomo che cerca perdono, per rinascere, che si converte perché capisce quali sono le priorità della sua vita. E' la storia di una integrazione e di un confronto, della necessità di instaurare un discorso con gli altri, perché degli altri si ha sempre bisogno e nessuno deve essere abbandonato, qualunque cosa abbia fatto.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "alfieri-l-incontro-2026-12-15-1830",
-          "cinemaId": "alfieri",
-          "date": "2026-12-15",
-          "time": "18:30",
           "version": "Italiano",
           "ticketUrl": "https://www.spazioalfieri.it/"
         }
@@ -346,58 +82,401 @@
       "awards": null,
       "showtimes": [
         {
-          "id": "grotta-succeder-questa-notte-2026-12-15-1900",
+          "id": "fiorella-succeder-questa-notte-2026-12-16-1530",
+          "cinemaId": "fiorella",
+          "date": "2026-12-16",
+          "time": "15:30",
+          "version": "Italiano",
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/96515/4a58dac9-907c-489e-8ecf-ee04e9835e98#theater-init"
+        },
+        {
+          "id": "fiorella-succeder-questa-notte-2026-12-16-1730",
+          "cinemaId": "fiorella",
+          "date": "2026-12-16",
+          "time": "17:30",
+          "version": "Italiano",
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/96515/56654cf7-ca0b-447d-af3b-b4eaf00cdfff#theater-init"
+        },
+        {
+          "id": "grotta-succeder-questa-notte-2026-12-16-1900",
           "cinemaId": "grotta",
-          "date": "2026-12-15",
+          "date": "2026-12-16",
           "time": "19:00",
           "version": "Italiano",
           "ticketUrl": "https://www.grotta.it/programmazione/"
+        },
+        {
+          "id": "fiorella-succeder-questa-notte-2026-12-16-1930",
+          "cinemaId": "fiorella",
+          "date": "2026-12-16",
+          "time": "19:30",
+          "version": "Italiano",
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/96515/c7114378-3d6f-4060-acb5-e95b6bb516c3#theater-init"
+        },
+        {
+          "id": "fiorella-succeder-questa-notte-2026-12-16-2130",
+          "cinemaId": "fiorella",
+          "date": "2026-12-16",
+          "time": "21:30",
+          "version": "Italiano",
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/96515/7d6baa85-5f00-46d2-ab2e-e8e97173afd7#theater-init"
         }
       ]
     },
     {
-      "id": "lorenzo-l-incredibile-avventura-di-jovanotti",
-      "title": "Lorenzo – L’incredibile avventura di Jovanotti",
-      "originalTitle": "Lorenzo - L’incredibile avventura di Jovanotti",
-      "director": "Dario Zonta, Carlo Zoratti",
+      "id": "fjord",
+      "title": "Fjord",
+      "originalTitle": "Fjord",
+      "director": "Cristian Mungiu",
       "year": 2026,
-      "duration": 83,
-      "country": "Italy",
-      "imdbRating": null,
+      "duration": 147,
+      "country": "Romania / Norway",
+      "imdbRating": "7.6",
       "rottenTomatoes": null,
-      "synopsis": "Il racconto di una vita straordinaria: le canzoni, il successo, i viaggi, la bici, dalla piccola radio locale alle folle oceaniche di pubblico. Il film attraversa ciò che conosciamo e arriva in un luogo più intimo, segreto, sorprendente. Dove l’artista che tutti conosciamo diventa la persona che pochissimi hanno davvero incontrato.",
+      "synopsis": "Una famiglia rumeno-norvegese profondamente religiosa si trasferisce in un remoto villaggio tra i fiordi della Norvegia per ricominciare una nuova vita. Quando la figlia maggiore arriva a scuola con alcuni lividi, la comunità e le autorità iniziano a sospettare che l'educazione tradizionale impartita dai genitori possa nascondere abusi. Ne nasce un intenso dramma giudiziario e morale che mette a confronto valori, fede, identità culturale e i limiti della tolleranza.",
       "awards": null,
       "showtimes": [
         {
-          "id": "astra-lorenzo-l-incredibile-avventura-di-jovanotti-2026-12-15-1915",
-          "cinemaId": "astra",
-          "date": "2026-12-15",
-          "time": "19:15",
+          "id": "fiorella-fjord-2026-12-16-1545",
+          "cinemaId": "fiorella",
+          "date": "2026-12-16",
+          "time": "15:45",
           "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/94502/f20aafee-57c8-4de8-844c-4356efe4adfe#theater-init"
+        },
+        {
+          "id": "compagnia-fjord-2026-12-16-1600",
+          "cinemaId": "compagnia",
+          "date": "2026-12-16",
+          "time": "16:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        },
+        {
+          "id": "alfieri-fjord-2026-12-16-1745",
+          "cinemaId": "alfieri",
+          "date": "2026-12-16",
+          "time": "17:45",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "fiorella-fjord-2026-12-16-1830",
+          "cinemaId": "fiorella",
+          "date": "2026-12-16",
+          "time": "18:30",
+          "version": "Italiano",
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/94502/df20a38a-3f9f-4b17-94e4-6d2d2424b469#theater-init"
+        },
+        {
+          "id": "fiorella-fjord-2026-12-16-2100",
+          "cinemaId": "fiorella",
+          "date": "2026-12-16",
+          "time": "21:00",
+          "version": "Italiano",
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/94502/fe3ed63a-144c-4e0e-82ad-419a7aa72101#theater-init"
+        },
+        {
+          "id": "alfieri-fjord-2026-12-17-2100",
+          "cinemaId": "alfieri",
+          "date": "2026-12-17",
+          "time": "21:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "alfieri-fjord-2026-12-18-1600",
+          "cinemaId": "alfieri",
+          "date": "2026-12-18",
+          "time": "16:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "alfieri-fjord-2026-12-19-1615",
+          "cinemaId": "alfieri",
+          "date": "2026-12-19",
+          "time": "16:15",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "alfieri-fjord-2026-12-20-2100",
+          "cinemaId": "alfieri",
+          "date": "2026-12-20",
+          "time": "21:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "alfieri-fjord-2026-12-21-1600",
+          "cinemaId": "alfieri",
+          "date": "2026-12-21",
+          "time": "16:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "alfieri-fjord-2026-12-22-1830",
+          "cinemaId": "alfieri",
+          "date": "2026-12-22",
+          "time": "18:30",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "alfieri-fjord-2026-12-23-2115",
+          "cinemaId": "alfieri",
+          "date": "2026-12-23",
+          "time": "21:15",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
         }
       ]
     },
     {
-      "id": "dune",
-      "title": "DUNE",
-      "originalTitle": "Dune",
-      "director": "Denis Villeneuve",
-      "year": 2021,
-      "duration": 155,
-      "country": "United States",
-      "imdbRating": "8.0",
+      "id": "wild-horse-nine",
+      "title": "Wild Horse Nine",
+      "originalTitle": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "year": 2026,
+      "duration": 117,
+      "country": "United Kingdom / United States",
+      "imdbRating": null,
       "rottenTomatoes": null,
-      "synopsis": "Paul Atreides, un brillante e dotato giovane nato per un grande destino oltre la sua comprensione, deve viaggiare sul pianeta più pericoloso dell'universo per garantire il futuro della sua famiglia e del suo popolo. Mentre forze malevole esplodono in conflitti per la riserva esclusiva del pianeta della risorsa più preziosa esistente, \"la spezia\", una merce capace di sbloccare il massimo potenziale dell'umanità, soltanto chi riesce a superare la propria paura sopravvivrà.",
-      "awards": "Won 6 Oscars",
+      "synopsis": "Cile, 1973. Chris e Lee sono due agenti della CIA distaccati in Sud America, costretti ad affrontare un complicato viaggio da Santiago all'Isola di Pasqua che metterà a dura prova la loro fiducia reciproca.",
+      "awards": null,
       "showtimes": [
         {
-          "id": "grotta-dune-2026-12-15-2100",
-          "cinemaId": "grotta",
-          "date": "2026-12-15",
+          "id": "fiorella-wild-horse-nine-2026-12-16-1630",
+          "cinemaId": "fiorella",
+          "date": "2026-12-16",
+          "time": "16:30",
+          "version": "Italiano",
+          "ticketUrl": "https://www.cinemap.it/firenze/cinema/fiorella-atelier-firenze"
+        },
+        {
+          "id": "fiorella-wild-horse-nine-2026-12-16-1845",
+          "cinemaId": "fiorella",
+          "date": "2026-12-16",
+          "time": "18:45",
+          "version": "Italiano",
+          "ticketUrl": "https://www.cinemap.it/firenze/cinema/fiorella-atelier-firenze"
+        },
+        {
+          "id": "fiorella-wild-horse-nine-2026-12-16-2115",
+          "cinemaId": "fiorella",
+          "date": "2026-12-16",
+          "time": "21:15",
+          "version": "Italiano",
+          "ticketUrl": "https://www.cinemap.it/firenze/cinema/fiorella-atelier-firenze"
+        },
+        {
+          "id": "alfieri-wild-horse-nine-2026-12-17-1630",
+          "cinemaId": "alfieri",
+          "date": "2026-12-17",
+          "time": "16:30",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "alfieri-wild-horse-nine-2026-12-18-2130",
+          "cinemaId": "alfieri",
+          "date": "2026-12-18",
+          "time": "21:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "alfieri-wild-horse-nine-2026-12-19-1900",
+          "cinemaId": "alfieri",
+          "date": "2026-12-19",
+          "time": "19:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "alfieri-wild-horse-nine-2026-12-20-1630",
+          "cinemaId": "alfieri",
+          "date": "2026-12-20",
+          "time": "16:30",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "alfieri-wild-horse-nine-2026-12-21-2100",
+          "cinemaId": "alfieri",
+          "date": "2026-12-21",
           "time": "21:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "alfieri-wild-horse-nine-2026-12-22-1615",
+          "cinemaId": "alfieri",
+          "date": "2026-12-22",
+          "time": "16:15",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "alfieri-wild-horse-nine-2026-12-23-1900",
+          "cinemaId": "alfieri",
+          "date": "2026-12-23",
+          "time": "19:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        }
+      ]
+    },
+    {
+      "id": "i-swear-pi-forte-di-me",
+      "title": "I Swear – È più forte di me",
+      "originalTitle": "I Swear",
+      "director": "Kirk Jones",
+      "year": 2025,
+      "duration": 121,
+      "country": "United Kingdom",
+      "imdbRating": "8.3",
+      "rottenTomatoes": null,
+      "synopsis": "A quindici anni, John Davidson riceve una diagnosi di sindrome di Tourette. Sfidando ogni difficoltà, affronta un'adolescenza complicata e il passaggio all'età adulta, trovando nella gentilezza degli altri la forza e l'ispirazione necessarie per scoprire il suo vero scopo nella vita.",
+      "awards": "Won 2 BAFTA Awards",
+      "showtimes": [
+        {
+          "id": "astra-i-swear-pi-forte-di-me-2026-12-16-1640",
+          "cinemaId": "astra",
+          "date": "2026-12-16",
+          "time": "16:40",
+          "version": "Italiano",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "grotta-i-swear-pi-forte-di-me-2026-12-16-1900",
+          "cinemaId": "grotta",
+          "date": "2026-12-16",
+          "time": "19:00",
           "version": "Italiano",
           "ticketUrl": "https://www.grotta.it/programmazione/"
+        },
+        {
+          "id": "astra-i-swear-pi-forte-di-me-2026-12-17-2100",
+          "cinemaId": "astra",
+          "date": "2026-12-17",
+          "time": "21:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-i-swear-pi-forte-di-me-2026-12-18-1630",
+          "cinemaId": "astra",
+          "date": "2026-12-18",
+          "time": "16:30",
+          "version": "Italiano",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-i-swear-pi-forte-di-me-2026-12-18-1840",
+          "cinemaId": "astra",
+          "date": "2026-12-18",
+          "time": "18:40",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-i-swear-pi-forte-di-me-2026-12-19-1645",
+          "cinemaId": "astra",
+          "date": "2026-12-19",
+          "time": "16:45",
+          "version": "Italiano",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-i-swear-pi-forte-di-me-2026-12-19-2115",
+          "cinemaId": "astra",
+          "date": "2026-12-19",
+          "time": "21:15",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-i-swear-pi-forte-di-me-2026-12-20-1300",
+          "cinemaId": "astra",
+          "date": "2026-12-20",
+          "time": "13:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-i-swear-pi-forte-di-me-2026-12-20-1840",
+          "cinemaId": "astra",
+          "date": "2026-12-20",
+          "time": "18:40",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-i-swear-pi-forte-di-me-2026-12-21-2100",
+          "cinemaId": "astra",
+          "date": "2026-12-21",
+          "time": "21:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-i-swear-pi-forte-di-me-2026-12-23-1840",
+          "cinemaId": "astra",
+          "date": "2026-12-23",
+          "time": "18:40",
+          "version": "Italiano",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-i-swear-pi-forte-di-me-2026-12-25-1840",
+          "cinemaId": "astra",
+          "date": "2026-12-25",
+          "time": "18:40",
+          "version": "Italiano",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-i-swear-pi-forte-di-me-2026-12-25-2100",
+          "cinemaId": "astra",
+          "date": "2026-12-25",
+          "time": "21:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-i-swear-pi-forte-di-me-2026-12-26-1600",
+          "cinemaId": "astra",
+          "date": "2026-12-26",
+          "time": "16:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-i-swear-pi-forte-di-me-2026-12-26-1815",
+          "cinemaId": "astra",
+          "date": "2026-12-26",
+          "time": "18:15",
+          "version": "Italiano",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-i-swear-pi-forte-di-me-2026-12-27-1700",
+          "cinemaId": "astra",
+          "date": "2026-12-27",
+          "time": "17:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-i-swear-pi-forte-di-me-2026-12-27-2115",
+          "cinemaId": "astra",
+          "date": "2026-12-27",
+          "time": "21:15",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
         }
       ]
     },
@@ -448,6 +527,29 @@
       ]
     },
     {
+      "id": "butterfly-jam",
+      "title": "Butterfly Jam",
+      "originalTitle": "Butterfly Jam",
+      "director": "Кантемир Балагов",
+      "year": 2026,
+      "duration": 102,
+      "country": "United States / France",
+      "imdbRating": "5.9",
+      "rottenTomatoes": "46%",
+      "synopsis": "Il sedicenne Pyteh divide il suo tempo tra il tappeto da lotta e la tavola calda circassa in difficoltà della sua famiglia a Newark. Una singola decisione impulsiva del padre affarista cambia il corso della sua vita, dando forma a una storia di orgoglio, eredità e mascolinità.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "compagnia-butterfly-jam-2026-12-16-1830",
+          "cinemaId": "compagnia",
+          "date": "2026-12-16",
+          "time": "18:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
       "id": "prince-of-broadway",
       "title": "Prince of Broadway",
       "originalTitle": "Prince of Broadway",
@@ -466,6 +568,132 @@
           "date": "2026-12-16",
           "time": "19:00",
           "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        }
+      ]
+    },
+    {
+      "id": "yi-yi-e-uno-e-due",
+      "title": "Yi – Yi…e uno…e due",
+      "originalTitle": "一一",
+      "director": "楊德昌",
+      "year": 2000,
+      "duration": 173,
+      "country": "Taiwan / Japan",
+      "imdbRating": "8.1",
+      "rottenTomatoes": null,
+      "synopsis": "Nj Jian e sua moglie Min-Min formano, con i loro due bambini, una famiglia di classe media di Taipei, dove vivono insieme alla madre di Min-Min. NJ, a causa di contrasti con la direzione della sua azienda di informatica, sta ipotizzando di associarsi con Ota, un innovatore nel campo della progettazione di giochi. Il giorno delle nozze della sorella di Min-Min, però una serie di imprevisti vanno a sconvolgere la vita della famiglia di NJ.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "compagnia-yi-yi-e-uno-e-due-2026-12-16-2030",
+          "cinemaId": "compagnia",
+          "date": "2026-12-16",
+          "time": "20:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "il-caso-marie-claire",
+      "title": "Il caso Marie Claire",
+      "originalTitle": "L’Affaire Marie-Claire",
+      "director": "Lauriane Escaffre, Yvo Muller",
+      "year": 2026,
+      "duration": 102,
+      "country": "France",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "Bobigny, 1972. Michelle Chevalier, madre single di tre ragazze, e sua figlia sedicenne Marie-Claire vengono accusate a causa dell'aborto compiuto dalla minorenne. A denunciarle è stato proprio il ragazzo che aveva violentato e messa incinta Marie-Claire, e con loro sono accusate anche la donna che ha procurato l'aborto e la collega di Michelle che aveva trovato il contatto. Nessuno vuole difenderle tranne Gisèle Halimi, un'avvocatessa di origine tunisina vicina ai movimenti femministi e amica della scrittrice e filosofa Simone de Beauvoir.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "astra-il-caso-marie-claire-2026-12-16-2100",
+          "cinemaId": "astra",
+          "date": "2026-12-16",
+          "time": "21:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "grotta-il-caso-marie-claire-2026-12-16-2115",
+          "cinemaId": "grotta",
+          "date": "2026-12-16",
+          "time": "21:15",
+          "version": "Italiano",
+          "ticketUrl": "https://www.grotta.it/programmazione/"
+        },
+        {
+          "id": "astra-il-caso-marie-claire-2026-12-17-1630",
+          "cinemaId": "astra",
+          "date": "2026-12-17",
+          "time": "16:30",
+          "version": "Italiano",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-il-caso-marie-claire-2026-12-18-2100",
+          "cinemaId": "astra",
+          "date": "2026-12-18",
+          "time": "21:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-il-caso-marie-claire-2026-12-19-1900",
+          "cinemaId": "astra",
+          "date": "2026-12-19",
+          "time": "19:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-il-caso-marie-claire-2026-12-20-1640",
+          "cinemaId": "astra",
+          "date": "2026-12-20",
+          "time": "16:40",
+          "version": "Italiano",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-il-caso-marie-claire-2026-12-22-1630",
+          "cinemaId": "astra",
+          "date": "2026-12-22",
+          "time": "16:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-il-caso-marie-claire-2026-12-25-1630",
+          "cinemaId": "astra",
+          "date": "2026-12-25",
+          "time": "16:30",
+          "version": "Italiano",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-il-caso-marie-claire-2026-12-26-2040",
+          "cinemaId": "astra",
+          "date": "2026-12-26",
+          "time": "20:40",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-il-caso-marie-claire-2026-12-27-1300",
+          "cinemaId": "astra",
+          "date": "2026-12-27",
+          "time": "13:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-il-caso-marie-claire-2026-12-27-1915",
+          "cinemaId": "astra",
+          "date": "2026-12-27",
+          "time": "19:15",
+          "version": "Italiano",
           "ticketUrl": "https://www.liveticket.it/astrafirenze"
         }
       ]
@@ -517,6 +745,69 @@
       ]
     },
     {
+      "id": "club-kid",
+      "title": "Club kid",
+      "originalTitle": "Club Kid",
+      "director": "Jordan Firstman",
+      "year": 2026,
+      "duration": 122,
+      "country": "United States",
+      "imdbRating": "8.1",
+      "rottenTomatoes": null,
+      "synopsis": "Diretto da Jordan Firstman",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "alfieri-club-kid-2026-12-17-1845",
+          "cinemaId": "alfieri",
+          "date": "2026-12-17",
+          "time": "18:45",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "alfieri-club-kid-2026-12-19-2115",
+          "cinemaId": "alfieri",
+          "date": "2026-12-19",
+          "time": "21:15",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "alfieri-club-kid-2026-12-20-1845",
+          "cinemaId": "alfieri",
+          "date": "2026-12-20",
+          "time": "18:45",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "alfieri-club-kid-2026-12-21-1845",
+          "cinemaId": "alfieri",
+          "date": "2026-12-21",
+          "time": "18:45",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "alfieri-club-kid-2026-12-22-2100",
+          "cinemaId": "alfieri",
+          "date": "2026-12-22",
+          "time": "21:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "alfieri-club-kid-2026-12-23-1630",
+          "cinemaId": "alfieri",
+          "date": "2026-12-23",
+          "time": "16:30",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        }
+      ]
+    },
+    {
       "id": "la-porta-d-oro",
       "title": "LA PORTA D’ORO",
       "originalTitle": "Hold Back the Dawn",
@@ -536,6 +827,53 @@
           "time": "21:15",
           "version": "V.O. Sott. Ita",
           "ticketUrl": "https://www.cinemacastello.it/"
+        }
+      ]
+    },
+    {
+      "id": "se-domani-non-torno",
+      "title": "Se domani non torno",
+      "originalTitle": "Se domani non torno",
+      "director": "Paola Randi",
+      "year": 2026,
+      "duration": 106,
+      "country": "Italy",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "Giulia è la figlia ideale. Studia, disegna, sogna di vivere in una brughiera, colleziona scatole e regala sorrisi dolcissimi. Poi una sera scompare, inghiottita da una morte assurda: un femminicidio. Travolto dal dolore più atroce che un padre possa sopportare, Gino Cecchettin sceglie di non stare in silenzio, si interroga sugli esiti più efferati di una cultura patriarcale che ancora ci riguarda e trova le parole per ricordare chi era Giulia e cosa ha imparato da lei. In questa lunga lettera scritta insieme a Marco Franzoso, Gino ripercorre la sua storia di padre, i giorni della gioia e quelli del dolore. Commuove e invita a “costruire un’alleanza tra i sessi, anziché consolidare la prevaricazione di uno sull’altro”. Ci esorta ad ascoltare le giovani e i giovani del nostro Paese e a lavorare insieme per costruire relazioni fondate sull’empatia e sul rispetto reciproco.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "alfieri-se-domani-non-torno-2026-12-18-1900",
+          "cinemaId": "alfieri",
+          "date": "2026-12-18",
+          "time": "19:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "astra-se-domani-non-torno-2026-12-20-1100",
+          "cinemaId": "astra",
+          "date": "2026-12-20",
+          "time": "11:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-se-domani-non-torno-2026-12-21-1700",
+          "cinemaId": "astra",
+          "date": "2026-12-21",
+          "time": "17:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-se-domani-non-torno-2026-12-27-1100",
+          "cinemaId": "astra",
+          "date": "2026-12-27",
+          "time": "11:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
         }
       ]
     },
@@ -563,6 +901,99 @@
       ]
     },
     {
+      "id": "il-canto-della-foresta",
+      "title": "Il canto della foresta",
+      "originalTitle": "Le Chant des forêts",
+      "director": "Vincent Munier",
+      "year": 2025,
+      "duration": 99,
+      "country": "France",
+      "imdbRating": "7.8",
+      "rottenTomatoes": null,
+      "synopsis": "Un nonno, suo figlio e il figlio del figlio: Michel, Vincent (il regista) e Simon. Tre maschi di età diverse che condividono l'esperienza, più che consapevoli della sua rarità, di osservare da vicinissimo la natura. Rispettandola. Nelle foreste di conifere del dipartimento francese dei Vosgi, come a una base sicura dopo le loro esplorazioni, tornano in una baita di legno illuminata solo da candele. Tra i tre si compie la trasmissione della passione per animali e ambiente, in uno scambio continuo di saperi e curiosità. Un patrimonio di storie tramandate per via orale e di esperienze, rilevazione sul campo. Per Michel la scintilla è scattata, tanti anni prima, con l'avvistamento di un gallo cedrone, razza ormai scomparsa da quei territori.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "alfieri-il-canto-della-foresta-2026-12-19-1100",
+          "cinemaId": "alfieri",
+          "date": "2026-12-19",
+          "time": "11:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        }
+      ]
+    },
+    {
+      "id": "fatherland",
+      "title": "Fatherland",
+      "originalTitle": "Fatherland",
+      "director": "Christopher Menaul",
+      "year": 1994,
+      "duration": 106,
+      "country": "United States",
+      "imdbRating": "6.4",
+      "rottenTomatoes": null,
+      "synopsis": "Dopo aver vinto la Seconda Guerra Mondiale, la Germania nazista negli anni ’60 è ancora in lotta contro la Russia e necessita disperatamente dell’alleanza degli Stati Uniti, per vincere definitivamente la macchina da guerra di Stalin. Un detective nazista della omicidi, Xavier March, indaga sulla misteriosa morte di un ufficiale del partito nazista, e scopre un collegamento con l’olocausto degli ebrei della seconda guerra mondiale. Con l’aiuto di un giornalista americano, March riesce a scoprire tutta la verità su ciò che accadde agli ebrei, una verità che potrebbe compromettere il processo di pace con gli USA.",
+      "awards": "Nominated for 1 Primetime Emmy",
+      "showtimes": [
+        {
+          "id": "astra-fatherland-2026-12-19-1500",
+          "cinemaId": "astra",
+          "date": "2026-12-19",
+          "time": "15:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-fatherland-2026-12-21-1900",
+          "cinemaId": "astra",
+          "date": "2026-12-21",
+          "time": "19:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-fatherland-2026-12-26-1130",
+          "cinemaId": "astra",
+          "date": "2026-12-26",
+          "time": "11:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        }
+      ]
+    },
+    {
+      "id": "mary-anning",
+      "title": "Mary Anning",
+      "originalTitle": "Mary Anning, chasseuse de fossiles",
+      "director": "Marcel Barelli",
+      "year": 2025,
+      "duration": 70,
+      "country": "Switzerland / Belgium",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "A 12 anni, Mary è un’adolescente determinata e curiosa, trascorre le sue giornate intenta a esplorare la costa alla ricerca di fossili, quelle strane pietre provenienti da un’altra epoca. È convinta che se riuscirà a svelare il segreto di un misterioso schizzo lasciatole in eredità dal padre, potrà salvare la sua famiglia dalla povertà. Quello che scoprirà renderà Mary la prima paleontologa dell’era moderna.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "alfieri-mary-anning-2026-12-19-1500",
+          "cinemaId": "alfieri",
+          "date": "2026-12-19",
+          "time": "15:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "alfieri-mary-anning-2026-12-20-1515",
+          "cinemaId": "alfieri",
+          "date": "2026-12-20",
+          "time": "15:15",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        }
+      ]
+    },
+    {
       "id": "a-qualcuno-piace-caldo",
       "title": "A QUALCUNO PIACE CALDO",
       "originalTitle": "Some Like It Hot",
@@ -586,48 +1017,95 @@
       ]
     },
     {
-      "id": "a-very-good-boy",
-      "title": "A very good boy",
-      "originalTitle": "A Very Good Boy",
-      "director": "Samuel Te Kani",
-      "year": 2025,
-      "duration": 17,
-      "country": "Internazionale",
-      "imdbRating": null,
+      "id": "il-corsetto-iron-boy",
+      "title": "Il corsetto – Iron boy",
+      "originalTitle": "Le Corset",
+      "director": "Louis Clichy",
+      "year": 2026,
+      "duration": 90,
+      "country": "France / Belgium",
+      "imdbRating": "7.6",
       "rottenTomatoes": null,
-      "synopsis": "Un uomo vive un incontro elettrizzante la notte prima del compleanno di suo figlio adolescente.",
+      "synopsis": "Il undicenne Christophe cerca di essere all'altezza del padre rigido e distante nella fattoria di famiglia nella Francia rurale, ma il ragazzo comincia a piegarsi e a crollare all'improvviso, ovunque si trovi. Quando un medico scopre la soluzione e lo costringe a indossare un corsetto di ferro per tenersi in piedi, Christophe è costretto a reinventare la sua vita lontano dalla fattoria, scoprendo una nuova passione per la musica, facendo amicizia e seguendola nelle sue prime marachelle.",
       "awards": null,
       "showtimes": [
         {
-          "id": "compagnia-a-very-good-boy-2026-12-20-2030",
-          "cinemaId": "compagnia",
+          "id": "alfieri-il-corsetto-iron-boy-2026-12-20-1430",
+          "cinemaId": "alfieri",
           "date": "2026-12-20",
-          "time": "20:30",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.cinemalacompagnia.it/"
+          "time": "14:30",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "alfieri-il-corsetto-iron-boy-2027-01-02-1100",
+          "cinemaId": "alfieri",
+          "date": "2027-01-02",
+          "time": "11:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
         }
       ]
     },
     {
-      "id": "holy-smoke-fuoco-sacro",
-      "title": "Holy smoke- Fuoco sacro",
-      "originalTitle": "Holy Smoke",
-      "director": "Jane Campion",
-      "year": 1999,
-      "duration": 115,
-      "country": "Australia / United States",
-      "imdbRating": "5.9",
-      "rottenTomatoes": "46%",
-      "synopsis": "Ruth si è \"perduta\" in India, affascinata dalla spiritualità, dalla cultura, da un guru, da un'idea vaga e tenace di assoluto, dalla possibilità di raggiungere l'illuminazione. PJ è incaricato dalla famiglia di Ruth di \"riportarla\" psicologicamente in Occidente, alle sue abitudini e ai suoi affetti presunti. PJ è un esperto di disintossicazione e di riprogrammazione delle persone rimaste impigliate nella rete delle sette. Quello di Ruth è il centonovantesimo caso della sua carriera, il più difficile.",
+      "id": "pesciolino-e-superverme",
+      "title": "Pesciolino e Superverme",
+      "originalTitle": "Pesciolino e Superverme",
+      "director": "Regia non specificata",
+      "year": 2026,
+      "duration": 110,
+      "country": "Internazionale",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
       "awards": null,
       "showtimes": [
         {
-          "id": "compagnia-holy-smoke-fuoco-sacro-2026-12-20-2030",
-          "cinemaId": "compagnia",
+          "id": "astra-pesciolino-e-superverme-2026-12-20-1530",
+          "cinemaId": "astra",
           "date": "2026-12-20",
-          "time": "20:30",
+          "time": "15:30",
+          "version": "Italiano",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-pesciolino-e-superverme-2026-12-24-1630",
+          "cinemaId": "astra",
+          "date": "2026-12-24",
+          "time": "16:30",
+          "version": "Italiano",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        }
+      ]
+    },
+    {
+      "id": "red-rocket",
+      "title": "Red Rocket",
+      "originalTitle": "Red Rocket",
+      "director": "Sean Baker",
+      "year": 2021,
+      "duration": 130,
+      "country": "United States",
+      "imdbRating": "7.1",
+      "rottenTomatoes": "90%",
+      "synopsis": "Trovandosi in difficoltà a Los Angeles, l'ex pornostar Mikey Saber decide di tornare nella sua città natale, Texas City, Texas, dove vivono la moglie e la suocera che lo hanno allontanato. Proprio quando questa famiglia disfunzionale sembra far funzionare le cose, Mikey incontra una giovane donna di nome Strawberry che lavora alla cassa di un negozio di ciambelle locale.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "astra-red-rocket-2026-12-20-2100",
+          "cinemaId": "astra",
+          "date": "2026-12-20",
+          "time": "21:00",
           "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.cinemalacompagnia.it/"
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-red-rocket-2026-12-22-1830",
+          "cinemaId": "astra",
+          "date": "2026-12-22",
+          "time": "18:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
         }
       ]
     },
@@ -674,6 +1152,299 @@
           "time": "21:15",
           "version": "Italiano",
           "ticketUrl": "https://www.grotta.it/programmazione/"
+        }
+      ]
+    },
+    {
+      "id": "la-gradiva",
+      "title": "La Gradiva",
+      "originalTitle": "La Gradiva",
+      "director": "Marine Atlan",
+      "year": 2026,
+      "duration": 145,
+      "country": "France / Italy",
+      "imdbRating": "6.3",
+      "rottenTomatoes": null,
+      "synopsis": "Una classe di liceali si reca a Pompei alla scoperta delle rovine e dei corpi pietrificati dal Vesuvio. Il viaggio si trasforma in un momento unico in cui la forza della giovinezza incontra un mondo congelato nel tempo. I loro desideri cominciano ad affiorare con intensità inaspettata, conducendoli verso una frattura irreversibile.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "astra-la-gradiva-2026-12-22-2100",
+          "cinemaId": "astra",
+          "date": "2026-12-22",
+          "time": "21:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-la-gradiva-2026-12-23-1600",
+          "cinemaId": "astra",
+          "date": "2026-12-23",
+          "time": "16:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-la-gradiva-2026-12-26-1315",
+          "cinemaId": "astra",
+          "date": "2026-12-26",
+          "time": "13:15",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        }
+      ]
+    },
+    {
+      "id": "nella-gioia-e-nel-dolore-regista-in-sa",
+      "title": "NELLA GIOIA E NEL DOLORE - REGISTA IN SA",
+      "originalTitle": "NELLA GIOIA E NEL DOLORE - REGISTA IN SA",
+      "director": "Regia non specificata",
+      "year": 2026,
+      "duration": 110,
+      "country": "Internazionale",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "grotta-nella-gioia-e-nel-dolore-regista-in-sa-2026-12-23-1900",
+          "cinemaId": "grotta",
+          "date": "2026-12-23",
+          "time": "19:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.grotta.it/programmazione/"
+        }
+      ]
+    },
+    {
+      "id": "dov-la-fiesta",
+      "title": "Dov’è la Fiesta?",
+      "originalTitle": "Dov’è la fiesta?",
+      "director": "Niccolò Gentili",
+      "year": 2026,
+      "duration": 102,
+      "country": "Italy",
+      "imdbRating": "6.3",
+      "rottenTomatoes": null,
+      "synopsis": "A pochi giorni da Capodanno, Roma è un caos di traffico, regali, cene e aspettative. Leo e Irene si frequentano da tre mesi e non hanno ancora trovato il coraggio di rispondere alla domanda che incombe su ogni nuova relazione: “Allora, cosa siamo?”. La sera in cui decidono finalmente di affrontarla, l’auto nuova di Leo viene rubata sotto casa di Irene. Da quel momento, la loro storia viene travolta da una settimana assurda di commissariati, assicurazioni, uffici ACI, guardie giurate, ladri, coinquilini, genitori e suore. Convinti di vivere una commedia romantica, i due si ritrovano invece a combattere contro burocrazia, pregiudizi e un mondo di adulti frustrati che sembra fare di tutto per ostacolarli. Ma proprio attraversando questo labirinto di ostacoli, Leo e Irene potrebbero trovare qualcosa di più importante dell’auto scomparsa: una direzione comune e il coraggio di scegliere il proprio futuro insieme.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "astra-dov-la-fiesta-2026-12-23-2100",
+          "cinemaId": "astra",
+          "date": "2026-12-23",
+          "time": "21:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-dov-la-fiesta-2026-12-24-1745",
+          "cinemaId": "astra",
+          "date": "2026-12-24",
+          "time": "17:45",
+          "version": "Italiano",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-dov-la-fiesta-2026-12-28-1615",
+          "cinemaId": "astra",
+          "date": "2026-12-28",
+          "time": "16:15",
+          "version": "Italiano",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        }
+      ]
+    },
+    {
+      "id": "la-gabbianella-e-il-gatto",
+      "title": "La gabbianella e il gatto",
+      "originalTitle": "La gabbianella e il gatto",
+      "director": "Enzo D'Alò",
+      "year": 1998,
+      "duration": 75,
+      "country": "Italy",
+      "imdbRating": "7.2",
+      "rottenTomatoes": null,
+      "synopsis": "Avvelenata da una macchia di petrolio, una gabbiana riesce ad affidare il proprio uovo ad un gatto facendosi promettere di prendersi cura e di insegnare a volare al nascituro.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "alfieri-la-gabbianella-e-il-gatto-2026-12-26-1100",
+          "cinemaId": "alfieri",
+          "date": "2026-12-26",
+          "time": "11:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        }
+      ]
+    },
+    {
+      "id": "scrooge-e-gli-spiriti-del-natale",
+      "title": "Scrooge e gli spiriti del Natale",
+      "originalTitle": "Ebenezer",
+      "director": "Ti West",
+      "year": 2026,
+      "duration": 118,
+      "country": "United States / United Kingdom",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "Un anziano avaro intraprende un viaggio soprannaturale dopo che le visite del fantasma del suo ex socio in affari e degli Spiriti del Natale passato, presente e ancora da venire lo costringono a confrontarsi con il suo passato e a lottare per una seconda possibilità di felicità.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "alfieri-scrooge-e-gli-spiriti-del-natale-2026-12-27-1100",
+          "cinemaId": "alfieri",
+          "date": "2026-12-27",
+          "time": "11:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        }
+      ]
+    },
+    {
+      "id": "lorenzo-l-incredibile-avventura-di-jovanotti",
+      "title": "Lorenzo – L’incredibile avventura di Jovanotti",
+      "originalTitle": "Lorenzo - L’incredibile avventura di Jovanotti",
+      "director": "Dario Zonta, Carlo Zoratti",
+      "year": 2026,
+      "duration": 83,
+      "country": "Italy",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "Il racconto di una vita straordinaria: le canzoni, il successo, i viaggi, la bici, dalla piccola radio locale alle folle oceaniche di pubblico. Il film attraversa ciò che conosciamo e arriva in un luogo più intimo, segreto, sorprendente. Dove l’artista che tutti conosciamo diventa la persona che pochissimi hanno davvero incontrato.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "astra-lorenzo-l-incredibile-avventura-di-jovanotti-2026-12-27-1515",
+          "cinemaId": "astra",
+          "date": "2026-12-27",
+          "time": "15:15",
+          "version": "Italiano",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-lorenzo-l-incredibile-avventura-di-jovanotti-2026-12-28-1815",
+          "cinemaId": "astra",
+          "date": "2026-12-28",
+          "time": "18:15",
+          "version": "Italiano",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        }
+      ]
+    },
+    {
+      "id": "io-sono-l-assente-storia-incompleta-di-un-disadattato-di-successo",
+      "title": "Io sono l’assente – storia incompleta di un disadattato di successo",
+      "originalTitle": "IO SONO L’ASSENTE – Storia incompleta di un disadattato di successo",
+      "director": "Adamo Antonacci",
+      "year": 2026,
+      "duration": 79,
+      "country": "Italy",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "Viaggio intimo nell’universo umano, poetico e artistico di Alessandro Benvenuti, autore inafferrabile che ha attraversato teatro, cinema, televisione e musica portando avanti una ricerca espressiva e creativa dalla marcata cifra personale. Composto per assonanze e giustapposizioni in un dialogo continuo tra passato, presente e futuro, il film è un mosaico di immagini, ricordi e cortocircuiti. Dall’infanzia trascorsa tra San Francesco e Pontassieve agli esordi nel cabaret fiorentino dei primi anni Settanta; dalla nascita dei Giancattivi al successo condiviso con Athina Cenci e Francesco Nuti, fino alla dolorosa separazione del trio. Un percorso fatto di cadute e rinascite che trova il suo apice nel successo di Benvenuti in casa Gori ma non dimentica il raffinato frangente del Benvenuti cantautore.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "alfieri-io-sono-l-assente-storia-incompleta-di-un-disadattato-di-successo-2026-12-30-1730",
+          "cinemaId": "alfieri",
+          "date": "2026-12-30",
+          "time": "17:30",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        }
+      ]
+    },
+    {
+      "id": "la-bola-negra",
+      "title": "La bola negra",
+      "originalTitle": "La bola negra",
+      "director": "Javier Ambrossi, Javier Calvo",
+      "year": 2026,
+      "duration": 159,
+      "country": "Spain / France",
+      "imdbRating": "7.0",
+      "rottenTomatoes": "86%",
+      "synopsis": "Il film esplora cosa significa essere gay in diverse epoche, concentrandosi su “tre esistenze” collegate dai temi della sessualità, del desiderio, del dolore e dell’eredità.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "alfieri-la-bola-negra-2026-12-31-2100",
+          "cinemaId": "alfieri",
+          "date": "2026-12-31",
+          "time": "21:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        }
+      ]
+    },
+    {
+      "id": "kiki-consegne-a-domicilio",
+      "title": "Kiki – Consegne a domicilio",
+      "originalTitle": "魔女の宅急便",
+      "director": "Hayao Miyazaki",
+      "year": 1989,
+      "duration": 99,
+      "country": "Japan",
+      "imdbRating": "7.8",
+      "rottenTomatoes": null,
+      "synopsis": "Nella parabola della streghetta dagli umili abiti rivive il consueto viaggio iniziatico di Miyazaki, spesso condotto tra i cieli (in precedenza ne Il castello nel cielo, mentre Porco rosso innalzerà ai massimi livelli il feeling eroico con l'aria) e spesso con una ragazzina come protagonista. Kiki raggiunge la fatidica età di passaggio, quella dei quattordici anni, per abbandonare la dimora natia e scoprire la vecchia Europa, ancora una volta coacervo ideale di stilemi miyazakiani. Modellata su Stoccolma e Lisbona, la città in cui Kiki approda a cavallo della sua scopa volante è il luogo dello smarrimento e dell'emancipazione, in cui l'eroina è da un lato costretta ben presto a una necessaria e dura introspezione, ma può anche sentirsi accettata nonostante la sua diversità; il luogo in cui, attraverso il duro lavoro, conquistare la propria matura autonomia.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "alfieri-kiki-consegne-a-domicilio-2027-01-03-1100",
+          "cinemaId": "alfieri",
+          "date": "2027-01-03",
+          "time": "11:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        }
+      ]
+    },
+    {
+      "id": "il-canto-segreto",
+      "title": "Il canto segreto",
+      "originalTitle": "Il canto segreto",
+      "director": "Regia non specificata",
+      "year": 2026,
+      "duration": 110,
+      "country": "Internazionale",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "alfieri-il-canto-segreto-2027-01-06-1100",
+          "cinemaId": "alfieri",
+          "date": "2027-01-06",
+          "time": "11:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        }
+      ]
+    },
+    {
+      "id": "il-bene-comune",
+      "title": "Il bene comune",
+      "originalTitle": "Il Bene Comune",
+      "director": "Rocco Papaleo",
+      "year": 2026,
+      "duration": 102,
+      "country": "Italy",
+      "imdbRating": "6.7",
+      "rottenTomatoes": null,
+      "synopsis": "Una guida turistica e un’attrice di “insuccesso” accompagnano quattro detenute sul massiccio del Pollino, alla ricerca del secolare Pino Loricato, simbolo di resilienza. Il cammino diventa presto un viaggio di trasformazione, fatto di incontri e cambiamenti, scandito da una musica che prende forma passo dopo passo, fino a diventare una voce collettiva capace di tenere insieme corpi, emozioni e storie diverse. In una natura dura e bellissima, attraversata da una solidarietà inattesa, emergono frammenti di vite complesse, ferite ancora aperte e il bisogno profondo di essere viste e ascoltate. Parlare, cantare, dare un nome a ciò che si è vissuto diventa un modo per sciogliere tensioni e ritrovare un senso di appartenenza, almeno finché un evento improvviso non rimette tutto in discussione. Perché, a volte, raccontarsi è già un primo passo verso qualcosa di più grande.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "alfieri-il-bene-comune-2027-02-10-1730",
+          "cinemaId": "alfieri",
+          "date": "2027-02-10",
+          "time": "17:30",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
         }
       ]
     }

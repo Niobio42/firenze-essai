@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T01:59:40.877002+01:00",
+  "lastUpdated": "2026-12-16T16:54:30.102586+01:00",
   "cinemas": [
     {
       "id": "astra",
@@ -69,61 +69,6 @@
       ]
     },
     {
-      "id": "succeder-questa-notte",
-      "title": "SUCCEDERÀ QUESTA NOTTE",
-      "originalTitle": "Succederà questa notte",
-      "director": "Nanni Moretti",
-      "year": 2026,
-      "duration": 103,
-      "country": "Italy / Spain",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "A Oslo, Thea e Matteo attendono la nascita del loro bambino. Nel frattempo, a Mumbai, Carlo chiede a Greta di sposarlo in pubblico. Sette anni dopo, a Roma, Matteo sta giocando a tennis quando Greta si presenta per una partita, vestita da sposa. Per lui è amore a prima vista, ma lei si è appena sposata. La vita continua e Matteo non riesce a dimenticare Greta. Sette anni dopo, si incontrano di nuovo per caso. Entrambi sono sposati e hanno figli con altre persone. L'amore li fa sempre incontrare nel momento sbagliato. Liberamente ispirato alla raccolta di racconti \"Legami\" di Eshkol Nevo.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "fiorella-succeder-questa-notte-2026-12-16-1530",
-          "cinemaId": "fiorella",
-          "date": "2026-12-16",
-          "time": "15:30",
-          "version": "Italiano",
-          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/96515/4a58dac9-907c-489e-8ecf-ee04e9835e98#theater-init"
-        },
-        {
-          "id": "fiorella-succeder-questa-notte-2026-12-16-1730",
-          "cinemaId": "fiorella",
-          "date": "2026-12-16",
-          "time": "17:30",
-          "version": "Italiano",
-          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/96515/56654cf7-ca0b-447d-af3b-b4eaf00cdfff#theater-init"
-        },
-        {
-          "id": "grotta-succeder-questa-notte-2026-12-16-1900",
-          "cinemaId": "grotta",
-          "date": "2026-12-16",
-          "time": "19:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.grotta.it/programmazione/"
-        },
-        {
-          "id": "fiorella-succeder-questa-notte-2026-12-16-1930",
-          "cinemaId": "fiorella",
-          "date": "2026-12-16",
-          "time": "19:30",
-          "version": "Italiano",
-          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/96515/c7114378-3d6f-4060-acb5-e95b6bb516c3#theater-init"
-        },
-        {
-          "id": "fiorella-succeder-questa-notte-2026-12-16-2130",
-          "cinemaId": "fiorella",
-          "date": "2026-12-16",
-          "time": "21:30",
-          "version": "Italiano",
-          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/96515/7d6baa85-5f00-46d2-ab2e-e8e97173afd7#theater-init"
-        }
-      ]
-    },
-    {
       "id": "fjord",
       "title": "Fjord",
       "originalTitle": "Fjord",
@@ -136,14 +81,6 @@
       "synopsis": "Una famiglia rumeno-norvegese profondamente religiosa si trasferisce in un remoto villaggio tra i fiordi della Norvegia per ricominciare una nuova vita. Quando la figlia maggiore arriva a scuola con alcuni lividi, la comunità e le autorità iniziano a sospettare che l'educazione tradizionale impartita dai genitori possa nascondere abusi. Ne nasce un intenso dramma giudiziario e morale che mette a confronto valori, fede, identità culturale e i limiti della tolleranza.",
       "awards": null,
       "showtimes": [
-        {
-          "id": "fiorella-fjord-2026-12-16-1545",
-          "cinemaId": "fiorella",
-          "date": "2026-12-16",
-          "time": "15:45",
-          "version": "Italiano",
-          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/94502/f20aafee-57c8-4de8-844c-4356efe4adfe#theater-init"
-        },
         {
           "id": "compagnia-fjord-2026-12-16-1600",
           "cinemaId": "compagnia",
@@ -217,9 +154,9 @@
           "ticketUrl": "https://www.spazioalfieri.it/"
         },
         {
-          "id": "alfieri-fjord-2026-12-22-1830",
+          "id": "alfieri-fjord-2026-12-21-1830",
           "cinemaId": "alfieri",
-          "date": "2026-12-22",
+          "date": "2026-12-21",
           "time": "18:30",
           "version": "Italiano",
           "ticketUrl": "https://www.spazioalfieri.it/"
@@ -229,101 +166,6 @@
           "cinemaId": "alfieri",
           "date": "2026-12-23",
           "time": "21:15",
-          "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        }
-      ]
-    },
-    {
-      "id": "wild-horse-nine",
-      "title": "Wild Horse Nine",
-      "originalTitle": "Wild Horse Nine",
-      "director": "Martin McDonagh",
-      "year": 2026,
-      "duration": 117,
-      "country": "United Kingdom / United States",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "Cile, 1973. Chris e Lee sono due agenti della CIA distaccati in Sud America, costretti ad affrontare un complicato viaggio da Santiago all'Isola di Pasqua che metterà a dura prova la loro fiducia reciproca.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "fiorella-wild-horse-nine-2026-12-16-1630",
-          "cinemaId": "fiorella",
-          "date": "2026-12-16",
-          "time": "16:30",
-          "version": "Italiano",
-          "ticketUrl": "https://www.cinemap.it/firenze/cinema/fiorella-atelier-firenze"
-        },
-        {
-          "id": "fiorella-wild-horse-nine-2026-12-16-1845",
-          "cinemaId": "fiorella",
-          "date": "2026-12-16",
-          "time": "18:45",
-          "version": "Italiano",
-          "ticketUrl": "https://www.cinemap.it/firenze/cinema/fiorella-atelier-firenze"
-        },
-        {
-          "id": "fiorella-wild-horse-nine-2026-12-16-2115",
-          "cinemaId": "fiorella",
-          "date": "2026-12-16",
-          "time": "21:15",
-          "version": "Italiano",
-          "ticketUrl": "https://www.cinemap.it/firenze/cinema/fiorella-atelier-firenze"
-        },
-        {
-          "id": "alfieri-wild-horse-nine-2026-12-17-1630",
-          "cinemaId": "alfieri",
-          "date": "2026-12-17",
-          "time": "16:30",
-          "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        },
-        {
-          "id": "alfieri-wild-horse-nine-2026-12-18-2130",
-          "cinemaId": "alfieri",
-          "date": "2026-12-18",
-          "time": "21:30",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        },
-        {
-          "id": "alfieri-wild-horse-nine-2026-12-19-1900",
-          "cinemaId": "alfieri",
-          "date": "2026-12-19",
-          "time": "19:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        },
-        {
-          "id": "alfieri-wild-horse-nine-2026-12-20-1630",
-          "cinemaId": "alfieri",
-          "date": "2026-12-20",
-          "time": "16:30",
-          "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        },
-        {
-          "id": "alfieri-wild-horse-nine-2026-12-21-2100",
-          "cinemaId": "alfieri",
-          "date": "2026-12-21",
-          "time": "21:00",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        },
-        {
-          "id": "alfieri-wild-horse-nine-2026-12-22-1615",
-          "cinemaId": "alfieri",
-          "date": "2026-12-22",
-          "time": "16:15",
-          "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        },
-        {
-          "id": "alfieri-wild-horse-nine-2026-12-23-1900",
-          "cinemaId": "alfieri",
-          "date": "2026-12-23",
-          "time": "19:00",
           "version": "Italiano",
           "ticketUrl": "https://www.spazioalfieri.it/"
         }
@@ -481,6 +323,53 @@
       ]
     },
     {
+      "id": "succeder-questa-notte",
+      "title": "SUCCEDERÀ QUESTA NOTTE",
+      "originalTitle": "Succederà questa notte",
+      "director": "Nanni Moretti",
+      "year": 2026,
+      "duration": 103,
+      "country": "Italy / Spain",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "A Oslo, Thea e Matteo attendono la nascita del loro bambino. Nel frattempo, a Mumbai, Carlo chiede a Greta di sposarlo in pubblico. Sette anni dopo, a Roma, Matteo sta giocando a tennis quando Greta si presenta per una partita, vestita da sposa. Per lui è amore a prima vista, ma lei si è appena sposata. La vita continua e Matteo non riesce a dimenticare Greta. Sette anni dopo, si incontrano di nuovo per caso. Entrambi sono sposati e hanno figli con altre persone. L'amore li fa sempre incontrare nel momento sbagliato. Liberamente ispirato alla raccolta di racconti \"Legami\" di Eshkol Nevo.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "fiorella-succeder-questa-notte-2026-12-16-1730",
+          "cinemaId": "fiorella",
+          "date": "2026-12-16",
+          "time": "17:30",
+          "version": "Italiano",
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/96515/56654cf7-ca0b-447d-af3b-b4eaf00cdfff#theater-init"
+        },
+        {
+          "id": "grotta-succeder-questa-notte-2026-12-16-1900",
+          "cinemaId": "grotta",
+          "date": "2026-12-16",
+          "time": "19:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.grotta.it/programmazione/"
+        },
+        {
+          "id": "fiorella-succeder-questa-notte-2026-12-16-1930",
+          "cinemaId": "fiorella",
+          "date": "2026-12-16",
+          "time": "19:30",
+          "version": "Italiano",
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/96515/c7114378-3d6f-4060-acb5-e95b6bb516c3#theater-init"
+        },
+        {
+          "id": "fiorella-succeder-questa-notte-2026-12-16-2130",
+          "cinemaId": "fiorella",
+          "date": "2026-12-16",
+          "time": "21:30",
+          "version": "Italiano",
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/96515/7d6baa85-5f00-46d2-ab2e-e8e97173afd7#theater-，init"
+        }
+      ]
+    },
+    {
       "id": "avengers-doomsday-infinity-vision",
       "title": "AVENGERS: DOOMSDAY INFINITY VISION",
       "originalTitle": "AVENGERS: DOOMSDAY INFINITY VISION",
@@ -546,6 +435,93 @@
           "time": "18:30",
           "version": "V.O. Sott. Ita",
           "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "wild-horse-nine",
+      "title": "Wild Horse Nine",
+      "originalTitle": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "year": 2026,
+      "duration": 117,
+      "country": "United Kingdom / United States",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "Cile, 1973. Chris e Lee sono due agenti della CIA distaccati in Sud America, costretti ad affrontare un complicato viaggio da Santiago all'Isola di Pasqua che metterà a dura prova la loro fiducia reciproca.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "fiorella-wild-horse-nine-2026-12-16-1845",
+          "cinemaId": "fiorella",
+          "date": "2026-12-16",
+          "time": "18:45",
+          "version": "Italiano",
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/86681/2f9671ac-38b6-475a-9a7d-091f6b4419ea#theater-init"
+        },
+        {
+          "id": "fiorella-wild-horse-nine-2026-12-16-2115",
+          "cinemaId": "fiorella",
+          "date": "2026-12-16",
+          "time": "21:15",
+          "version": "Italiano",
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/86681/7008ffaa-d9c5-4889-be23-b05011888b02#theater-init"
+        },
+        {
+          "id": "alfieri-wild-horse-nine-2026-12-17-1630",
+          "cinemaId": "alfieri",
+          "date": "2026-12-17",
+          "time": "16:30",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "alfieri-wild-horse-nine-2026-12-18-2130",
+          "cinemaId": "alfieri",
+          "date": "2026-12-18",
+          "time": "21:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "alfieri-wild-horse-nine-2026-12-19-1900",
+          "cinemaId": "alfieri",
+          "date": "2026-12-19",
+          "time": "19:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "alfieri-wild-horse-nine-2026-12-20-1630",
+          "cinemaId": "alfieri",
+          "date": "2026-12-20",
+          "time": "16:30",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "alfieri-wild-horse-nine-2026-12-21-1615",
+          "cinemaId": "alfieri",
+          "date": "2026-12-21",
+          "time": "16:15",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "alfieri-wild-horse-nine-2026-12-21-2100",
+          "cinemaId": "alfieri",
+          "date": "2026-12-21",
+          "time": "21:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "alfieri-wild-horse-nine-2026-12-23-1900",
+          "cinemaId": "alfieri",
+          "date": "2026-12-23",
+          "time": "19:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
         }
       ]
     },
@@ -790,9 +766,9 @@
           "ticketUrl": "https://www.spazioalfieri.it/"
         },
         {
-          "id": "alfieri-club-kid-2026-12-22-2100",
+          "id": "alfieri-club-kid-2026-12-21-2100",
           "cinemaId": "alfieri",
-          "date": "2026-12-22",
+          "date": "2026-12-21",
           "time": "21:00",
           "version": "V.O. Sott. Ita",
           "ticketUrl": "https://www.spazioalfieri.it/"
@@ -821,10 +797,10 @@
       "awards": "Nominated for 6 Oscars",
       "showtimes": [
         {
-          "id": "castello-la-porta-d-oro-2026-12-17-2115",
+          "id": "castello-la-porta-d-oro-2026-12-17-2130",
           "cinemaId": "castello",
           "date": "2026-12-17",
-          "time": "21:15",
+          "time": "21:30",
           "version": "V.O. Sott. Ita",
           "ticketUrl": "https://www.cinemacastello.it/"
         }
@@ -1034,14 +1010,6 @@
           "cinemaId": "alfieri",
           "date": "2026-12-20",
           "time": "14:30",
-          "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        },
-        {
-          "id": "alfieri-il-corsetto-iron-boy-2027-01-02-1100",
-          "cinemaId": "alfieri",
-          "date": "2027-01-02",
-          "time": "11:00",
           "version": "Italiano",
           "ticketUrl": "https://www.spazioalfieri.it/"
         }
@@ -1334,6 +1302,29 @@
       ]
     },
     {
+      "id": "un-weekend-artificiale",
+      "title": "UN WEEKEND ARTIFICIALE",
+      "originalTitle": "Un weekend artificiale",
+      "director": "Leonardo Pieraccioni",
+      "year": 2026,
+      "duration": 100,
+      "country": "Italy",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "Leonardo, parrucchiere fiorentino, viene invitato insieme ad altri sei sconosciuti in una villa da sogno per partecipare a un esperimento senza precedenti: dovranno scoprire chi tra di loro è un umanoide creato con l’intelligenza artificiale. Un incasinatissimo weekend di sospetti, emozioni e colpi di scena… prima che siano i sentimenti e la vita vera a mandare tutti in tilt.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "astra-un-weekend-artificiale-2026-12-28-2100",
+          "cinemaId": "astra",
+          "date": "2026-12-28",
+          "time": "21:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        }
+      ]
+    },
+    {
       "id": "io-sono-l-assente-storia-incompleta-di-un-disadattato-di-successo",
       "title": "Io sono l’assente – storia incompleta di un disadattato di successo",
       "originalTitle": "IO SONO L’ASSENTE – Storia incompleta di un disadattato di successo",
@@ -1374,75 +1365,6 @@
           "cinemaId": "alfieri",
           "date": "2026-12-31",
           "time": "21:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        }
-      ]
-    },
-    {
-      "id": "kiki-consegne-a-domicilio",
-      "title": "Kiki – Consegne a domicilio",
-      "originalTitle": "魔女の宅急便",
-      "director": "Hayao Miyazaki",
-      "year": 1989,
-      "duration": 99,
-      "country": "Japan",
-      "imdbRating": "7.8",
-      "rottenTomatoes": null,
-      "synopsis": "Nella parabola della streghetta dagli umili abiti rivive il consueto viaggio iniziatico di Miyazaki, spesso condotto tra i cieli (in precedenza ne Il castello nel cielo, mentre Porco rosso innalzerà ai massimi livelli il feeling eroico con l'aria) e spesso con una ragazzina come protagonista. Kiki raggiunge la fatidica età di passaggio, quella dei quattordici anni, per abbandonare la dimora natia e scoprire la vecchia Europa, ancora una volta coacervo ideale di stilemi miyazakiani. Modellata su Stoccolma e Lisbona, la città in cui Kiki approda a cavallo della sua scopa volante è il luogo dello smarrimento e dell'emancipazione, in cui l'eroina è da un lato costretta ben presto a una necessaria e dura introspezione, ma può anche sentirsi accettata nonostante la sua diversità; il luogo in cui, attraverso il duro lavoro, conquistare la propria matura autonomia.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "alfieri-kiki-consegne-a-domicilio-2027-01-03-1100",
-          "cinemaId": "alfieri",
-          "date": "2027-01-03",
-          "time": "11:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        }
-      ]
-    },
-    {
-      "id": "il-canto-segreto",
-      "title": "Il canto segreto",
-      "originalTitle": "Il canto segreto",
-      "director": "Regia non specificata",
-      "year": 2026,
-      "duration": 110,
-      "country": "Internazionale",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "alfieri-il-canto-segreto-2027-01-06-1100",
-          "cinemaId": "alfieri",
-          "date": "2027-01-06",
-          "time": "11:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        }
-      ]
-    },
-    {
-      "id": "il-bene-comune",
-      "title": "Il bene comune",
-      "originalTitle": "Il Bene Comune",
-      "director": "Rocco Papaleo",
-      "year": 2026,
-      "duration": 102,
-      "country": "Italy",
-      "imdbRating": "6.7",
-      "rottenTomatoes": null,
-      "synopsis": "Una guida turistica e un’attrice di “insuccesso” accompagnano quattro detenute sul massiccio del Pollino, alla ricerca del secolare Pino Loricato, simbolo di resilienza. Il cammino diventa presto un viaggio di trasformazione, fatto di incontri e cambiamenti, scandito da una musica che prende forma passo dopo passo, fino a diventare una voce collettiva capace di tenere insieme corpi, emozioni e storie diverse. In una natura dura e bellissima, attraversata da una solidarietà inattesa, emergono frammenti di vite complesse, ferite ancora aperte e il bisogno profondo di essere viste e ascoltate. Parlare, cantare, dare un nome a ciò che si è vissuto diventa un modo per sciogliere tensioni e ritrovare un senso di appartenenza, almeno finché un evento improvviso non rimette tutto in discussione. Perché, a volte, raccontarsi è già un primo passo verso qualcosa di più grande.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "alfieri-il-bene-comune-2027-02-10-1730",
-          "cinemaId": "alfieri",
-          "date": "2027-02-10",
-          "time": "17:30",
           "version": "Italiano",
           "ticketUrl": "https://www.spazioalfieri.it/"
         }

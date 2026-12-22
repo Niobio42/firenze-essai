@@ -1630,5 +1630,53 @@
     "rottenTomatoes": null,
     "synopsis": "Due persone entrano in sintonia dopo aver condiviso la drammatica esperienza di aver commesso un omicidio. Tra loro nasce un legame inaspettato, nato dal peso comune di un segreto oscuro e imperdonabile.",
     "awards": null
+  },
+  "taxi driver": {
+    "title": "Taxi Driver",
+    "originalTitle": "Taxi Driver",
+    "director": "Martin Scorsese",
+    "year": 1976,
+    "duration": 113,
+    "country": "United States",
+    "imdbRating": "8.2",
+    "rottenTomatoes": "89%",
+    "synopsis": "New York: Travis Bickle, veterano del Vietnam in congedo, soffre d'insonnia e decide di impegnare le proprie notti facendo il tassista. Completamente disadattato ma idealista alla ricerca di uno scopo, l'uomo si invaghirà di una ragazza e le chiederà di uscire. Quando le cose tra i due andranno storte, Travis, definitivamente disilluso riguardo la società, si chiuderà in se stesso. Comincerà così per il tassista una claustrofobica discesa nel baratro della solitudine, in bilico sui margini della sanità mentale.",
+    "awards": "Nominated for 4 Oscars"
+  },
+  "pagemaster – l’avventura meravigliosa": {
+    "title": "Pagemaster – L’avventura meravigliosa",
+    "originalTitle": "The Pagemaster",
+    "director": "Pixote Hunt, Joe Johnston",
+    "year": 1994,
+    "duration": 75,
+    "country": "United States",
+    "imdbRating": "6.2",
+    "rottenTomatoes": "20%",
+    "synopsis": "Richard Tyler è un bambino cervellone di 10 anni, con la fobia di ogni cosa. I suoi genitori esasperati hanno provato di tutto per incoraggiare il figlio, che però affronta le cose reali della vita solo con statistiche e calcoli matematici. Un giorno il padre, che gli sta costruendo una casa sull'albero, lo manda in bici a comprare un pacchetto di chiodi dal ferramenta. Durante il tragitto però, scoppia un violento temporale e Richard è costretto a rifugiarsi, dopo che la sua bicicletta ha urtato per la pioggia contro una statua monumentale, in una biblioteca.",
+    "awards": null
+  },
+  "the brightness": {
+    "title": "The Brightness",
+    "originalTitle": "The Brightness",
+    "director": "Freya Silas Finch",
+    "year": 2025,
+    "duration": 13,
+    "country": "New Zealand",
+    "imdbRating": null,
+    "rottenTomatoes": null,
+    "synopsis": "Quando un gruppo di adolescenti si riunisce per commemorare la scomparsa di un amico, il ritardatario Jed è costretto ad affrontare il suo dolore irrisolto, prima che il suo comportamento erratico rovini la sacra serata e spezzi i pochi legami che gli sono rimasti.",
+    "awards": null
+  },
+  "bright star": {
+    "title": "Bright Star",
+    "originalTitle": "Bright Star",
+    "director": "Jane Campion",
+    "year": 2009,
+    "duration": 120,
+    "country": "Australia / United Kingdom",
+    "imdbRating": "6.9",
+    "rottenTomatoes": "82%",
+    "synopsis": "1818. Il ventitreenne John Keats e la sua vicina di casa Fanny Brawne si conoscono, grazie all'interesse della ragazza per le sue poesie, si frequentano, si scrivono, si fidanzano, nonostante le condizioni economiche disperate del poeta. Minato dalla tubercolosi, Keats si vede costretto a partire per l'Italia, dove il clima è migliore e dove troverà la morte, nel febbraio del 1821.",
+    "awards": "Nominated for 1 Oscar"
   }
 }

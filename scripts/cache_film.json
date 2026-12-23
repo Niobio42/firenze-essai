@@ -1678,5 +1678,89 @@
     "rottenTomatoes": "82%",
     "synopsis": "1818. Il ventitreenne John Keats e la sua vicina di casa Fanny Brawne si conoscono, grazie all'interesse della ragazza per le sue poesie, si frequentano, si scrivono, si fidanzano, nonostante le condizioni economiche disperate del poeta. Minato dalla tubercolosi, Keats si vede costretto a partire per l'Italia, dove il clima è migliore e dove troverà la morte, nel febbraio del 1821.",
     "awards": "Nominated for 1 Oscar"
+  },
+  "l’invasione degli ultracorpi": {
+    "title": "L’invasione degli ultracorpi",
+    "originalTitle": "Invasion of the Body Snatchers",
+    "director": "Don Siegel",
+    "year": 1956,
+    "duration": 80,
+    "country": "United States",
+    "imdbRating": "7.7",
+    "rottenTomatoes": "96%",
+    "synopsis": "Il dottor Miles Bennel è ricoverato in ospedale in stato confusionale. Racconta al dottor Hill che la città di Santa Mira è invasa da esseri spaziali in grado di copiare perfettamente gli abitanti e di prenderne il posto durante il sonno...",
+    "awards": null
+  },
+  "the debut – la grande occasione": {
+    "title": "The debut – La grande occasione",
+    "originalTitle": "The Debut",
+    "director": "Jesse Eisenberg",
+    "year": 2026,
+    "duration": 105,
+    "country": "United States",
+    "imdbRating": null,
+    "rottenTomatoes": null,
+    "synopsis": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale. Spinta da un regista deciso a far emergere il suo talento, Mona scoprirà una passione inaspettata per la recitazione, trasformandosi in un'attrice determinata a difendere il proprio ruolo e la propria visione artistica.",
+    "awards": null
+  },
+  "io sono l’assente": {
+    "title": "Io sono l’assente",
+    "originalTitle": "IO SONO L’ASSENTE – Storia incompleta di un disadattato di successo",
+    "director": "Adamo Antonacci",
+    "year": 2026,
+    "duration": 79,
+    "country": "Italy",
+    "imdbRating": null,
+    "rottenTomatoes": null,
+    "synopsis": "Viaggio intimo nell’universo umano, poetico e artistico di Alessandro Benvenuti, autore inafferrabile che ha attraversato teatro, cinema, televisione e musica portando avanti una ricerca espressiva e creativa dalla marcata cifra personale. Composto per assonanze e giustapposizioni in un dialogo continuo tra passato, presente e futuro, il film è un mosaico di immagini, ricordi e cortocircuiti. Dall’infanzia trascorsa tra San Francesco e Pontassieve agli esordi nel cabaret fiorentino dei primi anni Settanta; dalla nascita dei Giancattivi al successo condiviso con Athina Cenci e Francesco Nuti, fino alla dolorosa separazione del trio. Un percorso fatto di cadute e rinascite che trova il suo apice nel successo di Benvenuti in casa Gori ma non dimentica il raffinato frangente del Benvenuti cantautore.",
+    "awards": null
+  },
+  "you can see everything": {
+    "title": "You can see everything",
+    "originalTitle": "You Can See Everything",
+    "director": "Nathan Fielder, Lance Oppenheim",
+    "year": 2026,
+    "duration": 175,
+    "country": "United States",
+    "imdbRating": "7.9",
+    "rottenTomatoes": "97%",
+    "synopsis": "Trentaquattro giorni prima di entrare in prigione, Elizabeth Holmes, la controversa fondatrice di una società della Silicon Valley, invita una troupe cinematografica scettica a documentare ogni suo passo. Quello che inizia come un ritratto intimo di una figura enigmatica condannata per frode si trasforma in un sorprendente viaggio di tre anni negli abissi di una realtà sempre più inquietante e difficile da decifrare.",
+    "awards": null
+  },
+  "salute!": {
+    "title": "SALUTE!",
+    "originalTitle": "Salute!",
+    "director": "Riccardo Milani",
+    "year": 2026,
+    "duration": 97,
+    "country": "Italy",
+    "imdbRating": null,
+    "rottenTomatoes": null,
+    "synopsis": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne. Una regione che forse non esiste dove si trova l’ospedale più pazzo e umano del mondo. Il Sant’Onofrio Martire non è solo un policlinico ma un microcosmo coloratissimo popolato da infermieri che ballano lo Joropo, pazienti che fanno i medici, corsie dove si mangiano cotolette e pallotte cacio e ova.",
+    "awards": null
+  },
+  "bentornati al sud": {
+    "title": "BENTORNATI AL SUD",
+    "originalTitle": "Bentornati al Sud",
+    "director": "Luca Miniero",
+    "year": 2026,
+    "duration": 105,
+    "country": "Italy",
+    "imdbRating": null,
+    "rottenTomatoes": null,
+    "synopsis": "Alberto Colombo (Claudio Bisio), ora in pensione, torna a Castellabate per aiutare l'amico Mattia Volpe (Alessandro Siani) ad aprire un B&B in un vecchio edificio storico, sfidando un gruppo di agguerriti investitori svedesi.",
+    "awards": null
+  },
+  "jumanji: open world": {
+    "title": "JUMANJI: OPEN WORLD",
+    "originalTitle": "Jumanji: Open World",
+    "director": "Jake Kasdan",
+    "year": 2026,
+    "duration": 121,
+    "country": "United States",
+    "imdbRating": null,
+    "rottenTomatoes": null,
+    "synopsis": "I nostri eroi sono già riusciti a fuggire dalle giungle in continua evoluzione di Jumanji, ma questa volta il gioco arriva direttamente a casa loro, quando Jumanji evade dalla console e scatena il suo caos nel nostro mondo.",
+    "awards": null
   }
 }

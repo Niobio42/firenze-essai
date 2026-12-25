@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T13:14:49.432918+01:00",
+  "lastUpdated": "2026-12-25T13:04:17.755850+01:00",
   "cinemas": [
     {
       "id": "astra",
@@ -46,84 +46,53 @@
   ],
   "movies": [
     {
-      "id": "succeder-questa-notte",
-      "title": "SUCCEDERÀ QUESTA NOTTE",
-      "originalTitle": "Succederà questa notte",
-      "director": "Nanni Moretti",
-      "year": 2026,
-      "duration": 103,
-      "country": "Italy / Spain",
+      "id": "mary-anning",
+      "title": "Mary Anning",
+      "originalTitle": "Mary Anning, chasseuse de fossiles",
+      "director": "Marcel Barelli",
+      "year": 2025,
+      "duration": 70,
+      "country": "Switzerland / Belgium",
       "imdbRating": null,
       "rottenTomatoes": null,
-      "synopsis": "A Oslo, Thea e Matteo attendono la nascita del loro bambino. Nel frattempo, a Mumbai, Carlo chiede a Greta di sposarlo in pubblico. Sette anni dopo, a Roma, Matteo sta giocando a tennis quando Greta si presenta per una partita, vestita da sposa. Per lui è amore a prima vista, ma lei si è appena sposata. La vita continua e Matteo non riesce a dimenticare Greta. Sette anni dopo, si incontrano di nuovo per caso. Entrambi sono sposati e hanno figli con altre persone. L'amore li fa sempre incontrare nel momento sbagliato. Liberamente ispirato alla raccolta di racconti \"Legami\" di Eshkol Nevo.",
+      "synopsis": "A 12 anni, Mary è un’adolescente determinata e curiosa, trascorre le sue giornate intenta a esplorare la costa alla ricerca di fossili, quelle strane pietre provenienti da un’altra epoca. È convinta che se riuscirà a svelare il segreto di un misterioso schizzo lasciatole in eredità dal padre, potrà salvare la sua famiglia dalla povertà. Quello che scoprirà renderà Mary la prima paleontologa dell’era moderna.",
       "awards": null,
       "showtimes": [
         {
-          "id": "grotta-succeder-questa-notte-2026-12-24-1515",
-          "cinemaId": "grotta",
-          "date": "2026-12-24",
+          "id": "alfieri-mary-anning-2026-12-25-1515",
+          "cinemaId": "alfieri",
+          "date": "2026-12-25",
           "time": "15:15",
           "version": "Italiano",
-          "ticketUrl": "https://www.grotta.it/programmazione/"
+          "ticketUrl": "https://www.spazioalfieri.it/"
         },
         {
-          "id": "fiorella-succeder-questa-notte-2026-12-24-1530",
-          "cinemaId": "fiorella",
-          "date": "2026-12-24",
-          "time": "15:30",
+          "id": "alfieri-mary-anning-2026-12-27-1500",
+          "cinemaId": "alfieri",
+          "date": "2026-12-27",
+          "time": "15:00",
           "version": "Italiano",
-          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/96515/f28a221f-415b-452d-934a-c3d55952535e#theater-init"
-        },
-        {
-          "id": "fiorella-succeder-questa-notte-2026-12-24-1730",
-          "cinemaId": "fiorella",
-          "date": "2026-12-24",
-          "time": "17:30",
-          "version": "Italiano",
-          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/96515/8cbca58c-31c4-4ea7-bac7-c98d4ca02454#theater-init"
+          "ticketUrl": "https://www.spazioalfieri.it/"
         }
       ]
     },
     {
-      "id": "avengers-doomsday-infinity-vision",
-      "title": "AVENGERS: DOOMSDAY INFINITY VISION",
-      "originalTitle": "AVENGERS: DOOMSDAY INFINITY VISION",
-      "director": "Regia non specificata",
+      "id": "bentornati-al-sud",
+      "title": "BENTORNATI AL SUD",
+      "originalTitle": "Bentornati al Sud",
+      "director": "Luca Miniero",
       "year": 2026,
-      "duration": 110,
-      "country": "Internazionale",
+      "duration": 105,
+      "country": "Italy",
       "imdbRating": null,
       "rottenTomatoes": null,
-      "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
+      "synopsis": "Alberto Colombo (Claudio Bisio), ora in pensione, torna a Castellabate per aiutare l'amico Mattia Volpe (Alessandro Siani) ad aprire un B&B in un vecchio edificio storico, sfidando un gruppo di agguerriti investitori svedesi.",
       "awards": null,
       "showtimes": [
         {
-          "id": "grotta-avengers-doomsday-infinity-vision-2026-12-24-1515",
+          "id": "grotta-bentornati-al-sud-2026-12-25-1515",
           "cinemaId": "grotta",
-          "date": "2026-12-24",
-          "time": "15:15",
-          "version": "Italiano",
-          "ticketUrl": "https://www.grotta.it/programmazione/"
-        }
-      ]
-    },
-    {
-      "id": "dune-parte-tre",
-      "title": "DUNE - PARTE TRE",
-      "originalTitle": "Dune: Part Three",
-      "director": "Denis Villeneuve",
-      "year": 2026,
-      "duration": 150,
-      "country": "United States / United Arab Emirates",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "grotta-dune-parte-tre-2026-12-24-1515",
-          "cinemaId": "grotta",
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "time": "15:15",
           "version": "Italiano",
           "ticketUrl": "https://www.grotta.it/programmazione/"
@@ -144,28 +113,137 @@
       "awards": null,
       "showtimes": [
         {
-          "id": "fiorella-nella-gioia-e-nel-dolore-2026-12-24-1530",
+          "id": "fiorella-nella-gioia-e-nel-dolore-2026-12-25-1530",
           "cinemaId": "fiorella",
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "time": "15:30",
           "version": "Italiano",
-          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/100970/0b45f809-b600-4ece-9912-6bbe3dde6e98#theater-init"
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/100970/23a9d6f6-189b-4067-9d45-cd074548f587#theater-init"
         },
         {
-          "id": "grotta-nella-gioia-e-nel-dolore-2026-12-24-1545",
+          "id": "grotta-nella-gioia-e-nel-dolore-2026-12-25-1545",
           "cinemaId": "grotta",
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "time": "15:45",
           "version": "Italiano",
           "ticketUrl": "https://www.grotta.it/programmazione/"
         },
         {
-          "id": "fiorella-nella-gioia-e-nel-dolore-2026-12-24-1800",
+          "id": "fiorella-nella-gioia-e-nel-dolore-2026-12-25-1800",
           "cinemaId": "fiorella",
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "time": "18:00",
           "version": "Italiano",
-          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/100970/f93671c8-d1df-4447-8b5f-f3eaf3eaf6a6#theater-init"
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/100970/6ac1a6b2-e1b6-4482-b40b-163043ffb5f0#theater-init"
+        },
+        {
+          "id": "fiorella-nella-gioia-e-nel-dolore-2026-12-25-2030",
+          "cinemaId": "fiorella",
+          "date": "2026-12-25",
+          "time": "20:30",
+          "version": "Italiano",
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/100970/73861ac8-4473-4092-b7e9-c015199d38ac#theater-init"
+        },
+        {
+          "id": "fiorella-nella-gioia-e-nel-dolore-2026-12-25-2130",
+          "cinemaId": "fiorella",
+          "date": "2026-12-25",
+          "time": "21:30",
+          "version": "Italiano",
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/100970/3df6e1bb-9ecf-431a-8ff3-4550fdc11b84#theater-init"
+        }
+      ]
+    },
+    {
+      "id": "succeder-questa-notte",
+      "title": "SUCCEDERÀ QUESTA NOTTE",
+      "originalTitle": "Succederà questa notte",
+      "director": "Nanni Moretti",
+      "year": 2026,
+      "duration": 103,
+      "country": "Italy / Spain",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "A Oslo, Thea e Matteo attendono la nascita del loro bambino. Nel frattempo, a Mumbai, Carlo chiede a Greta di sposarlo in pubblico. Sette anni dopo, a Roma, Matteo sta giocando a tennis quando Greta si presenta per una partita, vestita da sposa. Per lui è amore a prima vista, ma lei si è appena sposata. La vita continua e Matteo non riesce a dimenticare Greta. Sette anni dopo, si incontrano di nuovo per caso. Entrambi sono sposati e hanno figli con altre persone. L'amore li fa sempre incontrare nel momento sbagliato. Liberamente ispirato alla raccolta di racconti \"Legami\" di Eshkol Nevo.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "fiorella-succeder-questa-notte-2026-12-25-1530",
+          "cinemaId": "fiorella",
+          "date": "2026-12-25",
+          "time": "15:30",
+          "version": "Italiano",
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/96515/568828f8-59a3-4b4f-9503-0033f9b6ccf2#theater-init"
+        },
+        {
+          "id": "fiorella-succeder-questa-notte-2026-12-25-1730",
+          "cinemaId": "fiorella",
+          "date": "2026-12-25",
+          "time": "17:30",
+          "version": "Italiano",
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/96515/9485448b-1615-495f-b8af-2d8355d66773#theater-init"
+        },
+        {
+          "id": "fiorella-succeder-questa-notte-2026-12-25-1930",
+          "cinemaId": "fiorella",
+          "date": "2026-12-25",
+          "time": "19:30",
+          "version": "Italiano",
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/96515/013bd2b6-b194-493c-86cd-633d6d0abc5d#theater-init"
+        },
+        {
+          "id": "fiorella-succeder-questa-notte-2026-12-25-2115",
+          "cinemaId": "fiorella",
+          "date": "2026-12-25",
+          "time": "21:15",
+          "version": "Italiano",
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/96515/7ea1ee4d-659d-4cf6-8b69-b11e149aed2e#theater-init"
+        }
+      ]
+    },
+    {
+      "id": "dune-parte-tre",
+      "title": "DUNE - PARTE TRE",
+      "originalTitle": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "year": 2026,
+      "duration": 150,
+      "country": "United States / United Arab Emirates",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "grotta-dune-parte-tre-2026-12-25-1530",
+          "cinemaId": "grotta",
+          "date": "2026-12-25",
+          "time": "15:30",
+          "version": "Italiano",
+          "ticketUrl": "https://www.grotta.it/programmazione/"
+        }
+      ]
+    },
+    {
+      "id": "jumanji-open-world",
+      "title": "JUMANJI: OPEN WORLD",
+      "originalTitle": "Jumanji: Open World",
+      "director": "Jake Kasdan",
+      "year": 2026,
+      "duration": 121,
+      "country": "United States",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "I nostri eroi sono già riusciti a fuggire dalle giungle in continua evoluzione di Jumanji, ma questa volta il gioco arriva direttamente a casa loro, quando Jumanji evade dalla console e scatena il suo caos nel nostro mondo.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "grotta-jumanji-open-world-2026-12-25-1530",
+          "cinemaId": "grotta",
+          "date": "2026-12-25",
+          "time": "15:30",
+          "version": "Italiano",
+          "ticketUrl": "https://www.grotta.it/programmazione/"
         }
       ]
     },
@@ -183,20 +261,12 @@
       "awards": null,
       "showtimes": [
         {
-          "id": "fiorella-fjord-2026-12-24-1600",
+          "id": "fiorella-fjord-2026-12-25-1615",
           "cinemaId": "fiorella",
-          "date": "2026-12-24",
-          "time": "16:00",
+          "date": "2026-12-25",
+          "time": "16:15",
           "version": "Italiano",
-          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/94502/b387435f-ddd4-4c5d-9cbd-ceea5d0e51a3#theater-init"
-        },
-        {
-          "id": "alfieri-fjord-2026-12-24-1830",
-          "cinemaId": "alfieri",
-          "date": "2026-12-24",
-          "time": "18:30",
-          "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
+          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/94502/868f439a-4817-40e5-adf1-c2d98d8b234b#theater-init"
         },
         {
           "id": "alfieri-fjord-2026-12-25-1845",
@@ -225,125 +295,55 @@
       ]
     },
     {
-      "id": "club-kid",
-      "title": "Club kid",
-      "originalTitle": "Club Kid",
-      "director": "Jordan Firstman",
+      "id": "il-caso-marie-claire",
+      "title": "Il caso Marie Claire",
+      "originalTitle": "L’Affaire Marie-Claire",
+      "director": "Lauriane Escaffre, Yvo Muller",
       "year": 2026,
-      "duration": 122,
-      "country": "United States",
-      "imdbRating": "8.1",
-      "rottenTomatoes": null,
-      "synopsis": "Diretto da Jordan Firstman",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "alfieri-club-kid-2026-12-24-1615",
-          "cinemaId": "alfieri",
-          "date": "2026-12-24",
-          "time": "16:15",
-          "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        },
-        {
-          "id": "alfieri-club-kid-2026-12-25-2115",
-          "cinemaId": "alfieri",
-          "date": "2026-12-25",
-          "time": "21:15",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        },
-        {
-          "id": "alfieri-club-kid-2026-12-26-1900",
-          "cinemaId": "alfieri",
-          "date": "2026-12-26",
-          "time": "19:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        },
-        {
-          "id": "alfieri-club-kid-2026-12-27-1900",
-          "cinemaId": "alfieri",
-          "date": "2026-12-27",
-          "time": "19:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        },
-        {
-          "id": "alfieri-club-kid-2026-12-28-2115",
-          "cinemaId": "alfieri",
-          "date": "2026-12-28",
-          "time": "21:15",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        },
-        {
-          "id": "alfieri-club-kid-2026-12-29-1500",
-          "cinemaId": "alfieri",
-          "date": "2026-12-29",
-          "time": "15:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        }
-      ]
-    },
-    {
-      "id": "pesciolino-e-superverme",
-      "title": "Pesciolino e Superverme",
-      "originalTitle": "Pesciolino e Superverme",
-      "director": "Regia non specificata",
-      "year": 2026,
-      "duration": 110,
-      "country": "Internazionale",
+      "duration": 102,
+      "country": "France",
       "imdbRating": null,
       "rottenTomatoes": null,
-      "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
+      "synopsis": "Bobigny, 1972. Michelle Chevalier, madre single di tre ragazze, e sua figlia sedicenne Marie-Claire vengono accusate a causa dell'aborto compiuto dalla minorenne. A denunciarle è stato proprio il ragazzo che aveva violentato e messa incinta Marie-Claire, e con loro sono accusate anche la donna che ha procurato l'aborto e la collega di Michelle che aveva trovato il contatto. Nessuno vuole difenderle tranne Gisèle Halimi, un'avvocatessa di origine tunisina vicina ai movimenti femministi e amica della scrittrice e filosofa Simone de Beauvoir.",
       "awards": null,
       "showtimes": [
         {
-          "id": "astra-pesciolino-e-superverme-2026-12-24-1630",
+          "id": "astra-il-caso-marie-claire-2026-12-25-1630",
           "cinemaId": "astra",
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "time": "16:30",
           "version": "Italiano",
           "ticketUrl": "https://www.liveticket.it/astrafirenze"
         },
         {
-          "id": "astra-pesciolino-e-superverme-2026-12-30-1740",
+          "id": "astra-il-caso-marie-claire-2026-12-26-2040",
           "cinemaId": "astra",
-          "date": "2026-12-30",
-          "time": "17:40",
-          "version": "Italiano",
+          "date": "2026-12-26",
+          "time": "20:40",
+          "version": "V.O. Sott. Ita",
           "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        }
-      ]
-    },
-    {
-      "id": "dov-la-fiesta",
-      "title": "Dov’è la Fiesta?",
-      "originalTitle": "Dov’è la fiesta?",
-      "director": "Niccolò Gentili",
-      "year": 2026,
-      "duration": 102,
-      "country": "Italy",
-      "imdbRating": "6.3",
-      "rottenTomatoes": null,
-      "synopsis": "A pochi giorni da Capodanno, Roma è un caos di traffico, regali, cene e aspettative. Leo e Irene si frequentano da tre mesi e non hanno ancora trovato il coraggio di rispondere alla domanda che incombe su ogni nuova relazione: “Allora, cosa siamo?”. La sera in cui decidono finalmente di affrontarla, l’auto nuova di Leo viene rubata sotto casa di Irene. Da quel momento, la loro storia viene travolta da una settimana assurda di commissariati, assicurazioni, uffici ACI, guardie giurate, ladri, coinquilini, genitori e suore. Convinti di vivere una commedia romantica, i due si ritrovano invece a combattere contro burocrazia, pregiudizi e un mondo di adulti frustrati che sembra fare di tutto per ostacolarli. Ma proprio attraversando questo labirinto di ostacoli, Leo e Irene potrebbero trovare qualcosa di più importante dell’auto scomparsa: una direzione comune e il coraggio di scegliere il proprio futuro insieme.",
-      "awards": null,
-      "showtimes": [
+        },
         {
-          "id": "astra-dov-la-fiesta-2026-12-24-1745",
+          "id": "astra-il-caso-marie-claire-2026-12-27-1300",
           "cinemaId": "astra",
-          "date": "2026-12-24",
-          "time": "17:45",
+          "date": "2026-12-27",
+          "time": "13:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        },
+        {
+          "id": "astra-il-caso-marie-claire-2026-12-27-1915",
+          "cinemaId": "astra",
+          "date": "2026-12-27",
+          "time": "19:15",
           "version": "Italiano",
           "ticketUrl": "https://www.liveticket.it/astrafirenze"
         },
         {
-          "id": "astra-dov-la-fiesta-2026-12-28-1615",
+          "id": "astra-il-caso-marie-claire-2027-01-01-1530",
           "cinemaId": "astra",
-          "date": "2026-12-28",
-          "time": "16:15",
+          "date": "2027-01-01",
+          "time": "15:30",
           "version": "Italiano",
           "ticketUrl": "https://www.liveticket.it/astrafirenze"
         }
@@ -363,28 +363,28 @@
       "awards": null,
       "showtimes": [
         {
-          "id": "fiorella-wild-horse-nine-2026-12-24-1845",
-          "cinemaId": "fiorella",
-          "date": "2026-12-24",
-          "time": "18:45",
-          "version": "Italiano",
-          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/86681/b975dd24-96bf-4019-82af-bbc845242359#theater-init"
-        },
-        {
-          "id": "alfieri-wild-horse-nine-2026-12-24-2115",
-          "cinemaId": "alfieri",
-          "date": "2026-12-24",
-          "time": "21:15",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        },
-        {
           "id": "alfieri-wild-horse-nine-2026-12-25-1645",
           "cinemaId": "alfieri",
           "date": "2026-12-25",
           "time": "16:45",
           "version": "Italiano",
           "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "compagnia-wild-horse-nine-2026-12-25-1900",
+          "cinemaId": "compagnia",
+          "date": "2026-12-25",
+          "time": "19:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        },
+        {
+          "id": "fiorella-wild-horse-nine-2026-12-25-1900",
+          "cinemaId": "fiorella",
+          "date": "2026-12-25",
+          "time": "19:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.cinemap.it/firenze/cinema/fiorella-atelier-firenze"
         },
         {
           "id": "alfieri-wild-horse-nine-2026-12-26-2115",
@@ -429,6 +429,170 @@
       ]
     },
     {
+      "id": "la-storia-infinita",
+      "title": "La storia infinita",
+      "originalTitle": "Die unendliche Geschichte",
+      "director": "Wolfgang Petersen",
+      "year": 1984,
+      "duration": 102,
+      "country": "Germany",
+      "imdbRating": "7.3",
+      "rottenTomatoes": "83%",
+      "synopsis": "Il piccolo Bastian che ha da poco perso la mamma, si rifugia nella soffitta della scuola a leggere un vecchio libro che si rivela magico; così Bastian “entra” nella storia e combatte contro il Nulla per difendere il mondo di Fantasia con l'aiuto di un drago volante e di un fanciullo guerriero. Suggestiva superproduzione tedesca, girata però in inglese, che all'epoca ottenne un grande successo grazie alla fiabesca vicenda del romanzo di Michael Ende (debitamente semplificata) e alla colonna sonora di Giorgio Moroder. Appassionante e non stucchevole.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "compagnia-la-storia-infinita-2026-12-25-1700",
+          "cinemaId": "compagnia",
+          "date": "2026-12-25",
+          "time": "17:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "salute",
+      "title": "SALUTE!",
+      "originalTitle": "Salute!",
+      "director": "Riccardo Milani",
+      "year": 2026,
+      "duration": 97,
+      "country": "Italy",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne. Una regione che forse non esiste dove si trova l’ospedale più pazzo e umano del mondo. Il Sant’Onofrio Martire non è solo un policlinico ma un microcosmo coloratissimo popolato da infermieri che ballano lo Joropo, pazienti che fanno i medici, corsie dove si mangiano cotolette e pallotte cacio e ova.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "grotta-salute-2026-12-25-1715",
+          "cinemaId": "grotta",
+          "date": "2026-12-25",
+          "time": "17:15",
+          "version": "Italiano",
+          "ticketUrl": "https://www.grotta.it/programmazione/"
+        }
+      ]
+    },
+    {
+      "id": "la-ballata-del-re-delle-api",
+      "title": "La ballata del re delle api",
+      "originalTitle": "The Rivals of Amziah King",
+      "director": "Andrew Patterson",
+      "year": 2026,
+      "duration": 131,
+      "country": "United Kingdom / United States",
+      "imdbRating": "7.3",
+      "rottenTomatoes": null,
+      "synopsis": "Nel cuore delle zone più remote dell'Oklahoma rurale, il carismatico e talentuoso musicista Amziah King guida una strampalata band di bluegrass e gestisce la principale azienda produttrice di miele della zona. Quando la figlia adottiva, con cui non ha più rapporti da tempo, fa ritorno inaspettatamente, Amziah coglie al volo l'occasione per riallacciare i rapporti e creare un'attività di famiglia. Ma il mercato del miele è spietato e i rivali di Amziah minacciano di distruggere tutto ciò che ha costruito.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "castello-la-ballata-del-re-delle-api-2026-12-25-1730",
+          "cinemaId": "castello",
+          "date": "2026-12-25",
+          "time": "17:30",
+          "version": "Italiano",
+          "ticketUrl": "https://www.cinemacastello.it/"
+        },
+        {
+          "id": "castello-la-ballata-del-re-delle-api-2026-12-25-2115",
+          "cinemaId": "castello",
+          "date": "2026-12-25",
+          "time": "21:15",
+          "version": "Italiano",
+          "ticketUrl": "https://www.cinemacastello.it/"
+        },
+        {
+          "id": "castello-la-ballata-del-re-delle-api-2026-12-26-1730",
+          "cinemaId": "castello",
+          "date": "2026-12-26",
+          "time": "17:30",
+          "version": "Italiano",
+          "ticketUrl": "https://www.cinemacastello.it/"
+        },
+        {
+          "id": "castello-la-ballata-del-re-delle-api-2026-12-26-2115",
+          "cinemaId": "castello",
+          "date": "2026-12-26",
+          "time": "21:15",
+          "version": "Italiano",
+          "ticketUrl": "https://www.cinemacastello.it/"
+        },
+        {
+          "id": "castello-la-ballata-del-re-delle-api-2026-12-27-1730",
+          "cinemaId": "castello",
+          "date": "2026-12-27",
+          "time": "17:30",
+          "version": "Italiano",
+          "ticketUrl": "https://www.cinemacastello.it/"
+        },
+        {
+          "id": "castello-la-ballata-del-re-delle-api-2026-12-27-2115",
+          "cinemaId": "castello",
+          "date": "2026-12-27",
+          "time": "21:15",
+          "version": "Italiano",
+          "ticketUrl": "https://www.cinemacastello.it/"
+        },
+        {
+          "id": "castello-la-ballata-del-re-delle-api-2026-12-28-1730",
+          "cinemaId": "castello",
+          "date": "2026-12-28",
+          "time": "17:30",
+          "version": "Italiano",
+          "ticketUrl": "https://www.cinemacastello.it/"
+        },
+        {
+          "id": "castello-la-ballata-del-re-delle-api-2026-12-28-2115",
+          "cinemaId": "castello",
+          "date": "2026-12-28",
+          "time": "21:15",
+          "version": "Italiano",
+          "ticketUrl": "https://www.cinemacastello.it/"
+        },
+        {
+          "id": "castello-la-ballata-del-re-delle-api-2026-12-29-1730",
+          "cinemaId": "castello",
+          "date": "2026-12-29",
+          "time": "17:30",
+          "version": "Italiano",
+          "ticketUrl": "https://www.cinemacastello.it/"
+        },
+        {
+          "id": "castello-la-ballata-del-re-delle-api-2026-12-29-2115",
+          "cinemaId": "castello",
+          "date": "2026-12-29",
+          "time": "21:15",
+          "version": "Italiano",
+          "ticketUrl": "https://www.cinemacastello.it/"
+        }
+      ]
+    },
+    {
+      "id": "avengers-doomsday",
+      "title": "AVENGERS: DOOMSDAY",
+      "originalTitle": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "year": 2026,
+      "duration": 151,
+      "country": "United States",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "Gli universi collidono e la Saga del Multiverso dà inizio al suo capitolo finale in Avengers: Doomsday dei Marvel Studios. Amati eroi di tre universi distinti saranno messi su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi cosa abbiano mai incontrato. Questo epico film getterà le basi per il futuro del Marvel Cinematic Universe.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "grotta-avengers-doomsday-2026-12-25-1815",
+          "cinemaId": "grotta",
+          "date": "2026-12-25",
+          "time": "18:15",
+          "version": "Italiano",
+          "ticketUrl": "https://www.grotta.it/programmazione/"
+        }
+      ]
+    },
+    {
       "id": "i-swear-pi-forte-di-me",
       "title": "I Swear – È più forte di me",
       "originalTitle": "I Swear",
@@ -441,14 +605,6 @@
       "synopsis": "A quindici anni, John Davidson riceve una diagnosi di sindrome di Tourette. Sfidando ogni difficoltà, affronta un'adolescenza complicata e il passaggio all'età adulta, trovando nella gentilezza degli altri la forza e l'ispirazione necessarie per scoprire il suo vero scopo nella vita.",
       "awards": "Won 2 BAFTA Awards",
       "showtimes": [
-        {
-          "id": "grotta-i-swear-pi-forte-di-me-2026-12-24-1915",
-          "cinemaId": "grotta",
-          "date": "2026-12-24",
-          "time": "19:15",
-          "version": "Italiano",
-          "ticketUrl": "https://www.grotta.it/programmazione/"
-        },
         {
           "id": "astra-i-swear-pi-forte-di-me-2026-12-25-1840",
           "cinemaId": "astra",
@@ -548,180 +704,80 @@
       ]
     },
     {
-      "id": "mary-anning",
-      "title": "Mary Anning",
-      "originalTitle": "Mary Anning, chasseuse de fossiles",
-      "director": "Marcel Barelli",
-      "year": 2025,
-      "duration": 70,
-      "country": "Switzerland / Belgium",
-      "imdbRating": null,
+      "id": "hannah-e-le-sue-sorelle",
+      "title": "Hannah e le sue sorelle",
+      "originalTitle": "Hannah and Her Sisters",
+      "director": "Woody Allen",
+      "year": 1986,
+      "duration": 103,
+      "country": "United States",
+      "imdbRating": "7.8",
+      "rottenTomatoes": "91%",
+      "synopsis": "Hannah, figlia maggiore di genitori che lavorano nel mondo dello spettacolo e sposa devota, madre amorevole e attrice di successo. Oltre ad essere la spina dorsale emotiva dell'intera famiglia, Hannah rappresenta l'unico vero sostegno per Lee e Holly, sue sorelle senza aspirazioni, quasi risentite di aver maturato per lei un'autentica dipendenza.",
+      "awards": "Won 3 Oscars",
+      "showtimes": [
+        {
+          "id": "compagnia-hannah-e-le-sue-sorelle-2026-12-25-2100",
+          "cinemaId": "compagnia",
+          "date": "2026-12-25",
+          "time": "21:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "club-kid",
+      "title": "Club kid",
+      "originalTitle": "Club Kid",
+      "director": "Jordan Firstman",
+      "year": 2026,
+      "duration": 122,
+      "country": "United States",
+      "imdbRating": "8.1",
       "rottenTomatoes": null,
-      "synopsis": "A 12 anni, Mary è un’adolescente determinata e curiosa, trascorre le sue giornate intenta a esplorare la costa alla ricerca di fossili, quelle strane pietre provenienti da un’altra epoca. È convinta che se riuscirà a svelare il segreto di un misterioso schizzo lasciatole in eredità dal padre, potrà salvare la sua famiglia dalla povertà. Quello che scoprirà renderà Mary la prima paleontologa dell’era moderna.",
+      "synopsis": "Diretto da Jordan Firstman",
       "awards": null,
       "showtimes": [
         {
-          "id": "alfieri-mary-anning-2026-12-25-1515",
+          "id": "alfieri-club-kid-2026-12-25-2115",
           "cinemaId": "alfieri",
           "date": "2026-12-25",
-          "time": "15:15",
+          "time": "21:15",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "alfieri-club-kid-2026-12-26-1900",
+          "cinemaId": "alfieri",
+          "date": "2026-12-26",
+          "time": "19:00",
           "version": "Italiano",
           "ticketUrl": "https://www.spazioalfieri.it/"
         },
         {
-          "id": "alfieri-mary-anning-2026-12-27-1500",
+          "id": "alfieri-club-kid-2026-12-27-1900",
           "cinemaId": "alfieri",
           "date": "2026-12-27",
+          "time": "19:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "alfieri-club-kid-2026-12-28-2115",
+          "cinemaId": "alfieri",
+          "date": "2026-12-28",
+          "time": "21:15",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "alfieri-club-kid-2026-12-29-1500",
+          "cinemaId": "alfieri",
+          "date": "2026-12-29",
           "time": "15:00",
           "version": "Italiano",
           "ticketUrl": "https://www.spazioalfieri.it/"
-        }
-      ]
-    },
-    {
-      "id": "bentornati-al-sud",
-      "title": "BENTORNATI AL SUD",
-      "originalTitle": "Bentornati al Sud",
-      "director": "Luca Miniero",
-      "year": 2026,
-      "duration": 105,
-      "country": "Italy",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "Alberto Colombo (Claudio Bisio), ora in pensione, torna a Castellabate per aiutare l'amico Mattia Volpe (Alessandro Siani) ad aprire un B&B in un vecchio edificio storico, sfidando un gruppo di agguerriti investitori svedesi.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "grotta-bentornati-al-sud-2026-12-25-1515",
-          "cinemaId": "grotta",
-          "date": "2026-12-25",
-          "time": "15:15",
-          "version": "Italiano",
-          "ticketUrl": "https://www.grotta.it/programmazione/"
-        }
-      ]
-    },
-    {
-      "id": "jumanji-open-world",
-      "title": "JUMANJI: OPEN WORLD",
-      "originalTitle": "Jumanji: Open World",
-      "director": "Jake Kasdan",
-      "year": 2026,
-      "duration": 121,
-      "country": "United States",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "I nostri eroi sono già riusciti a fuggire dalle giungle in continua evoluzione di Jumanji, ma questa volta il gioco arriva direttamente a casa loro, quando Jumanji evade dalla console e scatena il suo caos nel nostro mondo.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "grotta-jumanji-open-world-2026-12-25-1530",
-          "cinemaId": "grotta",
-          "date": "2026-12-25",
-          "time": "15:30",
-          "version": "Italiano",
-          "ticketUrl": "https://www.grotta.it/programmazione/"
-        }
-      ]
-    },
-    {
-      "id": "il-caso-marie-claire",
-      "title": "Il caso Marie Claire",
-      "originalTitle": "L’Affaire Marie-Claire",
-      "director": "Lauriane Escaffre, Yvo Muller",
-      "year": 2026,
-      "duration": 102,
-      "country": "France",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "Bobigny, 1972. Michelle Chevalier, madre single di tre ragazze, e sua figlia sedicenne Marie-Claire vengono accusate a causa dell'aborto compiuto dalla minorenne. A denunciarle è stato proprio il ragazzo che aveva violentato e messa incinta Marie-Claire, e con loro sono accusate anche la donna che ha procurato l'aborto e la collega di Michelle che aveva trovato il contatto. Nessuno vuole difenderle tranne Gisèle Halimi, un'avvocatessa di origine tunisina vicina ai movimenti femministi e amica della scrittrice e filosofa Simone de Beauvoir.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "astra-il-caso-marie-claire-2026-12-25-1630",
-          "cinemaId": "astra",
-          "date": "2026-12-25",
-          "time": "16:30",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-il-caso-marie-claire-2026-12-26-2040",
-          "cinemaId": "astra",
-          "date": "2026-12-26",
-          "time": "20:40",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-il-caso-marie-claire-2026-12-27-1300",
-          "cinemaId": "astra",
-          "date": "2026-12-27",
-          "time": "13:00",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-il-caso-marie-claire-2026-12-27-1915",
-          "cinemaId": "astra",
-          "date": "2026-12-27",
-          "time": "19:15",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-il-caso-marie-claire-2027-01-01-1530",
-          "cinemaId": "astra",
-          "date": "2027-01-01",
-          "time": "15:30",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        }
-      ]
-    },
-    {
-      "id": "salute",
-      "title": "SALUTE!",
-      "originalTitle": "Salute!",
-      "director": "Riccardo Milani",
-      "year": 2026,
-      "duration": 97,
-      "country": "Italy",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne. Una regione che forse non esiste dove si trova l’ospedale più pazzo e umano del mondo. Il Sant’Onofrio Martire non è solo un policlinico ma un microcosmo coloratissimo popolato da infermieri che ballano lo Joropo, pazienti che fanno i medici, corsie dove si mangiano cotolette e pallotte cacio e ova.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "grotta-salute-2026-12-25-1715",
-          "cinemaId": "grotta",
-          "date": "2026-12-25",
-          "time": "17:15",
-          "version": "Italiano",
-          "ticketUrl": "https://www.grotta.it/programmazione/"
-        }
-      ]
-    },
-    {
-      "id": "avengers-doomsday",
-      "title": "AVENGERS: DOOMSDAY",
-      "originalTitle": "Avengers: Doomsday",
-      "director": "Joe Russo, Anthony Russo",
-      "year": 2026,
-      "duration": 151,
-      "country": "United States",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "Gli universi collidono e la Saga del Multiverso dà inizio al suo capitolo finale in Avengers: Doomsday dei Marvel Studios. Amati eroi di tre universi distinti saranno messi su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi cosa abbiano mai incontrato. Questo epico film getterà le basi per il futuro del Marvel Cinematic Universe.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "grotta-avengers-doomsday-2026-12-25-1815",
-          "cinemaId": "grotta",
-          "date": "2026-12-25",
-          "time": "18:15",
-          "version": "Italiano",
-          "ticketUrl": "https://www.grotta.it/programmazione/"
         }
       ]
     },
@@ -1021,6 +1077,29 @@
       ]
     },
     {
+      "id": "dov-la-fiesta",
+      "title": "Dov’è la Fiesta?",
+      "originalTitle": "Dov’è la fiesta?",
+      "director": "Niccolò Gentili",
+      "year": 2026,
+      "duration": 102,
+      "country": "Italy",
+      "imdbRating": "6.3",
+      "rottenTomatoes": null,
+      "synopsis": "A pochi giorni da Capodanno, Roma è un caos di traffico, regali, cene e aspettative. Leo e Irene si frequentano da tre mesi e non hanno ancora trovato il coraggio di rispondere alla domanda che incombe su ogni nuova relazione: “Allora, cosa siamo?”. La sera in cui decidono finalmente di affrontarla, l’auto nuova di Leo viene rubata sotto casa di Irene. Da quel momento, la loro storia viene travolta da una settimana assurda di commissariati, assicurazioni, uffici ACI, guardie giurate, ladri, coinquilini, genitori e suore. Convinti di vivere una commedia romantica, i due si ritrovano invece a combattere contro burocrazia, pregiudizi e un mondo di adulti frustrati che sembra fare di tutto per ostacolarli. Ma proprio attraversando questo labirinto di ostacoli, Leo e Irene potrebbero trovare qualcosa di più importante dell’auto scomparsa: una direzione comune e il coraggio di scegliere il proprio futuro insieme.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "astra-dov-la-fiesta-2026-12-28-1615",
+          "cinemaId": "astra",
+          "date": "2026-12-28",
+          "time": "16:15",
+          "version": "Italiano",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+        }
+      ]
+    },
+    {
       "id": "un-weekend-artificiale",
       "title": "UN WEEKEND ARTIFICIALE",
       "originalTitle": "Un weekend artificiale",
@@ -1067,52 +1146,6 @@
       ]
     },
     {
-      "id": "labyrinth-dove-tutto-possibile",
-      "title": "Labyrinth – Dove tutto è possibile",
-      "originalTitle": "Labyrinth",
-      "director": "Jim Henson",
-      "year": 1986,
-      "duration": 101,
-      "country": "United Kingdom / United States",
-      "imdbRating": "7.3",
-      "rottenTomatoes": "63%",
-      "synopsis": "La bella adolescente Sara penetra nel misterioso labirinto per salvare il fratellino rapito dal malvagio re degli gnomi, il demoniaco Jareth. Nel suo viaggio incontra i personaggi più incredibili.",
-      "awards": "Nominated for 1 BAFTA Award",
-      "showtimes": [
-        {
-          "id": "compagnia-labyrinth-dove-tutto-possibile-2026-12-30-1500",
-          "cinemaId": "compagnia",
-          "date": "2026-12-30",
-          "time": "15:00",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.cinemalacompagnia.it/"
-        }
-      ]
-    },
-    {
-      "id": "pomi-d-ottone-e-manici-di-scopa",
-      "title": "Pomi d’ottone e manici di scopa",
-      "originalTitle": "Bedknobs and Broomsticks",
-      "director": "Robert Stevenson",
-      "year": 1971,
-      "duration": 117,
-      "country": "United States",
-      "imdbRating": "7.1",
-      "rottenTomatoes": "67%",
-      "synopsis": "Durante l'ultima guerra, la signorina Eglantine Price deve accogliere in casa due ragazzi e una bambina, Charlie, Paul e Carrie, sfuggiti ai bombardamenti di Londra. I giovani sfollati non tardano a scoprire che la loro ospite è una apprendista strega, che segue un corso per corrispondenza ed Eglantine li mette al corrente dei suoi progressi. Improvvisamente il corso per corrispondenza viene interrotto e i quattro si precipitano a Londra, a bordo di un letto magico, per scoprire il perchè: trovano il signor Emelius Brown, il docente, che ha perduto una parte del libro da cui traeva le sue lezioni, e tutti insieme si danno da fare per cercarlo. Dopo varie peripezie vengono a conoscenza delle nozioni che loro mancavano. In tal modo Eglantine, allorchè i tedeschi tentano uno sbarco nei pressi di Pepperinge, può mobilitare magicamente tutte le antiche armature di un castello delle vicinanze e ricacciarli in mare. Dopo di che la donna rinuncia alla magia per vivere nella realtà.",
-      "awards": "Won 1 Oscar",
-      "showtimes": [
-        {
-          "id": "compagnia-pomi-d-ottone-e-manici-di-scopa-2026-12-30-1700",
-          "cinemaId": "compagnia",
-          "date": "2026-12-30",
-          "time": "17:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.cinemalacompagnia.it/"
-        }
-      ]
-    },
-    {
       "id": "io-sono-l-assente",
       "title": "Io sono l’assente",
       "originalTitle": "IO SONO L’ASSENTE – Storia incompleta di un disadattato di successo",
@@ -1136,48 +1169,88 @@
       ]
     },
     {
-      "id": "look-back",
-      "title": "Look Back",
-      "originalTitle": "ルックバック",
-      "director": "押山清高",
-      "year": 2024,
-      "duration": 62,
-      "country": "Japan",
-      "imdbRating": "7.8",
-      "rottenTomatoes": "100%",
-      "synopsis": "Fujino, eccessivamente sicura di sé, e Kyomoto, chiusa in se stessa, non potrebbero essere più diverse, ma l'amore per il disegno manga unisce queste due ragazze di provincia, in una toccante storia di crescita e progresso.",
+      "id": "pesciolino-e-superverme",
+      "title": "Pesciolino e Superverme",
+      "originalTitle": "Pesciolino e Superverme",
+      "director": "Regia non specificata",
+      "year": 2026,
+      "duration": 110,
+      "country": "Internazionale",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
       "awards": null,
       "showtimes": [
         {
-          "id": "compagnia-look-back-2026-12-30-1900",
-          "cinemaId": "compagnia",
+          "id": "astra-pesciolino-e-superverme-2026-12-30-1740",
+          "cinemaId": "astra",
           "date": "2026-12-30",
-          "time": "19:00",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.cinemalacompagnia.it/"
+          "time": "17:40",
+          "version": "Italiano",
+          "ticketUrl": "https://www.liveticket.it/astrafirenze"
         }
       ]
     },
     {
-      "id": "trainspotting",
-      "title": "Trainspotting",
-      "originalTitle": "Trainspotting",
-      "director": "Danny Boyle",
-      "year": 1996,
-      "duration": 94,
-      "country": "United Kingdom",
-      "imdbRating": "8.1",
-      "rottenTomatoes": "93%",
-      "synopsis": "Edimburgo. Mark Renton, ladruncolo per necessità, ha scelto un'onesta e sincera tossicodipendenza. Begbie, uno psicopatico violento e alcolizzato spaventa perfino i suoi amici, ma non si sognerebbe nemmeno di toccare la droga. Spud, un disperato, ma amabile eroinomane. Sick Boy, un narciso dalle conoscenze enciclopediche su Sean Connery, in grado di tenere sotto controllo la propria dipendenza dall'eroina. Poi c'è Tommy che non si droga, è un maniaco delle escursioni all'aria aperta e di Iggy Pop. Ai margini della storia, ci sono le ragazze del gruppo.",
-      "awards": "Nominated for 1 Oscar",
+      "id": "andata-cos",
+      "title": "È ANDATA COSĺ",
+      "originalTitle": "È ANDATA COSĺ",
+      "director": "Regia non specificata",
+      "year": 2026,
+      "duration": 110,
+      "country": "Internazionale",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
+      "awards": null,
       "showtimes": [
         {
-          "id": "compagnia-trainspotting-2026-12-30-2100",
-          "cinemaId": "compagnia",
-          "date": "2026-12-30",
-          "time": "21:00",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.cinemalacompagnia.it/"
+          "id": "castello-andata-cos-2026-12-31-1730",
+          "cinemaId": "castello",
+          "date": "2026-12-31",
+          "time": "17:30",
+          "version": "Italiano",
+          "ticketUrl": "https://www.cinemacastello.it/"
+        },
+        {
+          "id": "castello-andata-cos-2026-12-31-2115",
+          "cinemaId": "castello",
+          "date": "2026-12-31",
+          "time": "21:15",
+          "version": "Italiano",
+          "ticketUrl": "https://www.cinemacastello.it/"
+        },
+        {
+          "id": "castello-andata-cos-2027-01-01-1730",
+          "cinemaId": "castello",
+          "date": "2027-01-01",
+          "time": "17:30",
+          "version": "Italiano",
+          "ticketUrl": "https://www.cinemacastello.it/"
+        },
+        {
+          "id": "castello-andata-cos-2027-01-01-2115",
+          "cinemaId": "castello",
+          "date": "2027-01-01",
+          "time": "21:15",
+          "version": "Italiano",
+          "ticketUrl": "https://www.cinemacastello.it/"
+        },
+        {
+          "id": "castello-andata-cos-2027-01-02-1730",
+          "cinemaId": "castello",
+          "date": "2027-01-02",
+          "time": "17:30",
+          "version": "Italiano",
+          "ticketUrl": "https://www.cinemacastello.it/"
+        },
+        {
+          "id": "castello-andata-cos-2027-01-02-2115",
+          "cinemaId": "castello",
+          "date": "2027-01-02",
+          "time": "21:15",
+          "version": "Italiano",
+          "ticketUrl": "https://www.cinemacastello.it/"
         }
       ]
     },

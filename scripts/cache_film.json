@@ -1774,5 +1774,41 @@
     "rottenTomatoes": null,
     "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
     "awards": null
+  },
+  "il mago di oz": {
+    "title": "Il mago di Oz",
+    "originalTitle": "The Wizard of Oz",
+    "director": "Victor Fleming",
+    "year": 1939,
+    "duration": 101,
+    "country": "United States",
+    "imdbRating": "8.1",
+    "rottenTomatoes": "98%",
+    "synopsis": "Mettiti in viaggio per la Città di Smeraldo, lungo la strada più famosa della storia del cinema. Dorothy, lo Spaventapasseri, l’uomo di latta e il Leone Codardo ti aspettano sulla strada di mattoni gialli e al di là dell’arcobaleno.",
+    "awards": "Won 2 Oscars"
+  },
+  "crispy, trecciolina e la lettera a babbo natale": {
+    "title": "Crispy, trecciolina e la lettera a babbo natale",
+    "originalTitle": "Crispy, trecciolina e la lettera a babbo natale",
+    "director": "Regia non specificata",
+    "year": 2026,
+    "duration": 110,
+    "country": "Internazionale",
+    "imdbRating": null,
+    "rottenTomatoes": null,
+    "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
+    "awards": null
+  },
+  "tutti gli uomini del presidente": {
+    "title": "Tutti gli uomini del presidente",
+    "originalTitle": "All the President's Men",
+    "director": "Alan J. Pakula",
+    "year": 1976,
+    "duration": 138,
+    "country": "United States",
+    "imdbRating": "7.9",
+    "rottenTomatoes": "95%",
+    "synopsis": "Basato sul libro scritto dai due giovani cronisti che portarono a galla lo scandalo Watergate, è la storia dell'indagine giornalistica che indusse Richard Nixon a rassegnare le dimissioni dall'incarico di presidente degli Stati Uniti.",
+    "awards": "Won 4 Oscars"
   }
 }

@@ -1345,14 +1345,14 @@
   },
   "il canto segreto": {
     "title": "Il canto segreto",
-    "originalTitle": "Il canto segreto",
-    "director": "Regia non specificata",
-    "year": 2026,
-    "duration": 110,
-    "country": "Internazionale",
+    "originalTitle": "Le Secret des mésanges",
+    "director": "Antoine Lanciaux",
+    "year": 2025,
+    "duration": 76,
+    "country": "Belgium / France",
     "imdbRating": null,
     "rottenTomatoes": null,
-    "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
+    "synopsis": "Quando la piccola Lucie arriva in campagna per le vacanze, non ha idea delle avventure che l’aspettano. Sua madre, Caroline, sta conducendo uno scavo archeologico nella regione con il suo collega Pierrot. Bectoile è anche la città in cui Caroline è cresciuta e il luogo di un segreto di famiglia… che Lucie sta per svelare! Con l’aiuto del suo nuovo amico Yann e di una coppia molto speciale di uccelli canterini, Lucie è determinata a scavare nella storia della sua famiglia.",
     "awards": null
   },
   "il bene comune": {
@@ -1810,5 +1810,77 @@
     "rottenTomatoes": "95%",
     "synopsis": "Basato sul libro scritto dai due giovani cronisti che portarono a galla lo scandalo Watergate, è la storia dell'indagine giornalistica che indusse Richard Nixon a rassegnare le dimissioni dall'incarico di presidente degli Stati Uniti.",
     "awards": "Won 4 Oscars"
+  },
+  "fargo": {
+    "title": "Fargo",
+    "originalTitle": "Fargo",
+    "director": "Joel Coen",
+    "year": 1996,
+    "duration": 98,
+    "country": "United Kingdom / United States",
+    "imdbRating": "8.1",
+    "rottenTomatoes": "95%",
+    "synopsis": "Jerry Lundegaard gestisce una concessionaria di Oldsmobile e ha un impellente bisogno di denaro liquido. Escogita il rapimento della moglie per ottenere un cospicuo riscatto dal suocero ostile. Ingaggia due crudeli quanto incapaci malviventi che riescono a tramutare il dramma in tragedia. Sarà l'intervento di Marge Gunderson, capo della polizia locale, al settimo mese di gravidanza, a risolvere la situazione.",
+    "awards": "Won 2 Oscars"
+  },
+  "alice nel paese delle meraviglie": {
+    "title": "Alice nel Paese delle Meraviglie",
+    "originalTitle": "Alice in Wonderland",
+    "director": "Clyde Geronimi, Wilfred Jackson, Hamilton Luske",
+    "year": 1951,
+    "duration": 75,
+    "country": "United States",
+    "imdbRating": "7.3",
+    "rottenTomatoes": "82%",
+    "synopsis": "La piccola Alice si assopisce mentre ascolta una fiaba e si mette a sognare. Insegue un coniglio nel cavo di un albero e finisce nel paese delle meraviglie. Il paese è popolato da una serie di strani e affascinanti esseri: Bianconiglio, lo Stregatto e la Regina di cuori. Alice beve strane pozioni che la fanno rimpicciolire o ingrandire ma, a un certo punto, deve fuggire perché la Regina l'ha condannata a morte.",
+    "awards": "Nominated for 1 Oscar"
+  },
+  "carrie – lo sguardo di satana": {
+    "title": "Carrie – Lo sguardo di Satana",
+    "originalTitle": "Carrie",
+    "director": "Brian De Palma",
+    "year": 1976,
+    "duration": 98,
+    "country": "United States",
+    "imdbRating": "7.4",
+    "rottenTomatoes": "82%",
+    "synopsis": "Carrie, senza preavviso e sotto la doccia di uno spogliatoio femminile, scopre le sue prime mestruazioni. Verrà derisa dalle compagne e subito dopo difesa dalla professoressa Collins, che punirà le ragazze con faticosi esercizi fisici. Se Sue Snell si pentirà, convincendo il suo ragazzo a portare Carrie al ballo di fine anno, Chris Hargenson organizzerà un brutto scherzo ai danni della ragazza, la quale però, dotata di poteri telecinetici, si vendicherà a dovere...",
+    "awards": "Nominated for 2 Oscars"
+  },
+  "la venere elettrica": {
+    "title": "La Venere elettrica",
+    "originalTitle": "La Vénus électrique",
+    "director": "Pierre Salvadori",
+    "year": 2026,
+    "duration": 122,
+    "country": "France / Belgium",
+    "imdbRating": "6.6",
+    "rottenTomatoes": "54%",
+    "synopsis": "La storia è ambientata a Parigi nei ruggenti anni '20. Il protagonista è un pittore rimasto vedovo, Antoine, che non riesce più a dipingere dalla morte della moglie e fa disperare il suo gallerista, Armand. Quando incontra una sedicente medium, che con l'appoggio di Armand finge di metterlo in contatto con lo spirito della consorte, Antoine torna finalmente a essere un grande artista, ma l'amore si mette di traverso, insieme a un'esilarante serie di equivoci. Tra i maestri riconosciuti della commedia contemporanea, Salvadori riesce a divertire esplorando le dinamiche imprevedibili del desiderio e della creatività, anche grazie a un cast d'eccezione.",
+    "awards": null
+  },
+  "rocky sono io": {
+    "title": "ROCKY SONO IO",
+    "originalTitle": "I Play Rocky",
+    "director": "Peter Farrelly",
+    "year": 2026,
+    "duration": 128,
+    "country": "United States / Australia",
+    "imdbRating": null,
+    "rottenTomatoes": "88%",
+    "synopsis": "La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa. Dopo aver ricevuto rifiuti a ogni passo, scommette tutto su se stesso e non cede sul desiderio di interpretare il protagonista, contro ogni previsione.",
+    "awards": null
+  },
+  "angry birds 3 - terremoto in famiglia": {
+    "title": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA",
+    "originalTitle": "The Angry Birds Movie 3",
+    "director": "John Rice",
+    "year": 2026,
+    "duration": 96,
+    "country": "Finland / Japan",
+    "imdbRating": null,
+    "rottenTomatoes": null,
+    "synopsis": "Red affronta la sua sfida più grande: sopravvivere alla paternità… salvando al contempo il mondo.",
+    "awards": null
   }
 }

@@ -1894,5 +1894,65 @@
     "rottenTomatoes": null,
     "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
     "awards": null
+  },
+  "il gigante": {
+    "title": "Il gigante",
+    "originalTitle": "The Iron Giant",
+    "director": "Brad Bird",
+    "year": 1999,
+    "duration": 86,
+    "country": "United States",
+    "imdbRating": "8.1",
+    "rottenTomatoes": "96%",
+    "synopsis": "Il piccolo Hogart è un ragazzino che abita nel Maine e che, un giorno fa la conoscenza di un gigante che arriva direttamente dallo spazio. Il bambino, dopo l'iniziale timore, diventa amico e maestro del gigante dagli strabilianti poteri. Hogart sa perfettamente che l'ottuso mondo che lo circonda non è pronto ad accogliere il suo strano amico, e perciò fa di tutto per tenerlo al sicuro da occhi indiscreti.",
+    "awards": "Won 1 BAFTA Award"
+  },
+  "il potere del cane": {
+    "title": "Il potere del cane",
+    "originalTitle": "The Power of the Dog",
+    "director": "Jane Campion",
+    "year": 2021,
+    "duration": 125,
+    "country": "Australia / Canada",
+    "imdbRating": "6.8",
+    "rottenTomatoes": "94%",
+    "synopsis": "Un ranchero autoritario e carismatico reagisce con beffarda crudeltà quando il fratello porta a casa la nuova moglie e il figlio di lei, finché non accade l'imprevisto.",
+    "awards": "Won 1 Oscar"
+  },
+  "california suite": {
+    "title": "California Suite",
+    "originalTitle": "California Suite",
+    "director": "Herbert Ross",
+    "year": 1978,
+    "duration": 103,
+    "country": "United States",
+    "imdbRating": "6.2",
+    "rottenTomatoes": "48%",
+    "synopsis": "Hotel sulla costa: quattro coppie vi convergono per passarci un week-end. C’è la coppia separata e inacidita che si preoccupa della figlia che diventa adulta; c’è il marito che viene scoperto dalla moglie durante una scappatella; c’è il gigolò dai gusti particolari che accompagna la moglie attrice alla cerimonia degli Oscar e pure due medici neri con rispettive consorti che litigano per questioni di tennis.",
+    "awards": "Won 1 Oscar"
+  },
+  "la maschera della morte rossa": {
+    "title": "La maschera della morte rossa",
+    "originalTitle": "The Masque of the Red Death",
+    "director": "Roger Corman",
+    "year": 1964,
+    "duration": 90,
+    "country": "United States / United Kingdom",
+    "imdbRating": "6.9",
+    "rottenTomatoes": "71%",
+    "synopsis": "Il principe Prospero invita la nobiltà locale a stare nel suo castello come protezione contro una piaga in arrivo, la Morte Rossa. Ordina ai suoi ospiti di partecipare a un ballo in maschera e, in mezzo a un clima di dissolutezza e depravazione, nota la voce di uno sconosciuto incappucciato tutto vestito di rosso. Chi sarà?",
+    "awards": null
+  },
+  "i tenenbaum": {
+    "title": "I Tenenbaum",
+    "originalTitle": "The Royal Tenenbaums",
+    "director": "Wes Anderson",
+    "year": 2001,
+    "duration": 110,
+    "country": "United States",
+    "imdbRating": "7.6",
+    "rottenTomatoes": "81%",
+    "synopsis": "Tenenbaum e sua moglie Etheline hanno tre figli, Chas, Margot e Richie, e sono separati. Chas lavora nel settore immobiliare, Margot fa la commediografa e Richie è un campione di tennis. I successi dei giovani Tenenbaum sono stati cancellati da vent'anni di tradimenti e fallimenti sempre imputati alle colpe del padre. Una inattesa riunione di famiglia farà chiarezza sulle zone d'ombra nella vita di ciascuno.",
+    "awards": "Nominated for 1 Oscar"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T13:40:05.790696+01:00",
+  "lastUpdated": "2026-12-31T13:57:01.747433+01:00",
   "cinemas": [
     {
       "id": "astra",
@@ -46,777 +46,33 @@
   ],
   "movies": [
     {
-      "id": "bentornati-al-sud",
-      "title": "BENTORNATI AL SUD",
-      "originalTitle": "Bentornati al Sud",
-      "director": "Luca Miniero",
-      "year": 2026,
-      "duration": 105,
-      "country": "Italy",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "Alberto Colombo (Claudio Bisio), ora in pensione, torna a Castellabate per aiutare l'amico Mattia Volpe (Alessandro Siani) ad aprire un B&B in un vecchio edificio storico, sfidando un gruppo di agguerriti investitori svedesi.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "grotta-bentornati-al-sud-2026-12-30-1515",
-          "cinemaId": "grotta",
-          "date": "2026-12-30",
-          "time": "15:15",
-          "version": "Italiano",
-          "ticketUrl": "https://www.grotta.it/programmazione/"
-        }
-      ]
-    },
-    {
-      "id": "il-corsetto-iron-boy",
-      "title": "Il corsetto – Iron boy",
-      "originalTitle": "Le Corset",
-      "director": "Louis Clichy",
-      "year": 2026,
-      "duration": 90,
-      "country": "France / Belgium",
-      "imdbRating": "7.6",
-      "rottenTomatoes": null,
-      "synopsis": "Il undicenne Christophe cerca di essere all'altezza del padre rigido e distante nella fattoria di famiglia nella Francia rurale, ma il ragazzo comincia a piegarsi e a crollare all'improvviso, ovunque si trovi. Quando un medico scopre la soluzione e lo costringe a indossare un corsetto di ferro per tenersi in piedi, Christophe è costretto a reinventare la sua vita lontano dalla fattoria, scoprendo una nuova passione per la musica, facendo amicizia e seguendola nelle sue prime marachelle.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "alfieri-il-corsetto-iron-boy-2026-12-30-1530",
-          "cinemaId": "alfieri",
-          "date": "2026-12-30",
-          "time": "15:30",
-          "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        },
-        {
-          "id": "alfieri-il-corsetto-iron-boy-2027-01-02-1100",
-          "cinemaId": "alfieri",
-          "date": "2027-01-02",
-          "time": "11:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        },
-        {
-          "id": "alfieri-il-corsetto-iron-boy-2027-01-03-1500",
-          "cinemaId": "alfieri",
-          "date": "2027-01-03",
-          "time": "15:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        },
-        {
-          "id": "alfieri-il-corsetto-iron-boy-2027-01-05-1515",
-          "cinemaId": "alfieri",
-          "date": "2027-01-05",
-          "time": "15:15",
-          "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        }
-      ]
-    },
-    {
-      "id": "succeder-questa-notte",
-      "title": "SUCCEDERÀ QUESTA NOTTE",
-      "originalTitle": "Succederà questa notte",
-      "director": "Nanni Moretti",
-      "year": 2026,
-      "duration": 103,
-      "country": "Italy / Spain",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "A Oslo, Thea e Matteo attendono la nascita del loro bambino. Nel frattempo, a Mumbai, Carlo chiede a Greta di sposarlo in pubblico. Sette anni dopo, a Roma, Matteo sta giocando a tennis quando Greta si presenta per una partita, vestita da sposa. Per lui è amore a prima vista, ma lei si è appena sposata. La vita continua e Matteo non riesce a dimenticare Greta. Sette anni dopo, si incontrano di nuovo per caso. Entrambi sono sposati e hanno figli con altre persone. L'amore li fa sempre incontrare nel momento sbagliato. Liberamente ispirato alla raccolta di racconti \"Legami\" di Eshkol Nevo.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "fiorella-succeder-questa-notte-2026-12-30-1530",
-          "cinemaId": "fiorella",
-          "date": "2026-12-30",
-          "time": "15:30",
-          "version": "Italiano",
-          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/96515/3613084b-7267-4201-9af4-6ae21df6a599#theater-init"
-        },
-        {
-          "id": "fiorella-succeder-questa-notte-2026-12-30-1730",
-          "cinemaId": "fiorella",
-          "date": "2026-12-30",
-          "time": "17:30",
-          "version": "Italiano",
-          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/96515/fc3f19b7-03a6-4888-8c61-35f089ba6d2a#theater-init"
-        },
-        {
-          "id": "fiorella-succeder-questa-notte-2026-12-30-1930",
-          "cinemaId": "fiorella",
-          "date": "2026-12-30",
-          "time": "19:30",
-          "version": "Italiano",
-          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/96515/5e222842-fce3-4387-bb26-ebfeae5d4466#theater-init"
-        },
-        {
-          "id": "fiorella-succeder-questa-notte-2026-12-30-2130",
-          "cinemaId": "fiorella",
-          "date": "2026-12-30",
-          "time": "21:30",
-          "version": "Italiano",
-          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/96515/bfb39f97-5a34-486f-86ed-ec00326f2ef8#theater-init"
-        },
-        {
-          "id": "castello-succeder-questa-notte-2027-01-03-0000",
-          "cinemaId": "castello",
-          "date": "2027-01-03",
-          "time": "00:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.cinemacastello.it/"
-        },
-        {
-          "id": "castello-succeder-questa-notte-2027-01-04-0000",
-          "cinemaId": "castello",
-          "date": "2027-01-04",
-          "time": "00:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.cinemacastello.it/"
-        },
-        {
-          "id": "castello-succeder-questa-notte-2027-01-05-0000",
-          "cinemaId": "castello",
-          "date": "2027-01-05",
-          "time": "00:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.cinemacastello.it/"
-        },
-        {
-          "id": "castello-succeder-questa-notte-2027-01-06-0000",
-          "cinemaId": "castello",
-          "date": "2027-01-06",
-          "time": "00:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.cinemacastello.it/"
-        }
-      ]
-    },
-    {
-      "id": "dune-parte-tre",
-      "title": "DUNE - PARTE TRE",
-      "originalTitle": "Dune: Part Three",
-      "director": "Denis Villeneuve",
-      "year": 2026,
-      "duration": 150,
-      "country": "United States / United Arab Emirates",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "grotta-dune-parte-tre-2026-12-30-1530",
-          "cinemaId": "grotta",
-          "date": "2026-12-30",
-          "time": "15:30",
-          "version": "Italiano",
-          "ticketUrl": "https://www.grotta.it/programmazione/"
-        }
-      ]
-    },
-    {
-      "id": "jumanji-open-world",
-      "title": "JUMANJI: OPEN WORLD",
-      "originalTitle": "Jumanji: Open World",
-      "director": "Jake Kasdan",
-      "year": 2026,
-      "duration": 121,
+      "id": "il-gigante",
+      "title": "Il gigante",
+      "originalTitle": "The Iron Giant",
+      "director": "Brad Bird",
+      "year": 1999,
+      "duration": 86,
       "country": "United States",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "I nostri eroi sono già riusciti a fuggire dalle giungle in continua evoluzione di Jumanji, ma questa volta il gioco arriva direttamente a casa loro, quando Jumanji evade dalla console e scatena il suo caos nel nostro mondo.",
-      "awards": null,
+      "imdbRating": "8.1",
+      "rottenTomatoes": "96%",
+      "synopsis": "Il piccolo Hogart è un ragazzino che abita nel Maine e che, un giorno fa la conoscenza di un gigante che arriva direttamente dallo spazio. Il bambino, dopo l'iniziale timore, diventa amico e maestro del gigante dagli strabilianti poteri. Hogart sa perfettamente che l'ottuso mondo che lo circonda non è pronto ad accogliere il suo strano amico, e perciò fa di tutto per tenerlo al sicuro da occhi indiscreti.",
+      "awards": "Won 1 BAFTA Award",
       "showtimes": [
         {
-          "id": "grotta-jumanji-open-world-2026-12-30-1530",
-          "cinemaId": "grotta",
-          "date": "2026-12-30",
-          "time": "15:30",
-          "version": "Italiano",
-          "ticketUrl": "https://www.grotta.it/programmazione/"
-        }
-      ]
-    },
-    {
-      "id": "nella-gioia-e-nel-dolore",
-      "title": "NELLA GIOIA E NEL DOLORE",
-      "originalTitle": "Nella gioia e nel dolore",
-      "director": "Ferzan Özpetek",
-      "year": 2026,
-      "duration": 136,
-      "country": "Italy",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "Adriana Parigi è una diva del cinema, celebrata e amata non solo nel pubblico ma anche nel privato. Ha un gruppo di amici con cui ha un rapporto profondo, un matrimonio che nel tempo si è trasformato e un amore nascosto, sfuggente ma passionale, che non ha mai vissuto davvero. Mentre la sua carriera è all’apice e la sua vita emotiva è sempre più intensa, Adriana inizia lentamente a sgretolarsi. Il tempo e la verità si confondono, costringendo sia lei che le persone che le sono accanto a fare i conti con sé stesse. “Nella gioia e nel dolore” è una promessa ma anche una rivoluzione, una corsa contro il tempo, per fermarlo e rendere eterno anche un solo attimo. Perché la vita può stravolgere tutto, ma non può cancellare quello che conta veramente: le persone, i legami, l’amore.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "fiorella-nella-gioia-e-nel-dolore-2026-12-30-1545",
-          "cinemaId": "fiorella",
-          "date": "2026-12-30",
-          "time": "15:45",
-          "version": "Italiano",
-          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/100970/faf74ca4-7598-458d-8b5c-b33c3d6ea710#theater-init"
-        },
-        {
-          "id": "grotta-nella-gioia-e-nel-dolore-2026-12-30-1545",
-          "cinemaId": "grotta",
-          "date": "2026-12-30",
-          "time": "15:45",
-          "version": "Italiano",
-          "ticketUrl": "https://www.grotta.it/programmazione/"
-        },
-        {
-          "id": "fiorella-nella-gioia-e-nel-dolore-2026-12-30-1815",
-          "cinemaId": "fiorella",
-          "date": "2026-12-30",
-          "time": "18:15",
-          "version": "Italiano",
-          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/100970/55a7af8e-87c8-4fa0-9b32-226bf78430b6#theater-init"
-        },
-        {
-          "id": "fiorella-nella-gioia-e-nel-dolore-2026-12-30-2045",
-          "cinemaId": "fiorella",
-          "date": "2026-12-30",
-          "time": "20:45",
-          "version": "Italiano",
-          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/100970/8540c8f0-aa9e-4dcc-9238-23b32a71fab1#theater-init"
-        }
-      ]
-    },
-    {
-      "id": "fatherland",
-      "title": "Fatherland",
-      "originalTitle": "Fatherland",
-      "director": "Christopher Menaul",
-      "year": 1994,
-      "duration": 106,
-      "country": "United States",
-      "imdbRating": "6.4",
-      "rottenTomatoes": null,
-      "synopsis": "Dopo aver vinto la Seconda Guerra Mondiale, la Germania nazista negli anni ’60 è ancora in lotta contro la Russia e necessita disperatamente dell’alleanza degli Stati Uniti, per vincere definitivamente la macchina da guerra di Stalin. Un detective nazista della omicidi, Xavier March, indaga sulla misteriosa morte di un ufficiale del partito nazista, e scopre un collegamento con l’olocausto degli ebrei della seconda guerra mondiale. Con l’aiuto di un giornalista americano, March riesce a scoprire tutta la verità su ciò che accadde agli ebrei, una verità che potrebbe compromettere il processo di pace con gli USA.",
-      "awards": "Nominated for 1 Primetime Emmy",
-      "showtimes": [
-        {
-          "id": "astra-fatherland-2026-12-30-1600",
-          "cinemaId": "astra",
-          "date": "2026-12-30",
-          "time": "16:00",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-fatherland-2026-12-31-1800",
-          "cinemaId": "astra",
-          "date": "2026-12-31",
-          "time": "18:00",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-fatherland-2027-01-01-1945",
-          "cinemaId": "astra",
-          "date": "2027-01-01",
-          "time": "19:45",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-fatherland-2027-01-02-1930",
-          "cinemaId": "astra",
-          "date": "2027-01-02",
-          "time": "19:30",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-fatherland-2027-01-03-1915",
-          "cinemaId": "astra",
-          "date": "2027-01-03",
-          "time": "19:15",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-fatherland-2027-01-06-1130",
-          "cinemaId": "astra",
-          "date": "2027-01-06",
-          "time": "11:30",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-fatherland-2027-01-09-1915",
-          "cinemaId": "astra",
-          "date": "2027-01-09",
-          "time": "19:15",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        }
-      ]
-    },
-    {
-      "id": "fjord",
-      "title": "Fjord",
-      "originalTitle": "Fjord",
-      "director": "Cristian Mungiu",
-      "year": 2026,
-      "duration": 147,
-      "country": "Romania / Norway",
-      "imdbRating": "7.6",
-      "rottenTomatoes": null,
-      "synopsis": "Una famiglia rumeno-norvegese profondamente religiosa si trasferisce in un remoto villaggio tra i fiordi della Norvegia per ricominciare una nuova vita. Quando la figlia maggiore arriva a scuola con alcuni lividi, la comunità e le autorità iniziano a sospettare che l'educazione tradizionale impartita dai genitori possa nascondere abusi. Ne nasce un intenso dramma giudiziario e morale che mette a confronto valori, fede, identità culturale e i limiti della tolleranza.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "fiorella-fjord-2026-12-30-1600",
-          "cinemaId": "fiorella",
-          "date": "2026-12-30",
-          "time": "16:00",
-          "version": "Italiano",
-          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/94502/091ede5c-9e40-4d0d-9039-15fb0020f3c3#theater-init"
-        },
-        {
-          "id": "fiorella-fjord-2026-12-30-2100",
-          "cinemaId": "fiorella",
-          "date": "2026-12-30",
-          "time": "21:00",
-          "version": "Italiano",
-          "ticketUrl": "https://fiorella.ccroma.18tickets.it/film/94502/831fe010-df41-4b0f-a304-2101fa12f801#theater-init"
-        }
-      ]
-    },
-    {
-      "id": "salute",
-      "title": "SALUTE!",
-      "originalTitle": "Salute!",
-      "director": "Riccardo Milani",
-      "year": 2026,
-      "duration": 97,
-      "country": "Italy",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne. Una regione che forse non esiste dove si trova l’ospedale più pazzo e umano del mondo. Il Sant’Onofrio Martire non è solo un policlinico ma un microcosmo coloratissimo popolato da infermieri che ballano lo Joropo, pazienti che fanno i medici, corsie dove si mangiano cotolette e pallotte cacio e ova.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "grotta-salute-2026-12-30-1715",
-          "cinemaId": "grotta",
-          "date": "2026-12-30",
-          "time": "17:15",
-          "version": "Italiano",
-          "ticketUrl": "https://www.grotta.it/programmazione/"
-        }
-      ]
-    },
-    {
-      "id": "io-sono-l-assente",
-      "title": "Io sono l’assente",
-      "originalTitle": "IO SONO L’ASSENTE – Storia incompleta di un disadattato di successo",
-      "director": "Adamo Antonacci",
-      "year": 2026,
-      "duration": 79,
-      "country": "Italy",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "Viaggio intimo nell’universo umano, poetico e artistico di Alessandro Benvenuti, autore inafferrabile che ha attraversato teatro, cinema, televisione e musica portando avanti una ricerca espressiva e creativa dalla marcata cifra personale. Composto per assonanze e giustapposizioni in un dialogo continuo tra passato, presente e futuro, il film è un mosaico di immagini, ricordi e cortocircuiti. Dall’infanzia trascorsa tra San Francesco e Pontassieve agli esordi nel cabaret fiorentino dei primi anni Settanta; dalla nascita dei Giancattivi al successo condiviso con Athina Cenci e Francesco Nuti, fino alla dolorosa separazione del trio. Un percorso fatto di cadute e rinascite che trova il suo apice nel successo di Benvenuti in casa Gori ma non dimentica il raffinato frangente del Benvenuti cantautore.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "alfieri-io-sono-l-assente-2026-12-30-1730",
-          "cinemaId": "alfieri",
-          "date": "2026-12-30",
-          "time": "17:30",
-          "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        }
-      ]
-    },
-    {
-      "id": "pesciolino-e-superverme",
-      "title": "Pesciolino e Superverme",
-      "originalTitle": "Pesciolino e Superverme",
-      "director": "Regia non specificata",
-      "year": 2026,
-      "duration": 110,
-      "country": "Internazionale",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "astra-pesciolino-e-superverme-2026-12-30-1740",
-          "cinemaId": "astra",
-          "date": "2026-12-30",
-          "time": "17:40",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-pesciolino-e-superverme-2027-01-03-1545",
-          "cinemaId": "astra",
-          "date": "2027-01-03",
-          "time": "15:45",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-pesciolino-e-superverme-2027-01-10-1545",
-          "cinemaId": "astra",
-          "date": "2027-01-10",
-          "time": "15:45",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        }
-      ]
-    },
-    {
-      "id": "avengers-doomsday",
-      "title": "AVENGERS: DOOMSDAY",
-      "originalTitle": "Avengers: Doomsday",
-      "director": "Joe Russo, Anthony Russo",
-      "year": 2026,
-      "duration": 151,
-      "country": "United States",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "Gli universi collidono e la Saga del Multiverso dà inizio al suo capitolo finale in Avengers: Doomsday dei Marvel Studios. Amati eroi di tre universi distinti saranno messi su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi cosa abbiano mai incontrato. Questo epico film getterà le basi per il futuro del Marvel Cinematic Universe.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "grotta-avengers-doomsday-2026-12-30-1815",
-          "cinemaId": "grotta",
-          "date": "2026-12-30",
-          "time": "18:15",
-          "version": "Italiano",
-          "ticketUrl": "https://www.grotta.it/programmazione/"
-        }
-      ]
-    },
-    {
-      "id": "wild-horse-nine",
-      "title": "Wild Horse Nine",
-      "originalTitle": "Wild Horse Nine",
-      "director": "Martin McDonagh",
-      "year": 2026,
-      "duration": 117,
-      "country": "United Kingdom / United States",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "Cile, 1973. Chris e Lee sono due agenti della CIA distaccati in Sud America, costretti ad affrontare un complicato viaggio da Santiago all'Isola di Pasqua che metterà a dura prova la loro fiducia reciproca.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "fiorella-wild-horse-nine-2026-12-30-1845",
-          "cinemaId": "fiorella",
-          "date": "2026-12-30",
-          "time": "18:45",
-          "version": "Italiano",
-          "ticketUrl": "https://www.cinemap.it/firenze/cinema/fiorella-atelier-firenze"
-        },
-        {
-          "id": "alfieri-wild-horse-nine-2026-12-30-1915",
-          "cinemaId": "alfieri",
-          "date": "2026-12-30",
-          "time": "19:15",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        },
-        {
-          "id": "compagnia-wild-horse-nine-2027-01-05-1500",
+          "id": "compagnia-il-gigante-2026-12-31-1500",
           "cinemaId": "compagnia",
-          "date": "2027-01-05",
+          "date": "2026-12-31",
           "time": "15:00",
           "version": "V.O. Sott. Ita",
           "ticketUrl": "https://www.cinemalacompagnia.it/"
-        }
-      ]
-    },
-    {
-      "id": "i-swear-pi-forte-di-me",
-      "title": "I Swear – È più forte di me",
-      "originalTitle": "I Swear",
-      "director": "Kirk Jones",
-      "year": 2025,
-      "duration": 121,
-      "country": "United Kingdom",
-      "imdbRating": "8.3",
-      "rottenTomatoes": null,
-      "synopsis": "A quindici anni, John Davidson riceve una diagnosi di sindrome di Tourette. Sfidando ogni difficoltà, affronta un'adolescenza complicata e il passaggio all'età adulta, trovando nella gentilezza degli altri la forza e l'ispirazione necessarie per scoprire il suo vero scopo nella vita.",
-      "awards": "Won 2 BAFTA Awards",
-      "showtimes": [
-        {
-          "id": "astra-i-swear-pi-forte-di-me-2026-12-30-1900",
-          "cinemaId": "astra",
-          "date": "2026-12-30",
-          "time": "19:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
         },
         {
-          "id": "astra-i-swear-pi-forte-di-me-2026-12-30-2115",
-          "cinemaId": "astra",
-          "date": "2026-12-30",
-          "time": "21:15",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-i-swear-pi-forte-di-me-2027-01-01-1730",
-          "cinemaId": "astra",
+          "id": "compagnia-il-gigante-2027-01-01-1500",
+          "cinemaId": "compagnia",
           "date": "2027-01-01",
-          "time": "17:30",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-i-swear-pi-forte-di-me-2027-01-01-2130",
-          "cinemaId": "astra",
-          "date": "2027-01-01",
-          "time": "21:30",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-i-swear-pi-forte-di-me-2027-01-02-1300",
-          "cinemaId": "astra",
-          "date": "2027-01-02",
-          "time": "13:00",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-i-swear-pi-forte-di-me-2027-01-02-1720",
-          "cinemaId": "astra",
-          "date": "2027-01-02",
-          "time": "17:20",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-i-swear-pi-forte-di-me-2027-01-02-2115",
-          "cinemaId": "astra",
-          "date": "2027-01-02",
-          "time": "21:15",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-i-swear-pi-forte-di-me-2027-01-03-1700",
-          "cinemaId": "astra",
-          "date": "2027-01-03",
-          "time": "17:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-i-swear-pi-forte-di-me-2027-01-03-2100",
-          "cinemaId": "astra",
-          "date": "2027-01-03",
-          "time": "21:00",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-i-swear-pi-forte-di-me-2027-01-04-2100",
-          "cinemaId": "astra",
-          "date": "2027-01-04",
-          "time": "21:00",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-i-swear-pi-forte-di-me-2027-01-05-1600",
-          "cinemaId": "astra",
-          "date": "2027-01-05",
-          "time": "16:00",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-i-swear-pi-forte-di-me-2027-01-05-1830",
-          "cinemaId": "astra",
-          "date": "2027-01-05",
-          "time": "18:30",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-i-swear-pi-forte-di-me-2027-01-06-1315",
-          "cinemaId": "astra",
-          "date": "2027-01-06",
-          "time": "13:15",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-i-swear-pi-forte-di-me-2027-01-06-1815",
-          "cinemaId": "astra",
-          "date": "2027-01-06",
-          "time": "18:15",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-i-swear-pi-forte-di-me-2027-01-07-2100",
-          "cinemaId": "astra",
-          "date": "2027-01-07",
-          "time": "21:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-i-swear-pi-forte-di-me-2027-01-08-1845",
-          "cinemaId": "astra",
-          "date": "2027-01-08",
-          "time": "18:45",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-i-swear-pi-forte-di-me-2027-01-09-1500",
-          "cinemaId": "astra",
-          "date": "2027-01-09",
           "time": "15:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-i-swear-pi-forte-di-me-2027-01-09-2115",
-          "cinemaId": "astra",
-          "date": "2027-01-09",
-          "time": "21:15",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-i-swear-pi-forte-di-me-2027-01-10-1700",
-          "cinemaId": "astra",
-          "date": "2027-01-10",
-          "time": "17:00",
           "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-i-swear-pi-forte-di-me-2027-01-10-1915",
-          "cinemaId": "astra",
-          "date": "2027-01-10",
-          "time": "19:15",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-i-swear-pi-forte-di-me-2027-01-11-1800",
-          "cinemaId": "astra",
-          "date": "2027-01-11",
-          "time": "18:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-i-swear-pi-forte-di-me-2027-01-12-1600",
-          "cinemaId": "astra",
-          "date": "2027-01-12",
-          "time": "16:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-i-swear-pi-forte-di-me-2027-01-13-2100",
-          "cinemaId": "astra",
-          "date": "2027-01-13",
-          "time": "21:00",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        }
-      ]
-    },
-    {
-      "id": "radio-praga",
-      "title": "Radio Praga",
-      "originalTitle": "Vlny",
-      "director": "Jiří Mádl",
-      "year": 2024,
-      "duration": 132,
-      "country": "Czech Republic / Slovakia",
-      "imdbRating": "7.7",
-      "rottenTomatoes": null,
-      "synopsis": "Alla fine degli anni '60, quando l'aria vibra a ritmo di rock & roll e le rivolte studentesche stanno cambiando il mondo, il maggiore di due fratelli viene assunto in una prestigiosa redazione dell'emittente radiofonica pubblica e in breve tempo si ritrova invischiato in un pericoloso conflitto tra i giornalisti e i servizi segreti. Ben presto, un vortice di eventi metterà in pericolo le vite di tutti. Il protagonista si ritrova davanti a una scelta difficile: proteggere il fratello o lottare per la verità e per i suoi colleghi?",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "alfieri-radio-praga-2026-12-30-2115",
-          "cinemaId": "alfieri",
-          "date": "2026-12-30",
-          "time": "21:15",
-          "version": "Italiano",
-          "ticketUrl": "https://www.spazioalfieri.it/"
-        }
-      ]
-    },
-    {
-      "id": "andata-cos",
-      "title": "È ANDATA COSÌ",
-      "originalTitle": "È andata così",
-      "director": "Gianni Zanasi",
-      "year": 2026,
-      "duration": 120,
-      "country": "Albania / Italy",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "Cecilia (Valentina Lodovini), determinata e appassionata, due figli a carico e tre relazioni fallite alle spalle. Per fronteggiare un’improvvisa situazione di crisi chiede aiuto agli uomini della sua vita: Christophe (Valerio Mastandrea), il suo primo grande amore e padre della sua figlia maggiore, regista teatrale che vive nel ricordo della sua sfolgorante carriera. Guido (Leonardo Lidi), padre del suo secondo figlio, ex manager promettente, che ha deciso di dare una svolta alla sua vita diventando un rider. E, infine, Tony (Michele Riondino), sedicente manager musicale, ma l’unico che l’ha sposata… per poi lasciarla per un’altra.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "castello-andata-cos-2026-12-31-0000",
-          "cinemaId": "castello",
-          "date": "2026-12-31",
-          "time": "00:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.cinemacastello.it/"
-        },
-        {
-          "id": "castello-andata-cos-2027-01-01-0000",
-          "cinemaId": "castello",
-          "date": "2027-01-01",
-          "time": "00:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.cinemacastello.it/"
-        },
-        {
-          "id": "castello-andata-cos-2027-01-02-0000",
-          "cinemaId": "castello",
-          "date": "2027-01-02",
-          "time": "00:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.cinemacastello.it/"
-        }
-      ]
-    },
-    {
-      "id": "lorenzo-l-incredibile-avventura-di-jovanotti",
-      "title": "Lorenzo – L’incredibile avventura di Jovanotti",
-      "originalTitle": "Lorenzo - L’incredibile avventura di Jovanotti",
-      "director": "Dario Zonta, Carlo Zoratti",
-      "year": 2026,
-      "duration": 83,
-      "country": "Italy",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "Il racconto di una vita straordinaria: le canzoni, il successo, i viaggi, la bici, dalla piccola radio locale alle folle oceaniche di pubblico. Il film attraversa ciò che conosciamo e arriva in un luogo più intimo, segreto, sorprendente. Dove l’artista che tutti conosciamo diventa la persona che pochissimi hanno davvero incontrato.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "astra-lorenzo-l-incredibile-avventura-di-jovanotti-2026-12-31-1615",
-          "cinemaId": "astra",
-          "date": "2026-12-31",
-          "time": "16:15",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
         }
       ]
     },
@@ -908,6 +164,140 @@
       ]
     },
     {
+      "id": "coward",
+      "title": "Coward",
+      "originalTitle": "Coward",
+      "director": "Karen Gillan",
+      "year": 2015,
+      "duration": 110,
+      "country": "Internazionale",
+      "imdbRating": "6.4",
+      "rottenTomatoes": null,
+      "synopsis": "Due persone entrano in sintonia dopo aver condiviso la drammatica esperienza di aver commesso un omicidio. Tra loro nasce un legame inaspettato, nato dal peso comune di un segreto oscuro e imperdonabile.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "compagnia-coward-2026-12-31-1830",
+          "cinemaId": "compagnia",
+          "date": "2026-12-31",
+          "time": "18:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        },
+        {
+          "id": "compagnia-coward-2027-01-01-1830",
+          "cinemaId": "compagnia",
+          "date": "2027-01-01",
+          "time": "18:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        },
+        {
+          "id": "compagnia-coward-2027-01-02-1500",
+          "cinemaId": "compagnia",
+          "date": "2027-01-02",
+          "time": "15:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        },
+        {
+          "id": "compagnia-coward-2027-01-03-1500",
+          "cinemaId": "compagnia",
+          "date": "2027-01-03",
+          "time": "15:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        },
+        {
+          "id": "compagnia-coward-2027-01-04-2130",
+          "cinemaId": "compagnia",
+          "date": "2027-01-04",
+          "time": "21:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        },
+        {
+          "id": "compagnia-coward-2027-01-05-2130",
+          "cinemaId": "compagnia",
+          "date": "2027-01-05",
+          "time": "21:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        },
+        {
+          "id": "compagnia-coward-2027-01-06-1900",
+          "cinemaId": "compagnia",
+          "date": "2027-01-06",
+          "time": "19:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        },
+        {
+          "id": "compagnia-coward-2027-01-07-1900",
+          "cinemaId": "compagnia",
+          "date": "2027-01-07",
+          "time": "19:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        },
+        {
+          "id": "compagnia-coward-2027-01-08-1830",
+          "cinemaId": "compagnia",
+          "date": "2027-01-08",
+          "time": "18:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        },
+        {
+          "id": "compagnia-coward-2027-01-09-1830",
+          "cinemaId": "compagnia",
+          "date": "2027-01-09",
+          "time": "18:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        },
+        {
+          "id": "compagnia-coward-2027-01-10-2100",
+          "cinemaId": "compagnia",
+          "date": "2027-01-10",
+          "time": "21:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "il-potere-del-cane",
+      "title": "Il potere del cane",
+      "originalTitle": "The Power of the Dog",
+      "director": "Jane Campion",
+      "year": 2021,
+      "duration": 125,
+      "country": "Australia / Canada",
+      "imdbRating": "6.8",
+      "rottenTomatoes": "94%",
+      "synopsis": "Un ranchero autoritario e carismatico reagisce con beffarda crudeltà quando il fratello porta a casa la nuova moglie e il figlio di lei, finché non accade l'imprevisto.",
+      "awards": "Won 1 Oscar",
+      "showtimes": [
+        {
+          "id": "compagnia-il-potere-del-cane-2026-12-31-2030",
+          "cinemaId": "compagnia",
+          "date": "2026-12-31",
+          "time": "20:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        },
+        {
+          "id": "compagnia-il-potere-del-cane-2027-01-01-2030",
+          "cinemaId": "compagnia",
+          "date": "2027-01-01",
+          "time": "20:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
       "id": "la-bola-negra",
       "title": "La bola negra",
       "originalTitle": "La bola negra",
@@ -927,29 +317,6 @@
           "time": "21:00",
           "version": "V.O. Sott. Ita",
           "ticketUrl": "https://www.spazioalfieri.it/"
-        }
-      ]
-    },
-    {
-      "id": "all-improvviso-all-of-a-sudden",
-      "title": "All’improvviso – All of a Sudden",
-      "originalTitle": "急に具合が悪くなる",
-      "director": "濱口竜介",
-      "year": 2026,
-      "duration": 197,
-      "country": "Japan / France",
-      "imdbRating": "8.0",
-      "rottenTomatoes": "92%",
-      "synopsis": "Marie-Lou, direttrice di un'Ehpad (Struttura di accoglienza per anziani non autosufficienti), è votata al suo lavoro e ai più fragili. Non c'è spazio per altro. Marie-Lou vuole soltanto comprendere meglio le persone ed entrare in empatia con la vecchiaia. Nella sua residenza applica un nuovo metodo chiamato \"Humanitude\" e fondato su quattro pilastri relazionali: contatto visivo, tatto, parola e verticalità. Un approccio audace che ha un impatto positivo sui residenti con disabilità fisiche e spesso affetti da disturbi neurologici ma che richiede un'attenzione costante da parte degli operatori sanitari, già oberati da responsabilità e surmenage. Le tensioni tra Marie-Lou e il personale non tardano a farsi intendere. Considerate le risorse umane disponibili, il metodo pare poco realistico. Le pressioni finanziarie fanno il resto, togliendole il sonno.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "astra-all-improvviso-all-of-a-sudden-2026-12-31-2130",
-          "cinemaId": "astra",
-          "date": "2026-12-31",
-          "time": "21:30",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
         }
       ]
     },
@@ -1065,110 +432,41 @@
       ]
     },
     {
-      "id": "angry-birds-3-terremoto-in-famiglia",
-      "title": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA",
-      "originalTitle": "The Angry Birds Movie 3",
-      "director": "John Rice",
+      "id": "il-corsetto-iron-boy",
+      "title": "Il corsetto – Iron boy",
+      "originalTitle": "Le Corset",
+      "director": "Louis Clichy",
       "year": 2026,
-      "duration": 96,
-      "country": "Finland / Japan",
-      "imdbRating": null,
+      "duration": 90,
+      "country": "France / Belgium",
+      "imdbRating": "7.6",
       "rottenTomatoes": null,
-      "synopsis": "Red affronta la sua sfida più grande: sopravvivere alla paternità… salvando al contempo il mondo.",
+      "synopsis": "Il undicenne Christophe cerca di essere all'altezza del padre rigido e distante nella fattoria di famiglia nella Francia rurale, ma il ragazzo comincia a piegarsi e a crollare all'improvviso, ovunque si trovi. Quando un medico scopre la soluzione e lo costringe a indossare un corsetto di ferro per tenersi in piedi, Christophe è costretto a reinventare la sua vita lontano dalla fattoria, scoprendo una nuova passione per la musica, facendo amicizia e seguendola nelle sue prime marachelle.",
       "awards": null,
       "showtimes": [
         {
-          "id": "grotta-angry-birds-3-terremoto-in-famiglia-2027-01-01-1510",
-          "cinemaId": "grotta",
-          "date": "2027-01-01",
-          "time": "15:10",
-          "version": "Italiano",
-          "ticketUrl": "https://www.grotta.it/programmazione/"
-        }
-      ]
-    },
-    {
-      "id": "il-caso-marie-claire",
-      "title": "Il caso Marie Claire",
-      "originalTitle": "L’Affaire Marie-Claire",
-      "director": "Lauriane Escaffre, Yvo Muller",
-      "year": 2026,
-      "duration": 102,
-      "country": "France",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "Bobigny, 1972. Michelle Chevalier, madre single di tre ragazze, e sua figlia sedicenne Marie-Claire vengono accusate a causa dell'aborto compiuto dalla minorenne. A denunciarle è stato proprio il ragazzo che aveva violentato e messa incinta Marie-Claire, e con loro sono accusate anche la donna che ha procurato l'aborto e la collega di Michelle che aveva trovato il contatto. Nessuno vuole difenderle tranne Gisèle Halimi, un'avvocatessa di origine tunisina vicina ai movimenti femministi e amica della scrittrice e filosofa Simone de Beauvoir.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "astra-il-caso-marie-claire-2027-01-01-1530",
-          "cinemaId": "astra",
-          "date": "2027-01-01",
-          "time": "15:30",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        }
-      ]
-    },
-    {
-      "id": "rocky-sono-io",
-      "title": "ROCKY SONO IO",
-      "originalTitle": "I Play Rocky",
-      "director": "Peter Farrelly",
-      "year": 2026,
-      "duration": 128,
-      "country": "United States / Australia",
-      "imdbRating": null,
-      "rottenTomatoes": "88%",
-      "synopsis": "La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa. Dopo aver ricevuto rifiuti a ogni passo, scommette tutto su se stesso e non cede sul desiderio di interpretare il protagonista, contro ogni previsione.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "grotta-rocky-sono-io-2027-01-01-1800",
-          "cinemaId": "grotta",
-          "date": "2027-01-01",
-          "time": "18:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.grotta.it/programmazione/"
-        }
-      ]
-    },
-    {
-      "id": "se-domani-non-torno",
-      "title": "Se domani non torno",
-      "originalTitle": "Se domani non torno",
-      "director": "Paola Randi",
-      "year": 2026,
-      "duration": 106,
-      "country": "Italy",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "Giulia è la figlia ideale. Studia, disegna, sogna di vivere in una brughiera, colleziona scatole e regala sorrisi dolcissimi. Poi una sera scompare, inghiottita da una morte assurda: un femminicidio. Travolto dal dolore più atroce che un padre possa sopportare, Gino Cecchettin sceglie di non stare in silenzio, si interroga sugli esiti più efferati di una cultura patriarcale che ancora ci riguarda e trova le parole per ricordare chi era Giulia e cosa ha imparato da lei. In questa lunga lettera scritta insieme a Marco Franzoso, Gino ripercorre la sua storia di padre, i giorni della gioia e quelli del dolore. Commuove e invita a “costruire un’alleanza tra i sessi, anziché consolidare la prevaricazione di uno sull’altro”. Ci esorta ad ascoltare le giovani e i giovani del nostro Paese e a lavorare insieme per costruire relazioni fondate sull’empatia e sul rispetto reciproco.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "astra-se-domani-non-torno-2027-01-02-1100",
-          "cinemaId": "astra",
+          "id": "alfieri-il-corsetto-iron-boy-2027-01-02-1100",
+          "cinemaId": "alfieri",
           "date": "2027-01-02",
           "time": "11:00",
           "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://www.spazioalfieri.it/"
         },
         {
-          "id": "astra-se-domani-non-torno-2027-01-03-1340",
-          "cinemaId": "astra",
+          "id": "alfieri-il-corsetto-iron-boy-2027-01-03-1500",
+          "cinemaId": "alfieri",
           "date": "2027-01-03",
-          "time": "13:40",
+          "time": "15:00",
           "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://www.spazioalfieri.it/"
         },
         {
-          "id": "astra-se-domani-non-torno-2027-01-06-2040",
-          "cinemaId": "astra",
-          "date": "2027-01-06",
-          "time": "20:40",
+          "id": "alfieri-il-corsetto-iron-boy-2027-01-05-1515",
+          "cinemaId": "alfieri",
+          "date": "2027-01-05",
+          "time": "15:15",
           "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://www.spazioalfieri.it/"
         }
       ]
     },
@@ -1204,88 +502,111 @@
       ]
     },
     {
-      "id": "dov-la-fiesta",
-      "title": "Dov’è la Fiesta?",
-      "originalTitle": "Dov’è la fiesta?",
-      "director": "Niccolò Gentili",
-      "year": 2026,
-      "duration": 102,
-      "country": "Italy",
-      "imdbRating": "6.3",
-      "rottenTomatoes": null,
-      "synopsis": "A pochi giorni da Capodanno, Roma è un caos di traffico, regali, cene e aspettative. Leo e Irene si frequentano da tre mesi e non hanno ancora trovato il coraggio di rispondere alla domanda che incombe su ogni nuova relazione: “Allora, cosa siamo?”. La sera in cui decidono finalmente di affrontarla, l’auto nuova di Leo viene rubata sotto casa di Irene. Da quel momento, la loro storia viene travolta da una settimana assurda di commissariati, assicurazioni, uffici ACI, guardie giurate, ladri, coinquilini, genitori e suore. Convinti di vivere una commedia romantica, i due si ritrovano invece a combattere contro burocrazia, pregiudizi e un mondo di adulti frustrati che sembra fare di tutto per ostacolarli. Ma proprio attraversando questo labirinto di ostacoli, Leo e Irene potrebbero trovare qualcosa di più importante dell’auto scomparsa: una direzione comune e il coraggio di scegliere il proprio futuro insieme.",
+      "id": "l-invasione-degli-ultracorpi",
+      "title": "L’invasione degli ultracorpi",
+      "originalTitle": "Invasion of the Body Snatchers",
+      "director": "Don Siegel",
+      "year": 1956,
+      "duration": 80,
+      "country": "United States",
+      "imdbRating": "7.7",
+      "rottenTomatoes": "96%",
+      "synopsis": "Il dottor Miles Bennel è ricoverato in ospedale in stato confusionale. Racconta al dottor Hill che la città di Santa Mira è invasa da esseri spaziali in grado di copiare perfettamente gli abitanti e di prenderne il posto durante il sonno...",
       "awards": null,
       "showtimes": [
         {
-          "id": "astra-dov-la-fiesta-2027-01-02-1515",
-          "cinemaId": "astra",
+          "id": "compagnia-l-invasione-degli-ultracorpi-2027-01-02-1730",
+          "cinemaId": "compagnia",
           "date": "2027-01-02",
-          "time": "15:15",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "time": "17:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
         },
         {
-          "id": "astra-dov-la-fiesta-2027-01-07-1630",
-          "cinemaId": "astra",
-          "date": "2027-01-07",
-          "time": "16:30",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-dov-la-fiesta-2027-01-10-2130",
-          "cinemaId": "astra",
-          "date": "2027-01-10",
-          "time": "21:30",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "id": "compagnia-l-invasione-degli-ultracorpi-2027-01-03-1730",
+          "cinemaId": "compagnia",
+          "date": "2027-01-03",
+          "time": "17:30",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
         }
       ]
     },
     {
-      "id": "la-gradiva",
-      "title": "La Gradiva",
-      "originalTitle": "La Gradiva",
-      "director": "Marine Atlan",
+      "id": "le-cose-che-posso-cambiare",
+      "title": "Le cose che posso cambiare",
+      "originalTitle": "Le cose che posso cambiare",
+      "director": "Regia non specificata",
       "year": 2026,
-      "duration": 145,
-      "country": "France / Italy",
-      "imdbRating": "6.3",
+      "duration": 110,
+      "country": "Internazionale",
+      "imdbRating": null,
       "rottenTomatoes": null,
-      "synopsis": "Una classe di liceali si reca a Pompei alla scoperta delle rovine e dei corpi pietrificati dal Vesuvio. Il viaggio si trasforma in un momento unico in cui la forza della giovinezza incontra un mondo congelato nel tempo. I loro desideri cominciano ad affiorare con intensità inaspettata, conducendoli verso una frattura irreversibile.",
+      "synopsis": "In programmazione nelle sale d'essai dell'area fiorentina.",
       "awards": null,
       "showtimes": [
         {
-          "id": "astra-la-gradiva-2027-01-03-1100",
-          "cinemaId": "astra",
-          "date": "2027-01-03",
-          "time": "11:00",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "id": "compagnia-le-cose-che-posso-cambiare-2027-01-02-1900",
+          "cinemaId": "compagnia",
+          "date": "2027-01-02",
+          "time": "19:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
         },
         {
-          "id": "astra-la-gradiva-2027-01-05-2100",
-          "cinemaId": "astra",
-          "date": "2027-01-05",
+          "id": "compagnia-le-cose-che-posso-cambiare-2027-01-03-1900",
+          "cinemaId": "compagnia",
+          "date": "2027-01-03",
+          "time": "19:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "club-kid",
+      "title": "Club kid",
+      "originalTitle": "Club Kid",
+      "director": "Jordan Firstman",
+      "year": 2026,
+      "duration": 122,
+      "country": "United States",
+      "imdbRating": "8.1",
+      "rottenTomatoes": null,
+      "synopsis": "Diretto da Jordan Firstman",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "compagnia-club-kid-2027-01-02-2100",
+          "cinemaId": "compagnia",
+          "date": "2027-01-02",
           "time": "21:00",
           "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
         },
         {
-          "id": "astra-la-gradiva-2027-01-08-1600",
-          "cinemaId": "astra",
-          "date": "2027-01-08",
-          "time": "16:00",
+          "id": "compagnia-club-kid-2027-01-03-2100",
+          "cinemaId": "compagnia",
+          "date": "2027-01-03",
+          "time": "21:00",
           "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
         },
         {
-          "id": "astra-la-gradiva-2027-01-12-1815",
-          "cinemaId": "astra",
-          "date": "2027-01-12",
-          "time": "18:15",
+          "id": "compagnia-club-kid-2027-01-04-1500",
+          "cinemaId": "compagnia",
+          "date": "2027-01-04",
+          "time": "15:00",
           "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        },
+        {
+          "id": "compagnia-club-kid-2027-01-05-1500",
+          "cinemaId": "compagnia",
+          "date": "2027-01-05",
+          "time": "15:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
         }
       ]
     },
@@ -1313,9 +634,9 @@
       ]
     },
     {
-      "id": "o-v-rocky-sono-io",
-      "title": "(O.V.) ROCKY SONO IO",
-      "originalTitle": "(O.V.) ROCKY SONO IO",
+      "id": "hook-capitano-uncino",
+      "title": "Hook – Capitano uncino",
+      "originalTitle": "Hook – Capitano uncino",
       "director": "Regia non specificata",
       "year": 2026,
       "duration": 110,
@@ -1326,110 +647,49 @@
       "awards": null,
       "showtimes": [
         {
-          "id": "grotta-o-v-rocky-sono-io-2027-01-03-2130",
-          "cinemaId": "grotta",
-          "date": "2027-01-03",
-          "time": "21:30",
-          "version": "Italiano",
-          "ticketUrl": "https://www.grotta.it/programmazione/"
-        }
-      ]
-    },
-    {
-      "id": "wildwood-i-segreti-del-bosco-proibito",
-      "title": "Wildwood – I segreti del bosco proibito",
-      "originalTitle": "Wildwood",
-      "director": "Travis Knight",
-      "year": 2026,
-      "duration": 132,
-      "country": "United States",
-      "imdbRating": "8.7",
-      "rottenTomatoes": "97%",
-      "synopsis": "Wildwood, nei dintorni di Portland, è un posto da cui tenersi lontani e che dovrebbe rimanere nascosto a tutti. Prue McKeel, tuttavia, è costretta a raggiungerlo dopo che il fratellino Mac è stato rapito da uno stormo di corvi e trasportato nei meandri della foresta. Insieme allo sfortunato compagno di classe Curtis, Prue corre a salvare Mac da un pericolo che sembra uscito dalle pagine di una favola.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "astra-wildwood-i-segreti-del-bosco-proibito-2027-01-04-1800",
-          "cinemaId": "astra",
+          "id": "compagnia-hook-capitano-uncino-2027-01-04-1700",
+          "cinemaId": "compagnia",
           "date": "2027-01-04",
-          "time": "18:00",
+          "time": "17:00",
           "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
         },
         {
-          "id": "astra-wildwood-i-segreti-del-bosco-proibito-2027-01-06-1530",
-          "cinemaId": "astra",
-          "date": "2027-01-06",
-          "time": "15:30",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        }
-      ]
-    },
-    {
-      "id": "look-back",
-      "title": "Look Back",
-      "originalTitle": "ルックバック",
-      "director": "押山清高",
-      "year": 2024,
-      "duration": 62,
-      "country": "Japan",
-      "imdbRating": "7.8",
-      "rottenTomatoes": "100%",
-      "synopsis": "Fujino, eccessivamente sicura di sé, e Kyomoto, chiusa in se stessa, non potrebbero essere più diverse, ma l'amore per il disegno manga unisce queste due ragazze di provincia, in una toccante storia di crescita e progresso.",
-      "awards": null,
-      "showtimes": [
-        {
-          "id": "compagnia-look-back-2027-01-05-1700",
+          "id": "compagnia-hook-capitano-uncino-2027-01-05-1700",
           "cinemaId": "compagnia",
           "date": "2027-01-05",
           "time": "17:00",
-          "version": "V.O. Sott. Ita",
+          "version": "Italiano",
           "ticketUrl": "https://www.cinemalacompagnia.it/"
         }
       ]
     },
     {
-      "id": "trainspotting",
-      "title": "Trainspotting",
-      "originalTitle": "Trainspotting",
-      "director": "Danny Boyle",
-      "year": 1996,
-      "duration": 94,
-      "country": "United Kingdom",
-      "imdbRating": "8.1",
-      "rottenTomatoes": "93%",
-      "synopsis": "Edimburgo. Mark Renton, ladruncolo per necessità, ha scelto un'onesta e sincera tossicodipendenza. Begbie, uno psicopatico violento e alcolizzato spaventa perfino i suoi amici, ma non si sognerebbe nemmeno di toccare la droga. Spud, un disperato, ma amabile eroinomane. Sick Boy, un narciso dalle conoscenze enciclopediche su Sean Connery, in grado di tenere sotto controllo la propria dipendenza dall'eroina. Poi c'è Tommy che non si droga, è un maniaco delle escursioni all'aria aperta e di Iggy Pop. Ai margini della storia, ci sono le ragazze del gruppo.",
-      "awards": "Nominated for 1 Oscar",
+      "id": "labyrinth-dove-tutto-possibile",
+      "title": "Labyrinth – Dove tutto è possibile",
+      "originalTitle": "Labyrinth",
+      "director": "Jim Henson",
+      "year": 1986,
+      "duration": 101,
+      "country": "United Kingdom / United States",
+      "imdbRating": "7.3",
+      "rottenTomatoes": "63%",
+      "synopsis": "La bella adolescente Sara penetra nel misterioso labirinto per salvare il fratellino rapito dal malvagio re degli gnomi, il demoniaco Jareth. Nel suo viaggio incontra i personaggi più incredibili.",
+      "awards": "Nominated for 1 BAFTA Award",
       "showtimes": [
         {
-          "id": "compagnia-trainspotting-2027-01-05-1900",
+          "id": "compagnia-labyrinth-dove-tutto-possibile-2027-01-04-1930",
           "cinemaId": "compagnia",
-          "date": "2027-01-05",
-          "time": "19:00",
+          "date": "2027-01-04",
+          "time": "19:30",
           "version": "V.O. Sott. Ita",
           "ticketUrl": "https://www.cinemalacompagnia.it/"
-        }
-      ]
-    },
-    {
-      "id": "coward",
-      "title": "Coward",
-      "originalTitle": "Coward",
-      "director": "Karen Gillan",
-      "year": 2015,
-      "duration": 110,
-      "country": "Internazionale",
-      "imdbRating": "6.4",
-      "rottenTomatoes": null,
-      "synopsis": "Due persone entrano in sintonia dopo aver condiviso la drammatica esperienza di aver commesso un omicidio. Tra loro nasce un legame inaspettato, nato dal peso comune di un segreto oscuro e imperdonabile.",
-      "awards": null,
-      "showtimes": [
+        },
         {
-          "id": "compagnia-coward-2027-01-05-2100",
+          "id": "compagnia-labyrinth-dove-tutto-possibile-2027-01-05-1930",
           "cinemaId": "compagnia",
           "date": "2027-01-05",
-          "time": "21:00",
+          "time": "19:30",
           "version": "V.O. Sott. Ita",
           "ticketUrl": "https://www.cinemalacompagnia.it/"
         }
@@ -1459,6 +719,68 @@
       ]
     },
     {
+      "id": "wild-horse-nine",
+      "title": "Wild Horse Nine",
+      "originalTitle": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "year": 2026,
+      "duration": 117,
+      "country": "United Kingdom / United States",
+      "imdbRating": null,
+      "rottenTomatoes": null,
+      "synopsis": "Cile, 1973. Chris e Lee sono due agenti della CIA distaccati in Sud America, costretti ad affrontare un complicato viaggio da Santiago all'Isola di Pasqua che metterà a dura prova la loro fiducia reciproca.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "compagnia-wild-horse-nine-2027-01-06-1500",
+          "cinemaId": "compagnia",
+          "date": "2027-01-06",
+          "time": "15:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        },
+        {
+          "id": "compagnia-wild-horse-nine-2027-01-07-1500",
+          "cinemaId": "compagnia",
+          "date": "2027-01-07",
+          "time": "15:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "il-silenzio-degli-innocenti",
+      "title": "Il silenzio degli innocenti",
+      "originalTitle": "The Silence of the Lambs",
+      "director": "Jonathan Demme",
+      "year": 1991,
+      "duration": 118,
+      "country": "United States",
+      "imdbRating": "8.6",
+      "rottenTomatoes": "95%",
+      "synopsis": "Dal romanzo omonimo di Thomas Harris. Una giovane recluta dell'FBI è incaricata di far visita in carcere a Hannibal Lecter, psichiatra pluriomicida, per ottenere informazioni su un assassino psicopatico che ha ucciso e scuoiato cinque donne.",
+      "awards": "Won 5 Oscars",
+      "showtimes": [
+        {
+          "id": "compagnia-il-silenzio-degli-innocenti-2027-01-06-1700",
+          "cinemaId": "compagnia",
+          "date": "2027-01-06",
+          "time": "17:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        },
+        {
+          "id": "compagnia-il-silenzio-degli-innocenti-2027-01-07-1700",
+          "cinemaId": "compagnia",
+          "date": "2027-01-07",
+          "time": "17:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
       "id": "pinocchio",
       "title": "PINOCCHIO",
       "originalTitle": "Pinocchio: Unstrung",
@@ -1482,112 +804,226 @@
       ]
     },
     {
-      "id": "dio-ride",
-      "title": "Dio ride",
-      "originalTitle": "Dio ride",
-      "director": "Giovanni Veronesi",
-      "year": 2026,
-      "duration": 114,
-      "country": "Italy",
-      "imdbRating": null,
-      "rottenTomatoes": null,
-      "synopsis": "Nel cuore del ‘600, Frate Leopoldo da Casamacchia racconta il Vangelo con una gioia e una libertà mai viste prima. Mentre la Chiesa parla in latino, lui parla alla gente di un Dio vicino, capace di portare sollievo, speranza e persino di ridere insieme agli uomini. La sua voce si diffonde di villaggio in villaggio, conquistando migliaia di persone e svuotando le chiese. L’eco del suo messaggio arriva fino a Roma, dove il Papa affida il caso al cardinale Maculani, il più autorevole inquisitore del tempo. Quello che nasce come un processo si trasforma in un confronto inatteso, capace di mettere in crisi convinzioni apparentemente incrollabili. Mentre il destino di Leopoldo sembra segnato, il dubbio comincia a cambiare anche chi lo giudica. Perché si può spegnere una voce, ma non ciò che quella voce ha lasciato negli altri.",
-      "awards": null,
+      "id": "california-suite",
+      "title": "California Suite",
+      "originalTitle": "California Suite",
+      "director": "Herbert Ross",
+      "year": 1978,
+      "duration": 103,
+      "country": "United States",
+      "imdbRating": "6.2",
+      "rottenTomatoes": "48%",
+      "synopsis": "Hotel sulla costa: quattro coppie vi convergono per passarci un week-end. C’è la coppia separata e inacidita che si preoccupa della figlia che diventa adulta; c’è il marito che viene scoperto dalla moglie durante una scappatella; c’è il gigolò dai gusti particolari che accompagna la moglie attrice alla cerimonia degli Oscar e pure due medici neri con rispettive consorti che litigano per questioni di tennis.",
+      "awards": "Won 1 Oscar",
       "showtimes": [
         {
-          "id": "astra-dio-ride-2027-01-07-1830",
-          "cinemaId": "astra",
+          "id": "compagnia-california-suite-2027-01-06-2115",
+          "cinemaId": "compagnia",
+          "date": "2027-01-06",
+          "time": "21:15",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        },
+        {
+          "id": "compagnia-california-suite-2027-01-07-2115",
+          "cinemaId": "compagnia",
           "date": "2027-01-07",
-          "time": "18:30",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-dio-ride-2027-01-08-2100",
-          "cinemaId": "astra",
-          "date": "2027-01-08",
-          "time": "21:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-dio-ride-2027-01-09-1715",
-          "cinemaId": "astra",
-          "date": "2027-01-09",
-          "time": "17:15",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-dio-ride-2027-01-10-1330",
-          "cinemaId": "astra",
-          "date": "2027-01-10",
-          "time": "13:30",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-dio-ride-2027-01-13-1700",
-          "cinemaId": "astra",
-          "date": "2027-01-13",
-          "time": "17:00",
-          "version": "Italiano",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "time": "21:15",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
         }
       ]
     },
     {
-      "id": "fargo",
-      "title": "Fargo",
-      "originalTitle": "Fargo",
-      "director": "Joel Coen",
-      "year": 1996,
-      "duration": 98,
-      "country": "United Kingdom / United States",
-      "imdbRating": "8.1",
-      "rottenTomatoes": "95%",
-      "synopsis": "Jerry Lundegaard gestisce una concessionaria di Oldsmobile e ha un impellente bisogno di denaro liquido. Escogita il rapimento della moglie per ottenere un cospicuo riscatto dal suocero ostile. Ingaggia due crudeli quanto incapaci malviventi che riescono a tramutare il dramma in tragedia. Sarà l'intervento di Marge Gunderson, capo della polizia locale, al settimo mese di gravidanza, a risolvere la situazione.",
-      "awards": "Won 2 Oscars",
+      "id": "alice-nel-paese-delle-meraviglie",
+      "title": "Alice nel Paese delle Meraviglie",
+      "originalTitle": "Alice in Wonderland",
+      "director": "Clyde Geronimi, Wilfred Jackson, Hamilton Luske",
+      "year": 1951,
+      "duration": 75,
+      "country": "United States",
+      "imdbRating": "7.3",
+      "rottenTomatoes": "82%",
+      "synopsis": "La piccola Alice si assopisce mentre ascolta una fiaba e si mette a sognare. Insegue un coniglio nel cavo di un albero e finisce nel paese delle meraviglie. Il paese è popolato da una serie di strani e affascinanti esseri: Bianconiglio, lo Stregatto e la Regina di cuori. Alice beve strane pozioni che la fanno rimpicciolire o ingrandire ma, a un certo punto, deve fuggire perché la Regina l'ha condannata a morte.",
+      "awards": "Nominated for 1 Oscar",
       "showtimes": [
         {
-          "id": "astra-fargo-2027-01-10-1130",
-          "cinemaId": "astra",
+          "id": "compagnia-alice-nel-paese-delle-meraviglie-2027-01-08-1700",
+          "cinemaId": "compagnia",
+          "date": "2027-01-08",
+          "time": "17:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        },
+        {
+          "id": "compagnia-alice-nel-paese-delle-meraviglie-2027-01-09-1700",
+          "cinemaId": "compagnia",
+          "date": "2027-01-09",
+          "time": "17:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "la-maschera-della-morte-rossa",
+      "title": "La maschera della morte rossa",
+      "originalTitle": "The Masque of the Red Death",
+      "director": "Roger Corman",
+      "year": 1964,
+      "duration": 90,
+      "country": "United States / United Kingdom",
+      "imdbRating": "6.9",
+      "rottenTomatoes": "71%",
+      "synopsis": "Il principe Prospero invita la nobiltà locale a stare nel suo castello come protezione contro una piaga in arrivo, la Morte Rossa. Ordina ai suoi ospiti di partecipare a un ballo in maschera e, in mezzo a un clima di dissolutezza e depravazione, nota la voce di uno sconosciuto incappucciato tutto vestito di rosso. Chi sarà?",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "compagnia-la-maschera-della-morte-rossa-2027-01-08-2100",
+          "cinemaId": "compagnia",
+          "date": "2027-01-08",
+          "time": "21:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        },
+        {
+          "id": "compagnia-la-maschera-della-morte-rossa-2027-01-09-2100",
+          "cinemaId": "compagnia",
+          "date": "2027-01-09",
+          "time": "21:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "notorious-l-amante-perduta",
+      "title": "Notorious – L’amante perduta",
+      "originalTitle": "Notorious",
+      "director": "Alfred Hitchcock",
+      "year": 1946,
+      "duration": 101,
+      "country": "United States",
+      "imdbRating": "7.9",
+      "rottenTomatoes": "96%",
+      "synopsis": "Figlia di una spia tedesca condannata alla fine della guerra, Elena accetta di lavorare con Devlin, agente americano che deve indagare sulle attività brasiliane di un gruppo di nazisti fuoriusciti. Elena si innamora di Devlin e rimane sconvolta quando l'uomo accetta che lei sposi Sebastian, il capo dei nazisti. Un uomo \"vende\" la sua donna per il bene del Paese; lei si sacrifica per espiare le colpe del padre.",
+      "awards": "Nominated for 2 Oscars",
+      "showtimes": [
+        {
+          "id": "compagnia-notorious-l-amante-perduta-2027-01-10-1500",
+          "cinemaId": "compagnia",
           "date": "2027-01-10",
-          "time": "11:30",
+          "time": "15:00",
           "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
         },
         {
-          "id": "astra-fargo-2027-01-11-1600",
-          "cinemaId": "astra",
+          "id": "compagnia-notorious-l-amante-perduta-2027-01-11-1500",
+          "cinemaId": "compagnia",
           "date": "2027-01-11",
-          "time": "16:00",
+          "time": "15:00",
           "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "pomi-d-ottone-e-manici-di-scopa",
+      "title": "Pomi d’ottone e manici di scopa",
+      "originalTitle": "Bedknobs and Broomsticks",
+      "director": "Robert Stevenson",
+      "year": 1971,
+      "duration": 117,
+      "country": "United States",
+      "imdbRating": "7.1",
+      "rottenTomatoes": "67%",
+      "synopsis": "Durante l'ultima guerra, la signorina Eglantine Price deve accogliere in casa due ragazzi e una bambina, Charlie, Paul e Carrie, sfuggiti ai bombardamenti di Londra. I giovani sfollati non tardano a scoprire che la loro ospite è una apprendista strega, che segue un corso per corrispondenza ed Eglantine li mette al corrente dei suoi progressi. Improvvisamente il corso per corrispondenza viene interrotto e i quattro si precipitano a Londra, a bordo di un letto magico, per scoprire il perchè: trovano il signor Emelius Brown, il docente, che ha perduto una parte del libro da cui traeva le sue lezioni, e tutti insieme si danno da fare per cercarlo. Dopo varie peripezie vengono a conoscenza delle nozioni che loro mancavano. In tal modo Eglantine, allorchè i tedeschi tentano uno sbarco nei pressi di Pepperinge, può mobilitare magicamente tutte le antiche armature di un castello delle vicinanze e ricacciarli in mare. Dopo di che la donna rinuncia alla magia per vivere nella realtà.",
+      "awards": "Won 1 Oscar",
+      "showtimes": [
         {
-          "id": "astra-fargo-2027-01-11-2100",
-          "cinemaId": "astra",
-          "date": "2027-01-11",
-          "time": "21:00",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
+          "id": "compagnia-pomi-d-ottone-e-manici-di-scopa-2027-01-10-1700",
+          "cinemaId": "compagnia",
+          "date": "2027-01-10",
+          "time": "17:00",
+          "version": "Italiano",
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "i-tenenbaum",
+      "title": "I Tenenbaum",
+      "originalTitle": "The Royal Tenenbaums",
+      "director": "Wes Anderson",
+      "year": 2001,
+      "duration": 110,
+      "country": "United States",
+      "imdbRating": "7.6",
+      "rottenTomatoes": "81%",
+      "synopsis": "Tenenbaum e sua moglie Etheline hanno tre figli, Chas, Margot e Richie, e sono separati. Chas lavora nel settore immobiliare, Margot fa la commediografa e Richie è un campione di tennis. I successi dei giovani Tenenbaum sono stati cancellati da vent'anni di tradimenti e fallimenti sempre imputati alle colpe del padre. Una inattesa riunione di famiglia farà chiarezza sulle zone d'ombra nella vita di ciascuno.",
+      "awards": "Nominated for 1 Oscar",
+      "showtimes": [
         {
-          "id": "astra-fargo-2027-01-12-2100",
-          "cinemaId": "astra",
-          "date": "2027-01-12",
-          "time": "21:00",
-          "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
-        },
-        {
-          "id": "astra-fargo-2027-01-13-1900",
-          "cinemaId": "astra",
-          "date": "2027-01-13",
+          "id": "compagnia-i-tenenbaum-2027-01-10-1900",
+          "cinemaId": "compagnia",
+          "date": "2027-01-10",
           "time": "19:00",
           "version": "V.O. Sott. Ita",
-          "ticketUrl": "https://www.liveticket.it/astrafirenze"
+          "ticketUrl": "https://www.cinemalacompagnia.it/"
+        }
+      ]
+    },
+    {
+      "id": "you-can-see-everything",
+      "title": "You can see everything",
+      "originalTitle": "You Can See Everything",
+      "director": "Nathan Fielder, Lance Oppenheim",
+      "year": 2026,
+      "duration": 175,
+      "country": "United States",
+      "imdbRating": "7.9",
+      "rottenTomatoes": "97%",
+      "synopsis": "Trentaquattro giorni prima di entrare in prigione, Elizabeth Holmes, la controversa fondatrice di una società della Silicon Valley, invita una troupe cinematografica scettica a documentare ogni suo passo. Quello che inizia come un ritratto intimo di una figura enigmatica condannata per frode si trasforma in un sorprendente viaggio di tre anni negli abissi di una realtà sempre più inquietante e difficile da decifrare.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "alfieri-you-can-see-everything-2027-01-22-2100",
+          "cinemaId": "alfieri",
+          "date": "2027-01-22",
+          "time": "21:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        },
+        {
+          "id": "alfieri-you-can-see-everything-2027-01-24-2100",
+          "cinemaId": "alfieri",
+          "date": "2027-01-24",
+          "time": "21:00",
+          "version": "V.O. Sott. Ita",
+          "ticketUrl": "https://www.spazioalfieri.it/"
+        }
+      ]
+    },
+    {
+      "id": "il-bene-comune",
+      "title": "Il bene comune",
+      "originalTitle": "Il Bene Comune",
+      "director": "Rocco Papaleo",
+      "year": 2026,
+      "duration": 102,
+      "country": "Italy",
+      "imdbRating": "6.7",
+      "rottenTomatoes": null,
+      "synopsis": "Una guida turistica e un’attrice di “insuccesso” accompagnano quattro detenute sul massiccio del Pollino, alla ricerca del secolare Pino Loricato, simbolo di resilienza. Il cammino diventa presto un viaggio di trasformazione, fatto di incontri e cambiamenti, scandito da una musica che prende forma passo dopo passo, fino a diventare una voce collettiva capace di tenere insieme corpi, emozioni e storie diverse. In una natura dura e bellissima, attraversata da una solidarietà inattesa, emergono frammenti di vite complesse, ferite ancora aperte e il bisogno profondo di essere viste e ascoltate. Parlare, cantare, dare un nome a ciò che si è vissuto diventa un modo per sciogliere tensioni e ritrovare un senso di appartenenza, almeno finché un evento improvviso non rimette tutto in discussione. Perché, a volte, raccontarsi è già un primo passo verso qualcosa di più grande.",
+      "awards": null,
+      "showtimes": [
+        {
+          "id": "alfieri-il-bene-comune-2027-02-10-1730",
+          "cinemaId": "alfieri",
+          "date": "2027-02-10",
+          "time": "17:30",
+          "version": "Italiano",
+          "ticketUrl": "https://www.spazioalfieri.it/"
         }
       ]
     }
